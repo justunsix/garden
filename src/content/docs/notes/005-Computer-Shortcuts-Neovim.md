@@ -8,15 +8,15 @@ title: Neovim Shortcuts
 
 | Name | Shortcuts |
 |----|----|
+| Buffer, format | vim.lsp.buf.format |
 | Lua, run visual selection | :'\<'\>lua |
 | Lua, see vim table | :lua =vim |
-| Nvim, see runtime paths | :echo nvim<sub>listruntimepaths</sub> |
 | Nvim, check health of a component | :checkhealth lazy |
+| Nvim, see runtime paths | :echo nvim<sub>list</sub>\_runtime<sub>paths</sub> |
+| Restart Neovim | :restart |
 | Treesitter, Inspect item at point | :Inspect |
 | Treesitter, Inspect language nodes tree at point | :InspectTree |
 | Treesitter, Inspect language nodes tree at point, Query Editor | :InspectTree , then press o |
-| Buffer, format | vim.lsp.buf.format |
-| Restart Neovim | :restart |
 
 For Buffer, format, can run with :lua vim.lsp.buf.format
 
@@ -26,27 +26,27 @@ See :h lsp for more commands
 
 | Description                                       | Shortcut    |
 |---------------------------------------------------|-------------|
+| Go to, lsp code action                            | g r a       |
 | Go to, lsp definition, variable/function creation | C-\] , gd   |
-| Go to, lsp tag, variable/function use             | C-t         |
+| Go to, lsp document symbol                        | g 0         |
+| Go to, lsp implementation                         | g r i       |
 | Go to, lsp reference of item at point             | g r         |
 | Go to, lsp references                             | g r r       |
 | Go to, lsp references, rename them                | g r n       |
-| Go to, lsp implementation                         | g r i       |
-| Go to, lsp code action                            | g r a       |
-| Go to, lsp document symbol                        | g 0         |
 | Go to, lsp signature help (insert mode)           | C-s         |
+| Go to, lsp tag, variable/function use             | C-t         |
 | LSP, restart                                      | :LSPRestart |
 
 ## Kickstart LUA
 
 | Name                              | Shortcuts          |
 |-----------------------------------|--------------------|
-| Search files with telescope       | \<SPC\> s f        |
-| Search git files with telescope   | \<SPC\> g f        |
-| Leader key and commands           | \<SPC\> \<keys…\>  |
-| See telescope keymaps             | :Telescope keymaps |
 | Lazy package manager              | :Lazy              |
 | Lazy, sync (update clean plugins) | :Lazy sync         |
+| Leader key and commands           | \<SPC\> \<keys…\>  |
+| Search files with telescope       | \<SPC\> s f        |
+| Search git files with telescope   | \<SPC\> g f        |
+| See telescope keymaps             | :Telescope keymaps |
 
 ## LazyVim
 
@@ -140,12 +140,12 @@ See :h lsp for more commands
 | UI, Split screen vertical, horizontal | \<l\> \\ , \<l\> - |
 | UI, Toggle (LSP) Diagnostics, like inline msgs | \<l\> u d |
 | User Interface (UI) Settings | \<l\> u |
+| Vim-dadbod-ui, Execute query | \<l\> S |
 | Which-key | \<l\> k s |
 | Window, increase width left, right | C-left arrow, C-right arrow |
 | Window, move in direction | \<l\> w \<j, k, h l\> |
 | Window, move to split left, right, down up | C-h, C-l, C-j, C-k |
 | Window, next, previous window | \<l\> w w or W |
-| Vim-dadbod-ui, Execute query | \<l\> S |
 
 To simulate M-x in Emacs, use search keymaps and search commands.
 
@@ -184,13 +184,13 @@ Resources:
 
 ### org-mode
 
-| Description | Shortcut |
-|----|----|
-| Go to, previous, next headline | <span class="spurious-link" target=" ,">* ,*</span> |
-| Headline, demote, promote | \>\>, \<\< |
-| Folding, toggle | S-Tab |
-| Help, show | g? |
-| Checkbox, toggle | C-Space |
+| Description                    | Shortcut   |
+|--------------------------------|------------|
+| Go to, previous, next headline | brackets   |
+| Headline, demote, promote      | \>\>, \<\< |
+| Folding, toggle                | S-Tab      |
+| Help, show                     | g?         |
+| Checkbox, toggle               | C-Space    |
 
 ### vim-dadbod, vim-dadbob-ui
 

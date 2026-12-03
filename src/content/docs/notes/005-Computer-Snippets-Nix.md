@@ -6,7 +6,7 @@ title: Nix Snippets
 
 ## nix-env - system wide programs
 
-``` shell
+```shell
 
 # View packages and search for firefox
 # or search at Nix https://search.nixos.org/packages
@@ -74,6 +74,16 @@ sudo nixos-rebuild switch --flake ~/flake-dir#nixoshostname
 cd ~/flake-dir
 sudo nixos-rebuild switch --flake .#nixoshostname
 
+# NixOS Rebuild on local machine using flake and host called vps and deploy to a remote machine
+nixos-rebuild switch --flake .#vps \
+    --target-host root@10.1.1.2 \
+    --sudo \
+    --use-substitutes
+## --sudo : elevate command, switch command requires root access on the target
+## --use-substitutes : useful when target-host connection to cache.nixos.org is faster than connection between hosts
+## Advantage of --target-host is all target host can use the security, tools, and power available on the host machine without
+## the target host having that setup
+
 ## Preview rebuild changes without applying
 sudo nixos-rebuild dry-activate --flake ~/flake-dir#nixoshostname
 
@@ -93,7 +103,7 @@ sudo nix-collect-garbage --delete-older-than 30d
 
 ## nix
 
-``` shell
+```shell
 
 # Active repl for commands, :q or Ctrl + d to exit
 nix repl
@@ -116,6 +126,8 @@ nix flake update home-manager
 nix flake update nixpkgs-unstable
 ### Update only nixpkgs input
 nix flake update nixpkgs
+### Update an input called app, for example to update application configuration and code
+nix flake update app
 
 ### Show dependencies
 nix flake show
@@ -150,7 +162,7 @@ documentation](https://nix.dev/guides/recipes/direnv) and [Setting up a
 Python development environment — nix.dev
 documentation](https://nix.dev/guides/recipes/python-environment)
 
-``` shell
+```shell
 
 # Activate shell with several programs
 nix-shell -p git neovim nodejs
@@ -167,7 +179,7 @@ nix-shell -p git --run "git --version" --pure -I nixpkgs=https://github.com/NixO
 
 Example at: <https://github.com/rust-lang/rustlings>
 
-``` shell
+```shell
 
 # Run nix-shell with shell.nix file below
 # to get a reproducible environment
@@ -220,7 +232,7 @@ shellHook = ''
 
 ## Home Manager
 
-``` shell
+```shell
 
 # Update home manager and create back up files if overwritting files
 home-manager switch -b backup
@@ -243,7 +255,7 @@ home-manager expire-generations -30days
 
 ## nh - nix helper
 
-``` shell
+```shell
 
 # Search for a Nix package
 nh search <query>
@@ -289,21 +301,30 @@ Nix.dev](https://nix.dev/tutorials/nixos/building-and-running-docker-images.html
 and flake version from [Docker Has One BIG Problem - DevOps Toolbox -
 YouTube](https://www.youtube.com/watch?v=iGHmNe9JwwY)
 
-See nix.dev for a sample `hello-container.nix`
+Sample `hello-container.nix`
 
-``` shell
+```shell
 
 # Option 1 Stable Nix
 nix-build hello-container.nix
 docker load < result
 
 # Option 2 Nix with flakes
-# Add all files to git and lock dependencies from flake.nix
+# Add files to git and lock dependencies from flake.nix with:
 nix flake lock
 nix build .#packages.86_64-linux.image
 docker load - i result
 
 ```
+
+Use `nixos-rebuild switch` with `--target-host` can deploy a nix built
+container to a remote host where the container image is in the
+`flake.nix` of the deployed application as described in [Why I'm no
+longer using Docker (on a VPS) - Dreams of Code -
+YouTube](https://www.youtube.com/watch?v=zCzQ88aXV4g). The video
+concludes that [Nix
+containers](https://wiki.nixos.org/wiki/NixOS_Containers) can do away
+with Docker containers and provide isolation.
 
 ## See Also
 

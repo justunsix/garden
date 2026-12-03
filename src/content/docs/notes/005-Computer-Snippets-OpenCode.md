@@ -8,7 +8,7 @@ Source: [OpenCode Documentation](https://opencode.ai/docs)
 
 Terminal User Interface (TUI) Commands
 
-``` shell
+```shell
 
 # Connect to a provider, for example Amazon Bedrock, Anthropic, Azure, GitHub Copilot, OpenAI, Ollama and others
 /connect
@@ -46,7 +46,7 @@ Terminal User Interface (TUI) Commands
 /exit
 /q
 
-# Switch agents like plan, build
+# Switch agents like built in plan, build
 /agent
 
 # Reference file with @
@@ -59,7 +59,7 @@ Review @README.md#5-10
 
 ## Command Line Interface (CLI)
 
-``` shell
+```shell
 
 # Open opencode with directory as context
 opencode
@@ -87,7 +87,7 @@ GitHub](https://github.com/microsoft/skills?tab=readme-ov-file#mcp-servers),
 [Install Terraform MCP
 locally](https://github.com/hashicorp/terraform-mcp-server) with
 `go install github.com/hashicorp/terraform-mcp-server/cmd/terraform-mcp-server@main`
-or package manager/nix.
+or a package manager.
 
 ``` json
 
@@ -107,6 +107,50 @@ or package manager/nix.
     }
 }
 
+```
+
+### Playwright MCP
+
+`opencode.jsonc` in project folder for Opencode to read from [Playwright
+MCP \| Playwright](https://playwright.dev/docs/getting-started-mcp) and
+[MCP servers \| OpenCode](https://opencode.ai/docs/mcp-servers/)
+
+``` json
+
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "playwright": {
+        "type": "local",
+        "command": ["npx", "@playwright/mcp@latest"],
+      },
+    },
+  },
+}
+
+```
+
+Optional using Chromium headless installed on operating system.
+
+``` json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "playwright": {
+        "type": "local",
+        "command": [
+          "npx",
+          "@playwright/mcp@latest",
+          "--executable-path",
+          "/home/user1/.nix-profile/bin/chromium",
+          "--headless",
+        ],
+      },
+    },
+  },
+}
 ```
 
 ## References

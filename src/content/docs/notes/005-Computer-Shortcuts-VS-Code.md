@@ -86,9 +86,10 @@ Shortcuts](id:bdb62bfe-56b7-4c13-a1e4-9f91cf4e0bb5)
 
 ### GitHub Copilot Extension
 
-| Description | Shortcut        |
-|-------------|-----------------|
-| Chat, Open  | Chat: Open Chat |
+| Description     | Shortcut                          |
+|-----------------|-----------------------------------|
+| Chat, Open      | Chat: Open Chat or Ctrl + Alt + i |
+| Chat, plan mode | /plan                             |
 
 #### Chronicle (AI Chat Sessions Database)
 

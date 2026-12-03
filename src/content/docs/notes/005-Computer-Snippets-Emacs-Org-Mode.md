@@ -47,30 +47,9 @@ The Org website [fn:50] now looks a lot better than it used to.
 
 # Turn on inline images in Org Mode anywhere in buffer
 # https://orgmode.org/manual/In_002dbuffer-Settings.html
-,,#+STARTUP: inlineimages
+,#+STARTUP: inlineimages
 
 ```
-
-## Org Citations
-
-``` org
-
-# Citation of a specific source
-My personal notes from [[https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026][FIFA 2026 Canada, Mexico, US]] volunteer training portal [cite:@fifa2026volelearn]
-
-# Citation with page number
-[cite:see @key p. 123]
-
-# Multiple citations
-[cite:@key1;@key2;@key3]
-
-# Print bibliography contains works cited in the org document
-#+print_bibliography:
-
-```
-
-- Org citation use tutorials from \[cite:@dentonBasicCitationsOrg2024;
-  @tecJuly20212021\]
 
 ## Other Languages with org-babel like Python, Nu, SQL
 
@@ -79,7 +58,7 @@ My personal notes from [[https://www.fifa.com/en/tournaments/mens/worldcup/canad
 # Run a specific program using :shebang
 # https://orgmode.org/worg/org-contrib/babel/languages/ob-doc-shell.html
 # For example nushell
-,,#+begin_src sh :shebang #!/home/user/.nix-profile/bin/nu :results output
+,#+begin_src sh :shebang #!/home/user/.nix-profile/bin/nu :results output
 ls
 #+end_src
 
@@ -308,7 +287,7 @@ Hurl](https://blog.wilcoxd.com/2025/04/03/Org-Mode-and-Hurl/), requires
 [hurl-mode](https://github.com/JasZhe/hurl-mode) or run commands using
 :shebang or regular shell
 
-``` hurl
+```hurl
 GET https://swapi.dev/api/people/1/
 
 HTTP/2 200
@@ -316,7 +295,7 @@ HTTP/2 200
 
 Using hurl for passing variables
 
-``` hurl
+```hurl
 GET {{hostname}}/api/people/1
 ```
 
@@ -325,7 +304,7 @@ GET {{hostname}}/api/people/1
 Activate `inlineimages` in org-mode and output image file and adjust
 width for better viewing
 
-``` plantuml
+```plantuml
 @startuml
 class Animal {
   +String name
@@ -439,8 +418,12 @@ select * from greeting;
       );
     ```
 
-## References
+## Org Citations
 
-<div id="refs">
+See [Emacs Org Mode Snippets -
+Citations](/garden/notes/005-computer-snippets-emacs-org-mode-citations)
 
-</div>
+## See Also
+
+- [Emacs Org Mode Snippets -
+  Citations](/garden/notes/005-computer-snippets-emacs-org-mode-citations)
