@@ -6,7 +6,7 @@ title: Linux Clipboard xsel, wl-clipboard
 
 ## wl-clipboard on Wayland
 
-``` shell
+```shell
 
 # Copy a simple text message:
 wl-copy Hello world!
@@ -33,7 +33,7 @@ wl-paste --watch nc paste.example.org 5555
 
 ## xsel on X11 Windows and XWayland
 
-``` shell
+```shell
 
 # Paste output of working directory to X clipboard
 pwd | xsel --clipboard

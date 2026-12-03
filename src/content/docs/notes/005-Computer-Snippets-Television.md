@@ -4,7 +4,7 @@ id: 464e217b-0754-456e-9b6b-d3d954917af5
 title: Television Snippets
 ---
 
-``` shell
+```shell
 
 # Search for files which is the default channel
 tv files
@@ -19,7 +19,7 @@ tv list-channels
 
 ## Channel specific search
 
-``` shell
+```shell
 
 tv alias # Shell aliases
 tv apt-package # Search apt packages
@@ -48,7 +48,7 @@ tv zoxide # Change directory
 
 ## Applying with other commands
 
-``` shell
+```shell
 
 # Open a file with editor
 vim (tv files)
@@ -68,13 +68,13 @@ tmux attach -t (tv tmux-sessions)
 
 ## Television search patterns
 
-| Matcher   | Pattern                                        |
-|-----------|------------------------------------------------|
-| Fuzzy     | foo                                            |
-| Substring | 'foo / !foo to negate                          |
-| Prefix    | <sup>foo</sup> / !<sup>foo</sup> to negate     |
-| Suffix    | foo\$ / !foo\$ to negate                       |
-| Exact     | <sup>foo</sup>\$ / !<sup>foo</sup>\$ to negate |
+| Matcher   | Pattern                              |
+|-----------|--------------------------------------|
+| Fuzzy     | foo                                  |
+| Substring | 'foo / !foo to negate                |
+| Prefix    | ^foo / !<sup>foo</sup> to negate     |
+| Suffix    | foo\$ / !foo\$ to negate             |
+| Exact     | ^foo\$ / !<sup>foo</sup>\$ to negate |
 
 Use spaces to combine patterns like `car 'bike !^car` which will fuzzy
 match car with exact substring bike, but not starting with car.

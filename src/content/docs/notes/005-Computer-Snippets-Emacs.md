@@ -4,7 +4,7 @@ id: f1e69dcf-1ee5-48c5-9efe-a05affb4236c
 title: Emacs Snippets
 ---
 
-``` shell
+```shell
 
 # Start GUI
 emacs &

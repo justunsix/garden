@@ -4,7 +4,7 @@ id: bd625f38-5dee-464e-bf0f-da6b57b0c52b
 title: Systemd, journal Snippets
 ---
 
-``` shell
+```shell
 
 # Show all running services
 systemctl status
@@ -37,7 +37,7 @@ systemctl cat|edit unit
 
 ## journalctl
 
-``` shell
+```shell
 
 # Show all messages matching PATTERN
 journalctl --grep=PATTERN

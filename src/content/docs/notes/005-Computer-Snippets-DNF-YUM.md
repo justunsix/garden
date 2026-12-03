@@ -10,7 +10,7 @@ Docs](https://docs.fedoraproject.org/en-US/quick-docs/dnf/)
 `dnf` can be used exactly as `yum` to search, install or remove
 packages.
 
-``` shell
+```shell
 
 # To search the repositories for a package type
 dnf search packagename

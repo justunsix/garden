@@ -4,7 +4,7 @@ id: dfacdd4d-a4e5-4f51-b672-0b7a8a873468
 title: sed (Stream Editor) Snippets
 ---
 
-``` shell
+```shell
 
 # [s]ubstitute all occurrences of "apple" with "mango" on all lines, print to stdout, use basic regex
 command | sed 's/apple/mango/g'
@@ -48,5 +48,8 @@ sed -i 's#- \[641#- [640 Home and family management](home.md) \n- [641#g' index.
 
 # Append a string (\a) after a known string in place (-i) in file
 sed -i "/Known-string/a Inserted-String" myfile.txt
+
+# Append a new line [a\] with text new line with a string after a known string in the previous line
+sed -i '/known string/a\new line' file
 
 ```

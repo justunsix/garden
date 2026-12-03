@@ -4,7 +4,7 @@ id: 68fa2f78-3752-4893-93a9-0979bee579f4
 title: Golang Snippets
 ---
 
-``` shell
+```shell
 
 # Version
 go version

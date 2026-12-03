@@ -4,7 +4,7 @@ id: c430e255-a071-45a5-873c-da3104149bdc
 title: Minikube Snippets
 ---
 
-``` shell
+```shell
 
 # Help
 minikube

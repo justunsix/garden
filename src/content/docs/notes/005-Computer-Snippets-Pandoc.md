@@ -81,7 +81,7 @@ with the additional parameter `--lua-filter=remove-header-attr.lua`.
 
 ## Org to Markdown, Org to HTML
 
-``` shell
+```shell
 
 # Org to Markdown (MD)
 # -s stands for standalone. It produces output with an appropriate header and footer (e.g., a set of HTML tags surrounding the body).
@@ -114,7 +114,7 @@ end
 
 ## Org to HTML
 
-``` shell
+```shell
 
 # Org to HTML
 pandoc -s input.org -o output.html
@@ -130,7 +130,7 @@ pandoc -s (fzf) --css=basic-org.css --standalone -o output.html; firefox output.
 Recommend download the page using `curl` or using a browser and reader
 mode to extract just the content for the page.
 
-``` shell
+```shell
 
 pandoc -s input.html -f html -t org -o output.org
 
@@ -147,7 +147,7 @@ pandoc -f docx -t org -o converted.org toconvert.docx --lua-filter=remove-header
 
 ## Docx / Rich / ODT Text
 
-``` shell
+```shell
 # Convert a docx file contents to markdown and send to Windows clipboard
 pandoc -s .\clipboard.docx -t markdown | Set-Clipboard
 
@@ -160,7 +160,7 @@ pandoc -s .\clipboard.docx -t markdown-simple_tables-multiline_tables-grid_table
 
 ## Docx with Tables
 
-``` shell
+```shell
 # Like above, but deal output in a table format compatible with Github flavour markdown.
 # Note you have to adjust the output depending on the docx as well
 pandoc .\clipboard.docx -f docx -t markdown-simple_tables-multiline_tables-grid_tables | Set-Clipboard
@@ -181,7 +181,7 @@ can be used in an arbitrary browser. Example below using PowerShell and
 piping to
 [Set-Clipboard](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/set-clipboard?view=powershell-7.1)
 
-``` shell
+```shell
 
 ## xclip -o... : retrieve information from clipboard
 ## xclip -selection clipboard : data piped back to clipboard
@@ -192,9 +192,9 @@ xclip -o -t text/html | pandoc -f html -t org --wrap=none | sed 's/\\\\//g' | xc
 
 ```
 
-## Citations and Bibliography
+## Pandocs Citations and Bibliography
 
-``` shell
+```shell
 
 # --biblatex: citation method
 # --citproc: set cite-method, with it pandoc can automatically generate citations and a bibliography in a number of styles
@@ -343,7 +343,7 @@ pandoc -s example30.docx -t markdown -o example35.md
 Source: [Pandoc Manual, Slide
 Shows](https://pandoc.org/MANUAL.html#slide-shows)
 
-``` shell
+```shell
 
 # Create slide show
 pandoc -t FORMAT -s source.txt -o output.html

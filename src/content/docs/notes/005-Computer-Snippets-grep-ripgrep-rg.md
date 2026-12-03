@@ -4,7 +4,7 @@ id: 6e48cb97-82cb-40b9-ad4e-0ecc70d13b7b
 title: Grep, ripgrep rg Snippets
 ---
 
-``` shell
+```shell
 
 # Search for a regexp pattern, literal '-foo'
 rg -e -foo
@@ -55,7 +55,7 @@ rg '<title>(.*)</title>' test.html -r '$1'
 
 ## Grep
 
-``` shell
+```shell
 
 # Search all files in current directory
 grep PATTERN *

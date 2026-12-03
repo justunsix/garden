@@ -4,7 +4,7 @@ id: f6eac044-2ed3-4bbb-8578-61d95ba6ba22
 title: Vagrant Snippets
 ---
 
-``` shell
+```shell
 
 # Create a new Vagrantfile with image
 vagrant init hashicorp/bionic64
@@ -69,7 +69,7 @@ vagrant box remove hashicorp/bionic64
 
 ## Proxy
 
-``` shell
+```shell
 
 # Enable proxy support using plugin
 # See instructions at https://github.com/tmatilai/vagrant-proxyconf

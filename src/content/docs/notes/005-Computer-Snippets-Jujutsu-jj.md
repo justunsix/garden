@@ -5,7 +5,7 @@ id: 239e3c3d-41de-4590-94c5-5ee81753c3e5
 title: Jujutsu jj Snippets
 ---
 
-``` shell
+```shell
 
 # Initialize or clone existing repository with git backend
 jj git init

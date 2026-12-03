@@ -7,7 +7,7 @@ title: kubectl, oc Openshift, Other K8s related command Snippets, Other
 
 ## Kubectl
 
-``` shell
+```shell
 
 # Check kubeconfig
 kubectl config view
@@ -137,7 +137,7 @@ kubectl auth can-i create deployments -n dev
 
 ### Kubectl Node management
 
-``` shell
+```shell
 
 # See nodes
 kubectl get node
@@ -161,7 +161,7 @@ kubectl drain foo --grace-period=900 --delete-emptydir-data --ignore-daemonsets
 
 ### Kubectl Shell Settings
 
-``` shell
+```shell
 
 # Set default kubectl editor
 export KUBE_EDITOR="nvim"
@@ -175,7 +175,7 @@ alias k=kubectl
 
 ### Prometheus Operator
 
-``` shell
+```shell
 
 # View rules in specific namespace
 kubectl get PrometheusRule -n monitoring
@@ -187,7 +187,7 @@ kubectl get PrometheusRule -n monitoring
 Source: [Chapter 2. OpenShift CLI (oc) \| Red Hat Product
 Documentation](https://docs.redhat.com/en/documentation/openshift_container_platform/latest/html/cli_tools/openshift-cli-oc)
 
-``` shell
+```shell
 
 # Login (requires version >= 4.14)
 oc login
@@ -228,7 +228,7 @@ oc exec -it prod-connect-cluster-dbz-connect-0 -- curl -v telnet://10.33.33.33:1
 
 ## Kubectx, Kubens - Switch k8s clusters, namespaces
 
-``` shell
+```shell
 
 # Switch cluster/context name
 kubectx <context_name>
@@ -243,7 +243,7 @@ kubens <namespace>
 
 ## Stern - tail pods
 
-``` shell
+```shell
 
 stern <pod-name>
 
@@ -256,7 +256,7 @@ stern --container <container-name> <pod-name>
 
 Source: [k9s Commands](https://k9scli.io/topics/commands/)
 
-``` shell
+```shell
 
 # Open to current cluster/context
 k9s

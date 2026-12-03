@@ -6,7 +6,7 @@ title: Python Snippets
 
 ## Command Line Snippets
 
-``` shell
+```shell
 
 # Active an environment
 ## Linux Ubuntu
@@ -367,7 +367,7 @@ _ = call("clear" if os.name == "posix" else "cls")
 
 ### Jupyter notebooks
 
-``` shell
+```shell
 
 # Start Jupyter Notebook in current directory
 jupyter notebook

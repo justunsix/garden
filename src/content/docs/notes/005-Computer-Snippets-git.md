@@ -208,7 +208,7 @@ git gc
 
 ## Create a new repository - git init, add
 
-``` shell
+```shell
 
 #1: Create a folder for this project on your local hard drive
 mkdir my-project
@@ -239,7 +239,7 @@ git add *todo*.txt
 Source:
 <https://stackoverflow.com/questions/10603671/how-to-add-a-local-repo-and-treat-it-as-a-remote-repo>
 
-``` shell
+```shell
 
 git init --bare ~/repos/myproject.git
 cd /path/to/existing/repo
@@ -251,7 +251,7 @@ git push origin main
 
 ## Reset, Revert Changes - git reset
 
-``` shell
+```shell
 
 # "Reset repository to the latest remote
 git fetch origin
@@ -371,7 +371,7 @@ for more options than the ones listed here.
 
 ### Option: Use SSH Configuration (~/.ssh.config)
 
-``` shell
+```shell
 
 # Set host and specific key you want to use
 # ~/.ssh/config
@@ -386,7 +386,7 @@ Host github.com
 
 #### Option is using host aliases for multiple identity
 
-``` shell
+```shell
 
 # ~/.ssh/config
 
@@ -430,14 +430,14 @@ git remote set-url origin git@github-work:MyCompany/ProjectRepo.git
 - Permissions: Ensure your `~/.ssh/config file` permissions are
   restricted only to your user with `chmod 600 ~/.ssh/config`
 
-### Option: Using the GIT<sub>SSHCOMMAND</sub> Environment Variable, Session Based Change
+### Option: Using the GIT<sub>SSH</sub>\_COMMAND Environment Variable, Session Based Change
 
 This option is available in Git version 2.3.0 and later. The
-GIT<sub>SSHCOMMAND</sub> environment variable sets the SSH command that
-git uses and can use the `-i` flag to point to a key file to use. It is
-useful for temporary changes and scripts.
+GIT<sub>SSH</sub>\_COMMAND environment variable sets the SSH command
+that git uses and can use the `-i` flag to point to a key file to use.
+It is useful for temporary changes and scripts.
 
-``` shell
+```shell
 
 # Run a single git command using a specific key
 GIT_SSH_COMMAND='ssh -i /path/to/private_key -o IdentitiesOnly=yes' git clone user@host:repo.git
@@ -464,12 +464,12 @@ set "GIT_SSH_COMMAND=ssh -i C:\path\to\private_key -o IdentitiesOnly=yes"
 ### Option: Using the core.sshCommand Git Configuration Setting
 
 This option is available in Git 2.10.0 and later. It is like setting the
-GIT<sub>SSHCOMMAND</sub> in the git configuration for a repository or
+GIT<sub>SSH</sub>\_COMMAND in the git configuration for a repository or
 globally.
 
 #### Per-Repository Configuration
 
-``` shell
+```shell
 
 cd /path/to/your/repo
 git config core.sshCommand 'ssh -i /path/to/private_key -o IdentitiesOnly=yes'
@@ -485,7 +485,7 @@ You can set the configuration temporarily for the \`clone\` command
 using the \`-c\` flag, and then optionally make it permanent within the
 newly cloned repository:
 
-``` shell
+```shell
 
 # Clone using the specified key
 git clone -c core.sshCommand="ssh -i /path/to/private_key -o IdentitiesOnly=yes" user@host:repo.git new-repo-dir
@@ -514,7 +514,7 @@ subset of files in a repository
 
 Recommend option 3 for large repositories
 
-``` shell
+```shell
 
 # Option 1: Git clone and sparse-checkout to only clone specific files
 git clone --no-checkout repository_url

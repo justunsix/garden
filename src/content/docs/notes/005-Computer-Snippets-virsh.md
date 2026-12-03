@@ -7,7 +7,7 @@ id: c1c4ab8d-3e7a-476c-b375-1f974e1750dc
 title: virsh - guest domain virtual machine management Snippets
 ---
 
-``` shell
+```shell
 
 # Connect to a hypervisor session interactively
 virsh --connect qemu:///system|qemu:///session|xen:///system|lxc:///system|...

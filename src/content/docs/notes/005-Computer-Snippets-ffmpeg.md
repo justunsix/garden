@@ -125,7 +125,7 @@ ffmpeg -i input.mp4 -vf fps=10,scale=400:-1 -r 10 output.gif
 
 ## Script to extract audio of mp4 videos in directory into mp3 files
 
-``` shell
+```shell
 
 lc_convert_video_to_audio() {
 

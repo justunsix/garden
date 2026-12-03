@@ -131,14 +131,14 @@ commands.
 
 - Copy previous 2 lines and current line: `:-2,t`
 - Move line down: `:m+1`, move line up 2 `:m-2`
-- Append \\ to all lines in buffer: `:%norm A\\`
+- Append \\\\ to all lines in buffer: `:%norm A\\`
 - In Python, comment all lines with the word print: `:g/print/norm I#`
 - Find all lines with the pattern beg.\*tab (e.g. \begin{tabular}) and
-  go to line before and append \\ to line: `g/beg.*tab/norm kA\\`
+  go to line before and append \\\\ to line: `g/beg.*tab/norm kA\\`
   - Find all the lines matching the pattern beg.\*tab (a way for me to
     match \begin{tabular} without having to type the whole thing).
   - For each of those lines, go to the preceding line.
-  - Append \\ to that line.
+  - Append \\\\ to that line.
 
 #### Global :g examples - act on range, pattern and Ex execute command
 
@@ -177,7 +177,7 @@ and =:h substitute
 Example in Vim command mode. grep uses external command, vimgrep uses
 internal to vim function.
 
-``` shell
+```shell
 
 # Grep in current file and open results
 grep PATTERN %
@@ -195,7 +195,7 @@ w results.txt
 
 Example in LazyVim
 
-``` shell
+```shell
 
 # Grep in current file and open results
 grep PATTERN %
@@ -273,7 +273,7 @@ Vim command mode:
 
 External Command Examples
 
-``` shell
+```shell
 
 # Execute shell command to list directory, then press enter to return to vim
 !ls
@@ -351,7 +351,7 @@ External Command Examples
 Vim also saves information automatically into a file when you close the
 editor
 
-``` shell
+```shell
 
 # Help
 ## Vim
@@ -388,7 +388,7 @@ editor
 
 ### Additional Commands
 
-``` shell
+```shell
 
 # Go to, line number in file
 :103
@@ -697,7 +697,7 @@ Source: :h registers, <https://www.brianstorti.com/vim-registers/>
 
 1.  Tags in Command mode
 
-    ``` shell
+    ```shell
 
     # Help
     :help tag
@@ -838,7 +838,7 @@ characters.
 | Completion, anything with 'complete' option | C-n        |
 | Completion, accept suggestion               | C-y        |
 
-See :h complete<sub>infomode</sub>
+See :h complete<sub>info</sub>\_mode
 
 ## Window management and movement
 

@@ -4,7 +4,7 @@ id: 445b9e5b-6983-4422-8f86-9e19f5933f7a
 title: Node Package Manager - npm, Performant npm (pnpm)
 ---
 
-``` shell
+```shell
 
 # Install dependencies
 npm install
@@ -49,7 +49,7 @@ npm cache clean --force
 
 ## Performant npm (pnpm)
 
-``` shell
+```shell
 
 # Install global package(s)
 pnpm add -g <pkg>
@@ -96,7 +96,7 @@ pnpm dlx @astrojs/upgrade
 
 ## Angular
 
-``` shell
+```shell
 
 # Install dependencies including Angular
 npm install

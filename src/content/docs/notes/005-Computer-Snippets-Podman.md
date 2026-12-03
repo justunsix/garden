@@ -4,7 +4,7 @@ id: cff51a5c-156b-4f2e-a49f-17a61dd46f76
 title: Podman Snippets
 ---
 
-``` shell
+```shell
 
 # List running containers
 podman ps
@@ -136,7 +136,7 @@ podman push myimage quay.io/username/myimage
 
 ## Podman Machines
 
-``` shell
+```shell
 
 # Podman machine host for Windows, macOS start
 podman machine start
@@ -163,7 +163,7 @@ podman system connection list
 Source: [Windows \| Podman
 Desktop](https://podman-desktop.io/docs/installation/windows-install)
 
-``` shell
+```shell
 
 # pwsh: Enable WSL Feature without default Ubuntu Linux
 wsl --update
@@ -186,7 +186,7 @@ Source: <https://podman-desktop.io/docs/minikube>
 In podman desktop extensions, install minikube extension and make sure
 minikube is installed
 
-``` shell
+```shell
 
 # Check profiles if any
 minikube profile list

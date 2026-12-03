@@ -4,7 +4,7 @@ id: be176cf7-6494-42aa-9532-eb91cd3cc573
 title: Espanso Text Expander Snippets
 ---
 
-``` shell
+```shell
 
 # Register espanso as a systemd service (required only once)
 espanso service register

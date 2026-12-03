@@ -5,7 +5,7 @@ id: 17e6686e-93a5-4c52-81b6-5b0a250d4331
 title: Zellij Snippets
 ---
 
-``` shell
+```shell
 
 # Start with minimal user interface
 zellij --layout compact

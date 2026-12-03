@@ -9,7 +9,7 @@ Kokoro model, supporting multiple languages, voices (with blending), and
 various input formats including EPUB books and PDF documents ·
 GitHub](https://github.com/nazdridoy/kokoro-tts?tab=readme-ov-file)
 
-``` shell
+```shell
 
 # Install using uv (recommended) and download model files
 uv tool install kokoro-tts

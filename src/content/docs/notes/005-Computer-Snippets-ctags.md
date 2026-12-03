@@ -7,7 +7,7 @@ title: ctags Snippets
 
 Commands are for [Universal Ctags](https://docs.ctags.io/en/latest/)
 
-``` shell
+```shell
 
 # generate tags file for Vim
 ctags -R --languages=Rust --exclude=target --exclude=.git --verbose .

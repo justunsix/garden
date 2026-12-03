@@ -13,7 +13,7 @@ accounts and roles.
 
 ## Environment Settings
 
-``` shell
+```shell
 
 # Environment variable settings, set keys
 ## AWS KMS - Export key using SOPS_KMS_ARN environment variable
@@ -34,7 +34,7 @@ $env.SOPS_GPG_EXEC = 'gpg --homedir /c/.gnupg'
 
 ## Decryption and Secrets Usage
 
-``` shell
+```shell
 
 # Create or Edit file in place with encryption and decryption, sops will using $EDITOR environment variable for editing or command flags for configuration
 sops edit testfile.yaml
@@ -62,7 +62,7 @@ sops edit example.yaml
 
 ## Encryption
 
-``` shell
+```shell
 
 # Using AWS KMS
 ## Set AWS KMS environment variables
@@ -108,7 +108,7 @@ sops encrypt inputfile --output output.sops
 
 ## Key Management
 
-``` shell
+```shell
 
 # Add or remove and update keys based on .sops.yaml configuration file changes
 ## Use add and remove keys with --add-kms, --add-pgp, --add-gcp-kms, --add-azure-kv, --rm-kms, --rm-pgp, --rm-gcp-kms and --rm-azure-kv can be used to add and remove keys from a file

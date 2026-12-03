@@ -7,7 +7,7 @@ title: LogQL
 Source: [Log Queries \| Grafana Loki LogQL
 Documentation](https://grafana.com/docs/loki/latest/query/log_queries/)
 
-``` logql
+```logql
 
 # Check logs with type error in pod
 { kubernetes_pod_name = "prod-connect-cluster-0" }

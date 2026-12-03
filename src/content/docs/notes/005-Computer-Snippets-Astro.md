@@ -6,7 +6,7 @@ title: Astro Snippets
 
 ## Managing Projects
 
-``` shell
+```shell
 
 # Create with npm a new project, pnpm and yarn also available
 npm create astro@latest

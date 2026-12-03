@@ -4,7 +4,7 @@ id: a3c30671-2f49-4952-9cb4-a5b4087bf8b3
 title: GitHub CLI Snippets
 ---
 
-``` shell
+```shell
 
 # Start interactive setup
 gh auth login

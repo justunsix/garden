@@ -7,7 +7,7 @@ title: Worktrunk Snippets
 Source: [Worktrunk — Git Worktree Manager for AI Agent
 Workflows](https://worktrunk.dev/)
 
-``` shell
+```shell
 
 # List worktrees with status, with all attributes (--full)
 wt list

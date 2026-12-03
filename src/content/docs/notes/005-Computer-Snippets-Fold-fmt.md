@@ -7,7 +7,7 @@ title: Fold and fmt snippets
 
 ## Fold
 
-``` shell
+```shell
 
 # View file and fold lines are 60 characters and on spaces
 cat file.txt | fold -s -w 60
@@ -20,7 +20,7 @@ fold -s -w 60 < file.txt > foldedfile.txt
 
 ## Fmt
 
-``` shell
+```shell
 
 # Reformat file
 fmt file.txt

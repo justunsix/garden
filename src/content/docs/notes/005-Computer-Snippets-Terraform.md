@@ -4,7 +4,7 @@ id: fcf890d9-149a-4c8c-80c8-ab2e2417fad8
 title: Terraform Snippets
 ---
 
-``` shell
+```shell
 
 # Initialize a new or existing Terraform configuration:
 terraform init

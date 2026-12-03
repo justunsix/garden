@@ -32,7 +32,7 @@ ucrt64
 Then install [rust tool chain in
 MSYS2](https://packages.msys2.org/packages/mingw-w64-ucrt-x86_64-rust):
 
-``` shell
+```shell
 
 # Install rust toolchain
 pacman --noconfirm -Syu mingw-w64-ucrt-x86_64-rust

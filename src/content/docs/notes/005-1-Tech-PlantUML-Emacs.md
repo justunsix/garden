@@ -14,7 +14,7 @@ architecture](/garden/notes/004-computer-tech-architecture-c4-model-for-software
 [C4 model for visualising software
 architecture](id:ac2b410e-5d70-4216-88b4-51b9dc492ad6)
 
-``` elisp
+```elisp
 ;; Disable prompt on code block execution in org-babel
 (setq org-confirm-babel-evaluate nil)
 ```
@@ -34,7 +34,7 @@ architecture](id:ac2b410e-5d70-4216-88b4-51b9dc492ad6)
 - For side by side development and viewing of the diagram, use
   `tear-off-window` to move the preview window to a separate frame
 
-``` plantuml
+```plantuml
 
 Alice -> Bob: test
 

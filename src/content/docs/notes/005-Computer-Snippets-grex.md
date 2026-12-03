@@ -4,7 +4,7 @@ id: 4bb2d854-a1f0-44c8-8bfe-f3de31658ab2
 title: grex Snippets
 ---
 
-``` shell
+```shell
 
 # Generate a simple `regex to match exact strings
 grex space_separated_strings

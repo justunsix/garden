@@ -26,7 +26,7 @@ interested in, like files on a USB drive you want to eject
 
 Called "F-user"
 
-``` shell
+```shell
 
 # Check process IDs holding a file/directory
 fuser /media/user/my_folder

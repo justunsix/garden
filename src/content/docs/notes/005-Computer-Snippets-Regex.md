@@ -9,7 +9,7 @@ Source: [Regular expression syntax cheat sheet - JavaScript \|
 MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Cheatsheet) -
 Regex syntax and explanations with examples
 
-``` shell
+```shell
 
 # Match any single character except new line, like a wild card
 .
@@ -220,7 +220,7 @@ YouTube](https://youtu.be/UI3w3Ttw9Xo)
 
 Install `grep` or `ripgrep` for tests
 
-``` shell
+```shell
 
 # Create a file with a sentence for using regex
 cat <<EOF > test.md

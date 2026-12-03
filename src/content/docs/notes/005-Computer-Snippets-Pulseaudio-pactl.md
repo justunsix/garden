@@ -4,7 +4,7 @@ id: 43f11284-372d-42fe-aaaa-9f9dea5093b4
 title: Pulseaudio-pactl Snippets
 ---
 
-``` shell
+```shell
 
 # List available audio output devices (sinks)
 pactl list short sinks

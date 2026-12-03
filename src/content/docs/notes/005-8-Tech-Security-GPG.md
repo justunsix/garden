@@ -307,7 +307,7 @@ verification \[fn:2\] \[fn:3\].
 
 #### Generating a new key pair
 
-``` shell
+```shell
 
 gpg --version
 

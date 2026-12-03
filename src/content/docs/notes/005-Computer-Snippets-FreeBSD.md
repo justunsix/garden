@@ -5,7 +5,7 @@ id: 5b7e09a7-3a72-4200-b6f6-fd0d4fb2d377
 title: FreeBSD Snippets
 ---
 
-``` shell
+```shell
 
 # Check or install pkg
 pkg
@@ -50,7 +50,7 @@ doas pkg install firefox
 See FreeBSD virtual machine provisioning scripts at [Justin Tung /
 DevOps Tests - GitLab](https://gitlab.com/justunsix/devops-tests)
 
-``` shell
+```shell
 
 # Get root access
 su

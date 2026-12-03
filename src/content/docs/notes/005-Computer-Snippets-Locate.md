@@ -5,7 +5,7 @@ id: 4bb55697-f217-4460-b29b-57d021a951a6
 title: Locate Snippets
 ---
 
-``` shell
+```shell
 
 # Update Locate index database
 sudo updatedb

@@ -7,7 +7,7 @@ title: Kamal Snippets
 Source: Introduction video and documentation from [Kamal — Deploy web
 apps anywhere](https://kamal-deploy.org/)
 
-``` shell
+```shell
 
 # Example setup of a web application and test run
 docker build -t myapp .

@@ -4,7 +4,7 @@ id: df000228-d572-4544-8dcb-86f94b1cd346
 title: SSH Snippets
 ---
 
-``` shell
+```shell
 
 # Create a private and public key
 ssh-keygen
@@ -35,7 +35,7 @@ Source: [Generating a new SSH key and adding it to the ssh-agent -
 GitHub
 Docs](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 
-``` shell
+```shell
 
 # Run ssh agent in background
 eval "$(ssh-agent -s)"

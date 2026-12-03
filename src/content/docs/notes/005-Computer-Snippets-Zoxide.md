@@ -4,7 +4,7 @@ id: 6796a6b4-fa8d-47e9-ac81-5c602c9a439d
 title: Zoxide Snippets
 ---
 
-``` shell
+```shell
 
 # Help
 zoxide --help

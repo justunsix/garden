@@ -4,7 +4,7 @@ id: 2a52ab2a-7857-4b15-8f5a-dbeffc23f6eb
 title: fd find Snippets
 ---
 
-``` shell
+```shell
 
 # Find a pattern with fd followed by a pattern to search
 fd pattern

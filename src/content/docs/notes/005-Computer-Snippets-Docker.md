@@ -170,7 +170,7 @@ Prior to the last
 `COPY . . = command, make sure to ignore unneeded files in the =.dockerignore`
 file
 
-``` dockerignore
+```dockerignore
 
 node_modules/
 .git/

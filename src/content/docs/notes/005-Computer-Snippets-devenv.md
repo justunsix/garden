@@ -5,7 +5,7 @@ id: a6f31ac1-d323-4a39-9a8e-0a20528254fd
 title: devenv Snippets
 ---
 
-``` shell
+```shell
 
 # Initialize the environment, for example create project files
 devenv init

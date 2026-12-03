@@ -8,7 +8,7 @@ title: Azure CLI Snippets
 - Use help and portal UI for help with values like types and resource
   IDs
 
-``` shell
+```shell
 
 # Log in with interactive prompt
 az login
@@ -31,7 +31,7 @@ az account show
 
 ### Azure Kubernetes Service
 
-``` shell
+```shell
 
 # Set cluster subscription, get cluster credentials and use kubectl commands
 az account set --subscription sub1

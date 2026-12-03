@@ -4,7 +4,7 @@ id: b9c15120-7b17-427c-9f08-e12e2678e0b7
 title: Emacs eshell Snippets
 ---
 
-``` elisp
+```elisp
 
 ;; Check command being used with which
 which ls

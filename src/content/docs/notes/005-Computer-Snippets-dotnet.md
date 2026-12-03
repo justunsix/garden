@@ -6,7 +6,7 @@ title: dotnet .NET Snippets
 
 Install appropriate SDK or runtime for the application
 
-``` shell
+```shell
 
 # Build application
 dotnet build

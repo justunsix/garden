@@ -99,7 +99,7 @@ j and k are bound to scrollline 10 and -10 respectively
 | Run highlighted completion and keep command mode open | Ctrl + Enter |
 | Copy highlighted completion to clipboard | Ctrl + o yy |
 
-``` text
+```text
 
 # Open help
 :help
@@ -143,7 +143,7 @@ composite [commmand 1] | [command 2]
 
 ### Settings, Key bindings
 
-``` text
+```text
 
 # Search for a setting
 :apropos

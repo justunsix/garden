@@ -4,7 +4,7 @@ id: 07f45cae-d59f-4fb7-b5c1-cce6c89636e8
 title: mpv Snippets
 ---
 
-``` shell
+```shell
 
 # Play internet video
 mpv "https://www.youtube.com/watch?v=VPMyBOqCcsw"

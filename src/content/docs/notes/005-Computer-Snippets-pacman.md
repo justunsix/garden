@@ -4,7 +4,7 @@ id: ede4ca2a-ec67-4c86-ab79-71cc7a62584f
 title: pacman Snippets
 ---
 
-``` shell
+```shell
 
 # Search a package
 pacman -Ss package
@@ -34,7 +34,7 @@ rm /var/lib/pacman/db.lck
 
 ## Arch User Repository (AUR) Helpers
 
-``` shell
+```shell
 
 # Build from manually downloaded AUR repository
 makepkg -si

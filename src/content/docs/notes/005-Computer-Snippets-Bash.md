@@ -4,7 +4,7 @@ id: 157bbbb3-97c0-45b4-8f72-bbf0d1e3a934
 title: Bash Snippets
 ---
 
-``` shell
+```shell
 
 # Indicate use of bash in shell script
 #!/usr/bin/env bash

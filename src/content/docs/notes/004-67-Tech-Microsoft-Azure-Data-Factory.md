@@ -157,7 +157,7 @@ Learn](https://learn.microsoft.com/en-us/azure/data-factory/create-self-hosted-i
 - IR tasks may fail if FIPS-compliant encryption is enabled, if so,
   disable it.
 
-  ``` plantuml
+  ```plantuml
   @startuml
 
   title Data flow steps for copying with a self hosted integration runtime

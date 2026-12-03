@@ -4,7 +4,7 @@ id: c112c6bb-197d-40c0-8f8a-1facb0092a38
 title: bat Snippets
 ---
 
-``` shell
+```shell
 
 # View file
 bat main.rs

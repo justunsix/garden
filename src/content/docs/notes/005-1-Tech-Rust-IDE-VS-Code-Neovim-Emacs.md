@@ -52,7 +52,7 @@ book](https://doc.rust-lang.org/book/ch01-01-installation.html).
 Install components for rust development using the `rustup` command line
 interface and check settings:
 
-``` shell
+```shell
 
 # Install rust formatter, linter, and language server
 rustup component add rustfmt clippy rust-analyzer
@@ -75,7 +75,7 @@ Description of rust components installed:
 Keep your Rust installation up to date with the latest version by
 running:
 
-``` shell
+```shell
 
 rustup update
 
@@ -148,7 +148,7 @@ flag is optional and requires
 The `rustup` install includes the full Rust documentation set locally
 installed on your machine by running:
 
-``` shell
+```shell
 
 rustup doc
 
@@ -299,7 +299,7 @@ clippy will provide more tips.
 Clippy can be used manually to check files in the current project root
 directory with:
 
-``` shell
+```shell
 
 cargo clippy
 

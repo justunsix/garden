@@ -5,7 +5,7 @@ id: 7ed92686-1a85-46cc-8483-6fa1fc0587a2
 title: Helm Snippets
 ---
 
-``` shell
+```shell
 
 # List charts installed
 helm ls

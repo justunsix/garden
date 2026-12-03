@@ -39,7 +39,7 @@ See also: - [bat Snippets](/garden/notes/005-computer-snippets-bat)
 More information:
 [https://www.gnu.org/software/coreutils/manual/html_node/cat-invocation.html](https://www.gnu.org/software/coreutils/manual/html_node/cat-invocation.html).
 
-``` shell
+```shell
 
 # Print the contents of a file to `stdout`:
 cat path/to/file
@@ -67,7 +67,7 @@ cat path/to/file | program
 
 ## cd - Change directory
 
-``` shell
+```shell
 
 # Using echo $$ to find the pid from another shell
 # go to the current working directory of that shell using its PID
@@ -83,7 +83,7 @@ prevd
 
 ## cpumonitor cpupower to set CPU Governance
 
-``` shell
+```shell
 
 # https://documentation.ubuntu.com/server/explanation/performance/perf-tune-cpupower/
 
@@ -97,7 +97,7 @@ cpupower frequency-set -g performance
 
 ## column - columnate lists
 
-``` shell
+```shell
 
 # Format the output of a command for a 30 characters wide display:
 printf "header1 header2\nbar foo\n" | column --output-width {{30}}
@@ -132,7 +132,7 @@ Technology) tests
 
 Get the device identifiers for the disk(s) to scan
 
-``` shell
+```shell
 
 # List disks
 df -h
@@ -145,7 +145,7 @@ For later commands, `/dev/sdb` is the example disk to scan
 
 ### fsck
 
-``` shell
+```shell
 
 # First unmount the disk to scan
 sudo umount /dev/sdb
@@ -173,7 +173,7 @@ mount /dev/sdb
 
 ### smartctl
 
-``` shell
+```shell
 
 # Installed with apt
 sudo apt-get install smartmontools
@@ -190,7 +190,7 @@ print lines that match patterns
 Using grep on cwd files should use -r or specify the file(s), otherwise,
 grep assumes grep on standard input
 
-``` shell
+```shell
 
 # ignore case, include lines that match pattern
 grep -ir <pattern>
@@ -210,7 +210,7 @@ grep <pattern> *
 
 ## grub
 
-``` shell
+```shell
 
 #####################################################
 # List all grub entries
@@ -231,7 +231,7 @@ sudo grub-reboot 1
 
 ## htop - Process and task information
 
-``` shell
+```shell
 
 # Start `htop` displaying processes owned by a specific user:
 htop [-u|--user] username
@@ -248,7 +248,7 @@ htop [-s|--sort] sort_item
 
 For image to PDF conversions and OCR, recommend use img2pdf and ocrmypdf
 
-``` shell
+```shell
 
 img2pdf "$file" | ocrmypdf - "$file.pdf" --rotate-pages
 
@@ -256,7 +256,7 @@ ocrmypdf path/to/pdf output.pdf
 
 ```
 
-``` shell
+```shell
 
 # Join / Merge / combine several PDFs to new file output.pdf
 # https://www.omglinux.com/merge-pdf-files-on-linux/
@@ -292,7 +292,7 @@ done
 
 List information on available devices, drives, disks
 
-``` shell
+```shell
 
 # List all block devices
 lsblk
@@ -313,7 +313,7 @@ lsblk -s -o NAME,SIZE,MOUNTPOINT | grep -v loop
 
 ## ln - symbolic link
 
-``` shell
+```shell
 
 # Create a symbolic link to a file or directory:
 ln [-s|--symbolic] /path/to/file_or_directory path/to/symlink
@@ -331,7 +331,7 @@ ln /path/to/file path/to/hardlink
 
 ## man - manual, whatis
 
-``` shell
+```shell
 
 # Manual for passwd command Section 1: Shell Commands and Applications
 man passwd
@@ -375,7 +375,7 @@ Man Pages in Linux](https://itsfoss.com/linux-man-page-guide/)
 
 ## mount, umount - attach / mount file systems
 
-``` shell
+```shell
 
 #  Show all mounted filesystems:
 mount
@@ -420,7 +420,7 @@ sudo umount [-a|--all]
 
 ## ncdu - ncurses disk usage, see disk usage by directories and navigate them
 
-``` shell
+```shell
 
 # See cwd
 ncdu
@@ -440,7 +440,7 @@ YouTube](https://www.youtube.com/watch?v=mBfurelWwPQ)
 
 Use case: Follow program execution and system calls made by a program
 
-``` shell
+```shell
 
 # Trace binary execution called mybin and output (-o) to file
 strace -o out_mybin.txt ./mybin 
@@ -477,7 +477,7 @@ start_server > filename.log
 
 ## pkill, kill, killall - stop process also known as kill
 
-``` shell
+```shell
 
 # Kill all processes with name firefox inside process name
 pkill -f firefox
@@ -494,7 +494,7 @@ killall firefox
 
 ## ps - process status
 
-``` shell
+```shell
 
 # List all processes
 ps -A
@@ -512,7 +512,7 @@ echo $$
 
 ## Redirects (\>) and truncate to clear files
 
-``` shell
+```shell
 
 # Clear all contents of a specified file
 
@@ -594,7 +594,7 @@ Snippets](id:dfacdd4d-a4e5-4f51-b672-0b7a8a873468)
 
 ## source, environment variables
 
-``` shell
+```shell
 
 # Source temporary environment variables
 # using an .env file
@@ -622,7 +622,7 @@ export $(xargs <.env)
 
 - Check open ports, connections
 
-``` shell
+```shell
 
 # Show all connections
 ss
@@ -670,7 +670,7 @@ tar -tvf
 
 ## wget
 
-``` shell
+```shell
 
 # Mirror site - if you have a website, you can make a complete backup using this one simple command
 wget -m www.everydaylinuxuser.com
@@ -695,7 +695,7 @@ wget -r -k -l0 --no-parent -i artemislinks
 
 ## which, whereis, and newer command type
 
-``` shell
+```shell
 
 which command # find the location of a command
 
@@ -708,7 +708,7 @@ type <command>
 
 ## Networking
 
-``` shell
+```shell
 
 # Restart network management service
 sudo systemctl restart NetworkManager
@@ -829,7 +829,7 @@ e.g.~/.kde/share/apps stores KDE desktop settings and configurations.
 
 #### Checking Memory
 
-``` shell
+```shell
 
 # Check Free physical Memory
 top

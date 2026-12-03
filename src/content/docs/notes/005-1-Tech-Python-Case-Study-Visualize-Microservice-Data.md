@@ -62,7 +62,7 @@ different platforms. Needs to be:
   diagrams like sequence, class, components and others
 - Sequence diagram: show interactions in different services
 
-``` plantuml
+```plantuml
 
 @startuml
 
@@ -89,7 +89,7 @@ User's name is blondiebytes and their profile information. Below UML
 will render a node about the user, 3 reports on their user activity, and
 reporter information.
 
-``` plantuml
+```plantuml
 @startuml
 
 object blondiebytes

@@ -4,7 +4,7 @@ id: 44f6c7e6-c406-4076-8b68-75fde4b6eee3
 title: Video2X Snippets
 ---
 
-``` shell
+```shell
 
 # Use App image
 video2x="./Video2X-x86_64.AppImage"

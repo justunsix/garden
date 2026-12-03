@@ -69,7 +69,7 @@ Analogy: Diagrams are maps
   - Role, users, personas
 - Stuff around it
 
-``` plantuml
+```plantuml
 @startuml
 
 !theme plain
@@ -98,7 +98,7 @@ ibankingsys --> mainframebsys : gets account information
 - Most each container is separately deployed item and each line is a
   inter-item network flow
 
-``` plantuml
+```plantuml
 @startuml
 !theme vibrant
 title Container diagram for Internet Banking System
@@ -151,7 +151,7 @@ apiapp -[dashed]-> ibsdb : reads from and writes to [JDBC]
   - Namespaces
   - Libraries
 
-``` plantuml
+```plantuml
 @startuml
 !theme mars
 title Component diagram for Internet Banking System - API Application
@@ -262,7 +262,7 @@ emailcp -[dashed]-> emailsys : sends email using [SMTP]
   - Can place icons in boxes, but leave boxes and element descriptions
     intact
 
-``` plantuml
+```plantuml
 @startuml
 
 title Good Element Examples

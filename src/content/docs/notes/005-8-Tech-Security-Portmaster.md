@@ -40,7 +40,7 @@ Set up the DNS server using CIRA below or using "Quick Settings" for
 Cloudflare with malware protection. If using Portmaster and Secure DNS
 with an application like Firefox, you can disable it in the application.
 
-``` shell
+```shell
 
 # CIRA Malware and phishing protection example
 dot://protected.canadianshield.cira.ca?ip=149.112.121.20&name=cira&blockedif=zeroip

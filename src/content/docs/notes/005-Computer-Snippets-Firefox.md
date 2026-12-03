@@ -7,7 +7,7 @@ title: Firefox Snippets
 
 Firefox command line options \[fn:1\].
 
-``` shell
+```shell
 
 # Start Firefox profile manager and select profile
 firefox -ProfileManager

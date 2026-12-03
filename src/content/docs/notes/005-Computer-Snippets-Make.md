@@ -52,7 +52,7 @@ clean: ## Clean up project
 
 ```
 
-``` shell
+```shell
 
 # Run make in a different working directory
 make -C /path/to/working/directory
@@ -70,7 +70,7 @@ All actions of every rule are identified by tabs. If you prefer to
 prefix your recipes with a character other than tab, you can set the
 .RECIPEPREFIX variable to an alternate character.
 
-``` shell
+```shell
 
 # Find characters or lines with projects
 cat -A Makefile
@@ -86,15 +86,14 @@ make -j=2 mytask
 
 ```
 
-- It shows the presence of tabs with <sup>I</sup> and line endings with
-  \$.
+- It shows the presence of tabs with ^I and line endings with \$.
 - Both are vital to ensure that dependencies end properly and tabs mark
   the action for the rules so that they are easily identifiable to the
   make utility.
 
 Example:
 
-``` shell
+```shell
 
 cat -e -t -v  mk.t
 all:ll$      ## here the $ is end of line ...

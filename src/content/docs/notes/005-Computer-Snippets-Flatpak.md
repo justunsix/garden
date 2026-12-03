@@ -6,7 +6,7 @@ title: Flatpak Snippets
 
 Source: TDLR pages for Flatpak
 
-``` shell
+```shell
 
 # Run an installed application
 flatpak run com.example.app

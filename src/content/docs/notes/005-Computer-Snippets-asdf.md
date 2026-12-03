@@ -5,7 +5,7 @@ id: 45f7089c-d0e6-4383-8aa1-66c10a02101f
 title: asdf Snippets
 ---
 
-``` shell
+```shell
 
 # List all available plugins
 asdf plugin list all

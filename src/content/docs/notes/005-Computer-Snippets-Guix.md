@@ -10,7 +10,7 @@ users more control over their general-purpose and specialized computing
 environments, and make these easier to reproduce and deploy to multiple
 devices.
 
-``` shell
+```shell
 
 # Install a package
 guix install emacs-guix

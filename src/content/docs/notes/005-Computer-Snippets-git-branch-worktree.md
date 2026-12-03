@@ -5,7 +5,7 @@ id: 283b38d2-6efb-4f94-9150-3cd469615fbc
 title: git branch and worktree Snippets
 ---
 
-``` shell
+```shell
 
 # Create a new branch
 git checkout -b new-branch-name
@@ -46,7 +46,7 @@ git checkout -
 Source: [Git - Basic Branching and
 Merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
 
-``` shell
+```shell
 
 # Run visual tool to help with merges
 git mergetool
@@ -77,7 +77,7 @@ Cons:
 - Conflicts must be resolved all at once during the rebase, which can be
   time-consuming for long-lived branches.
 
-``` shell
+```shell
 # Fetch the latest main branch
 git fetch origin
 # Ensure you're on your feature branch
@@ -101,7 +101,7 @@ git push --force-with-lease origin feature-branch
 1.  Example flow to update a feature branch with the latest from the
     main branch and force push to origin
 
-    ``` shell
+    ```shell
 
     git pull
     git checkout feature-branch
@@ -124,7 +124,7 @@ Cons:
 - Creates merge commits, which can make the history less clean.
 - Can lead to a tangled Git graph if merges are frequent.
 
-``` shell
+```shell
 
 # Ensure you're on your feature branch
 git checkout feature-branch
@@ -157,7 +157,7 @@ They are like managing a git branch as a separate directory or manually
 git cloning a repository to a separate directory and changing the
 working branch of that repository.
 
-``` shell
+```shell
 
 # Create a new branch whose name is the final part of the command; add a new worktree with a feature branch
 git worktree add ../myrepo-newfeature new-feature
@@ -202,7 +202,7 @@ git worktree remove worktree-branch
 Example worktree workflow from [Stop Using Git Worktrees - DevOps
 Toolbox, YouTube](https://www.youtube.com/watch?v=WBQiqr6LevQ)
 
-``` shell
+```shell
 
 # Create a folder to contain worktrees of a repository
 git clone --bare https://my.repository/repo2 repo2

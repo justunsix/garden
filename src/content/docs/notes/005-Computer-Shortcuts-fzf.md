@@ -34,7 +34,7 @@ Snippets](id:1ff1942e-2077-44a4-9ab1-38401efb2631)
 
 - End of line `$`, find files matching ending for example: .yaml\$
 - Beginning of line `^`, find files starting with for example:
-  <sup>Dockerfile</sup>
+  ^Dockerfile
 - OR operator `|`, find files matching either of the patterns for
   example: .yaml$`|.yml`$
 - AND operator `/.../`, find files matching both patterns for example:

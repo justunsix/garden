@@ -4,7 +4,7 @@ id: d74e20b9-f1b8-4d8d-8747-71366f9ab90a
 title: Wine Snippets
 ---
 
-``` shell
+```shell
 
 # Set Wine prefix location and 64-bit architecture environment variables
 export WINEPREFIX="/path/to/WinApps/myprogram/pfx"
@@ -47,7 +47,7 @@ wine uninstaller
 
 ## Wine Tricks to Install Missing Files, Libraries
 
-``` shell
+```shell
 
 # Install corefonts
 winetricks corefonts

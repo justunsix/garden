@@ -5,7 +5,7 @@ id: 4cc04c35-2c98-4bcf-84ef-e51148ca8e3c
 title: yt-dlp Snippets
 ---
 
-``` shell
+```shell
 
 # General usage
 yt-dlp [OPTIONS] [--] URL [URL...]
@@ -158,7 +158,7 @@ configuration:
 
 ## Sample netrc file
 
-``` shell
+```shell
 
 machine sitename.com login usr password pass
 machine domainname login usr passwod pass

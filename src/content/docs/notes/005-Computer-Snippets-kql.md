@@ -4,7 +4,7 @@ id: 45cb5a49-50ec-4159-843c-34195f380ee7
 title: KQL Snippets
 ---
 
-``` kql
+```kql
 
 // Check activity in scope of log
 AzureActivity

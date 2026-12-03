@@ -22,7 +22,7 @@ SELECT first_name, address, * from Customers LIMIT 10
 Source: [xo/usql: Universal command-line interface for SQL databases ·
 GitHub](https://github.com/xo/usql)
 
-``` shell
+```shell
 
 ######################
 # Universal SQL usql #

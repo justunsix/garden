@@ -10,7 +10,7 @@ title: GNU Coreutils Snippets
 
 ## basename - strip directory and suffix from filenames
 
-``` shell
+```shell
 
 # Show only the file name from a path
 basename path/to/file
@@ -27,7 +27,7 @@ basename path/to/script.sh .sh
 
 ## cat - concatenate
 
-``` shell
+```shell
 
 # Send multiline text to a file
 cat <<EOF > test.md
@@ -67,7 +67,7 @@ Nana](/garden/notes/005-computer-tech-devops-bootcamp-twn)
 
 ## cut - remove selections from each line of files
 
-``` shell
+```shell
 
 # Print the fifth character on each line:
 command | cut [-c|--characters] 5
@@ -96,7 +96,7 @@ find . -print0 | cut [-z|--zero-terminated] [-d|--delimiter] "/" [-f|--fields] 2
 
 Reports on disk space on mounted and mounted file systems
 
-``` shell
+```shell
 
 # display in human readable format
 df -h
@@ -109,7 +109,7 @@ df -ahk
 
 ## du - disk usage
 
-``` shell
+```shell
 
 # Check disk usage of current directory up to 1 directory level
 du -h --max-depth=1
@@ -118,7 +118,7 @@ du -h --max-depth=1
 
 ## nl - number lines of file
 
-``` shell
+```shell
 
 # Number non-blank lines in a file:
 nl {{file}}
@@ -130,7 +130,7 @@ cat {{file}} | nl {{options}} -
 
 ## ln - link files
 
-``` shell
+```shell
 
 # Create a symbolic link to a file
 ln -s /path/to/file /path/to/symlink
@@ -155,7 +155,7 @@ Displays a file in octal (base 8) format by default. Used for seeing
 data that isn't in a human readable format that control characters in
 files.
 
-``` shell
+```shell
 
 # Display file in character format and show control characters
 od -c input.txt
@@ -164,7 +164,7 @@ od -c input.txt
 
 ## sort
 
-``` shell
+```shell
 
 # Sort output of a command or text files, output to standard out
 sort file.txt
@@ -182,7 +182,7 @@ coreutils sort [OPTION] [FILE]
 
 ## tee - Update a file's contents and append items
 
-``` shell
+```shell
 
 # Update a file's contents and append items
 # Update /etc/environment for all users
@@ -196,7 +196,7 @@ echo "export no_proxy=localhost, 127.0.0.1" | sudo tee -a /etc/environment
 
 Use also `sed` command if use of `tr` becomes complex
 
-``` shell
+```shell
 
 # Replace Characters J for Z
 echo 'Call me Justin' | tr 'J' 'Z'
@@ -282,7 +282,7 @@ grep PATTERN README.md | wc -l
 
 Useful for scripts requiring prompts
 
-``` shell
+```shell
 
 # Output Hello world repeatedly
 yes "Hello World"

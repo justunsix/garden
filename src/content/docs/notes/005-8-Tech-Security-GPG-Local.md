@@ -12,7 +12,7 @@ or
 
 Rebuild from scratch
 
-``` shell
+```shell
 
 cd ~/.ssh
 
@@ -27,7 +27,7 @@ cat ~/.ssh/id_ed25519.pub
 
 ### Other Key generation methods
 
-``` shell
+```shell
 # Generate new GPG keys for encryption
 # Generate a new key pair, for options:
 # - Kind of key: ECC and ECC (Elliptic curve cryptography)

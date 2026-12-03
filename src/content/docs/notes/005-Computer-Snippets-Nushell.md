@@ -4,7 +4,7 @@ id: 8f076960-3e23-4f1c-a53e-239ec3a61cb4
 title: Nushell Snippets
 ---
 
-``` nu
+```nu
 
 # Get help
 help
@@ -307,7 +307,7 @@ pwd | xsel --clipboard --input
 
 ## Data
 
-``` nu
+```nu
 
 # String to Integer conversion
 "12" | into int
@@ -326,7 +326,7 @@ date now | date to-timezone "America/Toronto"
 
 ## Variables
 
-``` nu
+```nu
 
 # Set immutable variable
 let name = 'John'
@@ -345,7 +345,7 @@ ls | sort-by size | first | get name | cp $in ~
 
 ## Operators
 
-``` nu
+```nu
 
 # Help on operators
 help operators
@@ -362,7 +362,7 @@ Nushell blocks control their own environment. Changes to environment
 like working directories or environment variables will not persist
 outside a block.
 
-``` nu
+```nu
 
 # For each statement from a table
 ls | each { |row|
@@ -379,7 +379,7 @@ let processes = ps | select pid name | each {|it| $'($it.pid) ($in.name)'}
 
 ## Custom Commands (Functions)
 
-``` nu
+```nu
 
 # Define a function with arguments using def {flags} (def_name) (params) (block)
 def fkill [
@@ -413,7 +413,7 @@ def fkill [
 
 ## Development
 
-``` nu
+```nu
 
 # Python overlay use to activate virtual environment
 overlay use .venv/bin/activate.nu
@@ -422,7 +422,7 @@ overlay use .venv/bin/activate.nu
 
 ## Plugins
 
-``` nu
+```nu
 
 # Add plugin that is downloaded
 ## Unix/Linux

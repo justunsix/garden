@@ -39,7 +39,7 @@ Policies can be configured for
 [Change short-term retention policy using Azure
 CLI](https://learn.microsoft.com/en-us/azure/azure-sql/database/automated-backups-change-settings?view=azuresql&tabs=azure-cli#change-short-term-retention-policy)
 
-``` shell
+```shell
 
 az login
 # Set new PITR differential backup frequency on an active individual database

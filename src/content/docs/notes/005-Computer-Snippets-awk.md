@@ -20,7 +20,7 @@ YouTube](https://www.youtube.com/watch?v=9YOZmI-zWok)
 
 - Awk can be enclosed in ' ' or from a file
 
-``` shell
+```shell
 
 # Emulate cat - Print contents of a file
 mawk '{print}' file.txt

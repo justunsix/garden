@@ -4,7 +4,7 @@ id: 5823f5a9-3c82-453a-bad3-e659009dee7a
 title: Windows cmd Snippets
 ---
 
-``` shell
+```shell
 
 # Set environment variable
 setx http_proxy "1.1.1.1:3039"

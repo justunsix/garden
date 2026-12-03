@@ -4,7 +4,7 @@ id: 4126d6c6-3402-40de-95d9-e28e97cbb617
 title: mise-en-place Snippets
 ---
 
-``` shell
+```shell
 
 # Install mise and bash shell integration
 curl https://mise.run/bash | sh
@@ -14,7 +14,7 @@ curl https://mise.run/bash | sh
 
 ## Dev Tools, Runtimes
 
-``` shell
+```shell
 
 # Install and use a tool in current path with mise use program_name and specific version
 mise use node@24
@@ -84,7 +84,7 @@ github:nickgerace/gfold
 
 ## Environments
 
-``` shell
+```shell
 
 # Set environment variables
 mise set NODE_ENV=development
@@ -139,7 +139,7 @@ env = { _.file = '/path/to/file.env', "MY_VAR" = "my variable" }
 
 ```
 
-``` shell
+```shell
 
 # Modify global config file (~/.config/mise/config.toml)
 mise settings key=value
@@ -149,7 +149,7 @@ mise settings disable_tools=protonge
 
 ## Tasks
 
-``` shell
+```shell
 
 # Run a tasks from selection list
 mise run
@@ -251,7 +251,7 @@ file = "https://example.com/build.sh"
 Make sure `plan` file is executable with `chmod +x plan` and run with
 `mise run plan`
 
-``` shell
+```shell
 
 #MISE description="Login to Azure, Format and Validate Terraform files and Plan"
 

@@ -6,7 +6,7 @@ title: Stow GNU Snippets
 
 Source: TLDR pages for stow
 
-``` shell
+```shell
 
 # Symlink all files recursively to a given directory
 stow [-t|--target] path/to/target_directory file1 directory1 file2 directory2

@@ -6,7 +6,7 @@ id: 9421a803-3ff4-4a17-87a5-322cabb371e3
 title: GNU Info Snippets
 ---
 
-``` shell
+```shell
 
 # Read Emacs info manual
 info emacs

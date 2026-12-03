@@ -6,7 +6,7 @@ id: 093dc942-e5e0-4a00-a454-72691dcaddf5
 title: Maven, mvn Snippets
 ---
 
-``` shell
+```shell
 
 # Compile a project
 mvn compile

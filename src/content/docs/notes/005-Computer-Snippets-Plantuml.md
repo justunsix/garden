@@ -11,7 +11,7 @@ Guide](https://crashedmind.github.io/PlantUMLHitchhikersGuide),
 <https://plantuml.com/>, [PlantUML Code Blocks in
 Babel](https://orgmode.org/worg/org-contrib/babel/languages/ob-doc-plantuml.html)
 
-``` shell
+```shell
 
 # Generate diagrams in PNG format for each file
 java -jar plantuml.jar file1 file2 file3
@@ -57,7 +57,7 @@ architecture](/garden/notes/004-computer-tech-architecture-c4-model-for-software
 [C4 model for visualising software
 architecture](id:ac2b410e-5d70-4216-88b4-51b9dc492ad6)
 
-``` plantuml
+```plantuml
 @startuml
 
 !define osaPuml https://raw.githubusercontent.com/Crashedmind/PlantUML-opensecurityarchitecture2-icons/master
@@ -148,7 +148,7 @@ footer %filename() rendered with PlantUML version %version()\nExample from The H
 
 ### Nested Items
 
-``` plantuml
+```plantuml
 @startuml
 
 rectangle "Dev/Test Subscription" as devsub {
@@ -178,7 +178,7 @@ rectangle "Dev/Test Subscription" as devsub {
 Source: [PlantUML Styles: Modern CSS-like Styling for
 Diagrams](https://plantuml.com/style)
 
-``` plantuml
+```plantuml
 
 !theme vibrant
 
@@ -196,7 +196,7 @@ element {
 
 ### Entity Diagram Relationships
 
-``` text
+```text
 
 Type               Symbol
 -----------------------------
@@ -212,7 +212,7 @@ One or Many         }|--
 Output to media directory and output source block in exports and
 activate inlineimages in org-mode and output image file
 
-``` plantuml
+```plantuml
 
   <hit C-c ' here to open a plantuml-mode buffer and C-' to return to this org document>
 
@@ -224,6 +224,6 @@ Output to temporary file
 
 ASCII text output
 
-``` plantuml
+```plantuml
 Bob -> Alice : Hello World!
 ```

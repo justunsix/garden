@@ -23,7 +23,7 @@ Restrict column width `org-table-shrink` to reduce column width given
 cookie length in table like `<10>`. Use `org-table-expand` to restore
 normal column width.
 
-``` text
+```text
 | <10>             | <15>                        |
 | A very wide cell | Another very very wide cell |
 ```
@@ -36,7 +36,7 @@ of any table.
 Example: The formula should be read as "column 2 equals column 1
 multiplied by 3":
 
-``` text
+```text
 | 1 |  3 |
 | 2 |  6 |
 | 3 |  9 |
@@ -53,7 +53,7 @@ operator, that signifies the last row of the table.
 
 Summing column with `@>$2`
 
-``` text
+```text
 | ITEM    | COST | PRICE |
 |---------+------+-------|
 | Bike    |   50 |   100 |
@@ -70,7 +70,7 @@ Summing column with `@>$2`
 
 Summing all columns into last row:
 
-``` text
+```text
 | ITEM                                                 | COST | PRICE |
 |------------------------------------------------------+------+-------|
 | Bike                                                 |   50 |   100 |
@@ -87,7 +87,7 @@ Summing all columns into last row:
 
 Summing only columns 2 and 3
 
-``` text
+```text
 
 | ITEM    | COST | PRICE |
 |---------+------+-------|
@@ -105,7 +105,7 @@ Summing only columns 2 and 3
 
 Summing only columns 2 and beyond
 
-``` text
+```text
 | ITEM    | COST | PRICE | SHIPPING | MILEAGE |
 |---------+------+-------+----------+---------|
 | Bike    |   50 |   100 |        0 |      23 |
@@ -122,7 +122,7 @@ Summing only columns 2 and beyond
 
 ### Summing Rows
 
-``` text
+```text
 |----------------+------+---------------+---------------+-------------+-------------+-------------+-----------|
 | PLAYER         | CMP% | PASSING YARDS | RUSHING YARDS | TOTAL YARDS | PASSING TDs | RUSHING TDs | TOTAL TDs |
 |----------------+------+---------------+---------------+-------------+-------------+-------------+-----------|
@@ -143,7 +143,7 @@ though it didn't show the first value, it still incremented it, which
 leaves our starting value at 2. We can do better. Modify the formula to
 subtract one from each value to produce the result we want.
 
-``` text
+```text
 |   | BOOKS             | READ? |
 |---+-------------------+-------|
 | 1 | IT                | yes   |
@@ -164,7 +164,7 @@ correct Roman numeral. In the example below you have decided to host a
 party and are trying to tally up the costs of different types of
 expenses.
 
-``` text
+```text
 | ITEM    | COST |
 |---------+------|
 | rum     |   20 |
@@ -203,7 +203,7 @@ The field marked AVERAGE GRADE should contain an average of the 3 tests
 and the final exam grades. The CLASS GRADE is computed similarly but the
 final exam is now weighted in respect to the other grades.
 
-``` text
+```text
 | STUDENT | TEST 1 | TEST 2 | TEST 3 | FINAL EXAM | AVERAGE GRADE | CLASS GRADE |
 |---------+--------+--------+--------+------------+---------------+-------------|
 | Alice   |     89 |     93 |     75 |         77 |          83.5 |        82.2 |
@@ -227,7 +227,7 @@ Here is three different things in one formula:
 3.  All four functions are executed at once because each is separated by
     a :: operator.
 
-``` text
+```text
 |   INDEX |     VALUE |
 |---------+-----------|
 |       1 |         1 |
@@ -253,7 +253,7 @@ Here is three different things in one formula:
   three decimal places using `;%.3f`
 - Medium with 3 digits with `;%.3d`
 
-``` text
+```text
 
 |   INDEX | VALUE |
 |---------+-------|
@@ -291,7 +291,7 @@ Here is three different things in one formula:
   large tables that require a count, but don't require a column
   dedicated to indexes.
 
-``` text
+```text
 
 | STUDENT NUMBER | NAME   | TEST 1 | TEST 2 | TEST 3 | HOMEWORK | FINAL EXAM |
 |----------------+--------+--------+--------+--------+----------+------------|
@@ -320,7 +320,7 @@ We are looking for empty cells ("") and returning lists for each record.
 Then we count how many empty records were found, and set that number to
 the value in the MISSING column.
 
-``` text
+```text
 
 | STUDENT NUMBER | NAME   | TEST 1 | TEST 2 | TEST 3 | HOMEWORK | FINAL EXAM | MISSING |
 |----------------+--------+--------+--------+--------+----------+------------+---------|

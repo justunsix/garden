@@ -4,7 +4,7 @@ id: 80abb3ba-7e85-4ef4-8a87-f6e2f9b8d3cb
 title: APT Advanced Package Tool Snippets
 ---
 
-``` shell
+```shell
 
 # Show information about a package
 apt info <package>

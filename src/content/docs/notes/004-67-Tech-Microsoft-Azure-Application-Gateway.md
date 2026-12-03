@@ -70,7 +70,7 @@ services like:
 
 in PlantUML Deployment diagram format
 
-``` plantuml
+```plantuml
 component [Static VIP]
 file [AAG-Box] {
 component AAG
@@ -95,7 +95,7 @@ AAG <--> [On-Premises]
 
 #### Load balancer feature diagram
 
-``` plantuml
+```plantuml
 [Browser] --> [App Gateway front end IP]
 [App Gateway front end IP] --> [HTTP/HTTPS listener]
 [HTTP/HTTPS listener] --> [Rule (HTTP setting)]

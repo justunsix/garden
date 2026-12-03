@@ -25,10 +25,8 @@ title: Emacs Org Babel Literate Programming
 To export both code and results during an export like to html use
 `:exports: both`
 
-``` shell
+```shell
 echo "hello"
 ```
 
-``` example
-hello
-```
+    hello

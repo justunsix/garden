@@ -16,7 +16,7 @@ similar or same with GDB and LLDB
 
 Commands below are confirmed to work with rust-gdb
 
-``` shell
+```shell
 
 # Debug specific binary
 rust-gdb target/debug/examples/basic
@@ -86,7 +86,7 @@ list function_name
 
 ## GDB
 
-``` shell
+```shell
 
 
 # Layout - See debugging location in source code

@@ -4,7 +4,7 @@ id: c6e319c0-ec8d-4c94-be38-ae77ec34c683
 title: GNU Privacy Guard GPG Snippets, Pretty Good Privacy (PGP)
 ---
 
-``` shell
+```shell
 
 # Show configuration
 gpgconf
@@ -109,7 +109,7 @@ echo "test" | gpg --clearsign
 
 ## gpgtar - working with archives
 
-``` shell
+```shell
 
 # Encrypt file or directories as archive
 gpgtar -e -r alice@example.com -o mydir.gpg mydir

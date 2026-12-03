@@ -6,7 +6,7 @@ title: Rust and Cargo Snippets
 
 ## Rust Command Line Snippets
 
-``` shell
+```shell
 
 # List packages installed by cargo
 cargo install --list
@@ -39,7 +39,7 @@ cargo info rand
 
 ### Programming with cargo and rustc
 
-``` shell
+```shell
 
 # Create a new project
 cargo new my-project
@@ -79,7 +79,7 @@ rust-gdbgui target/debug/myprog
 
 ### Rustup
 
-``` shell
+```shell
 
 # Updated rustup
 rustup update
@@ -180,6 +180,8 @@ let x = x + 1; // x is 6
 
 // Print to standard out with variables using { var_name }
 println!("You guessed: {guess}");
+// or
+println!("You guessed: {}", guess);
 
 ```
 
@@ -411,7 +413,7 @@ fn main() {
 }
 
 // Exit nested loops with a loop label specified by a single quote '
-// break and continue wilapply to the innermost loop at that point
+// break and continue will apply to the innermost loop at that point
 // while the loop label allows the keyword to apply to the labelled loop
 fn main() {
     let mut count = 0;
@@ -526,8 +528,31 @@ or_else(self, op: O);
 
 ```
 
+## Operating System Commands
+
+``` rust
+
+// Run git status and show standard out and error if any and error status of command output
+let git_status_result = Command::new("git").arg("status").output();
+
+match git_status_result {
+    Ok(output) => {
+        // Print stdout and stderr
+        print!("{}", String::from_utf8_lossy(&output.stdout));
+        eprint!("{}", String::from_utf8_lossy(&output.stderr));
+
+        if !output.status.success() {
+            eprintln!("git status exited with {}", output.status);
+        }
+    }
+    Err(e) => eprintln!("Failed to execute git status process {e}"),
+}
+
+```
+
 ## References
 
+- [Rust By Example](https://doc.rust-lang.org/rust-by-example/index.html)
 - [The Rust Programming Language - The
   Book](https://doc.rust-lang.org/book/)
 - [Type-indexed cheat-sheet for Rust's Result and Option "combinators":

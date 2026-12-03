@@ -4,7 +4,7 @@ id: 43ecce4a-30f7-4d84-a7fb-7b12e7bc46d0
 title: ollama Snippets
 ---
 
-``` shell
+```shell
 
 # Install Ollama like using curl or package manager
 

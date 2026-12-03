@@ -129,7 +129,7 @@ Sources:
 - [fzf/ADVANCED.md at master · junegunn/fzf ·
   GitHub](https://github.com/junegunn/fzf/blob/master/ADVANCED.md)
 
-``` shell
+```shell
 
 # fe - Starts an editor for the selected files in the fuzzy finder
 fzf | xargs $EDITOR

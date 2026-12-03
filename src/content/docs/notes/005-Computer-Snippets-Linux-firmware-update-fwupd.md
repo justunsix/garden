@@ -5,7 +5,7 @@ id: a6f591f2-bdc7-4812-995b-033f545ce657
 title: Linux firmware update fwupd Snippets
 ---
 
-``` shell
+```shell
 
 # To display all devices detected by fwupd
 fwupdmgr get-devices
