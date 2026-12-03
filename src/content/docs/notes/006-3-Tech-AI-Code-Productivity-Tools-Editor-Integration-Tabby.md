@@ -24,13 +24,11 @@ Intellij, (n)vim, performance friendly for CPU or GPU use.
 - Set [authentication in configuration
   file](https://tabby.tabbyml.com/docs/extensions/configurations/) at
   `~/.tabby-client/agent/config.toml`
-- To disable usage collection, set the
-  TABBY<sub>DISABLE</sub>\_USAGE<sub>COLLECTION</sub> environment
-  variable by export
-  TABBY<sub>DISABLE</sub>\_USAGE<sub>COLLECTION</sub>=1.
+- To disable usage collection, set the `TABBY_DISABLE_USAGE_COLLECTION`
+  environment variable by export `TABBY_DISABLE_USAGE_COLLECTION=1`.
 - For Context Providers:
-  - Can add local git using <file://> like
-    [file://C:\Users\user\Code\repo2](file://C:\Users\user\Code\repo2)
+  - Can add local git using `file://` like
+    `file://C:\Users\user\Code\repo2`
 
 ## External Links
 

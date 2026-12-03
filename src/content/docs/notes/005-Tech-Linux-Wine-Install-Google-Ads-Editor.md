@@ -50,6 +50,5 @@ due to missing things in the Wine prefix, but not sure.
 
 When running the `exe` version of the installer from the Google ad
 editor website, it consistently gives an error
-"FAILED<sub>TO</sub>\_DE<sub>ELEVATE</sub>\_METAINSTALLER" when running
-with Wine and installation cannot be finished. No fix for this error
-found yet.
+`FAILED_TO_DE_ELEVATE_METAINSTALLER` when running with Wine and
+installation cannot be finished. No fix for this error found yet.
