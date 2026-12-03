@@ -86,6 +86,4 @@ Recommendations are:
     [^1]
 
 [^1]:
-    ``` example
-    [[https://mcpress.mayoclinic.org/healthy-aging/the-many-benefits-of-resistance-training-as-you-age/][The many benefits of resistance training as you age - Mayo Clinic]]
-    ```
+        [[https://mcpress.mayoclinic.org/healthy-aging/the-many-benefits-of-resistance-training-as-you-age/][The many benefits of resistance training as you age - Mayo Clinic]]
