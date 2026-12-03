@@ -19,7 +19,7 @@ or reveal.js.
 
 ## Example Usage of Pandoc to create Presentations
 
-``` shell
+```shell
 
 # Using a markdown source, convert to HTML and JS presentation
 pandoc -t revealjs -s source.md -o presentation.html -V revealjs-url=https://unpkg.com/reveal.js@^5

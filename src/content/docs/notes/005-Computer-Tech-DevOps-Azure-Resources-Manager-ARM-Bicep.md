@@ -18,7 +18,7 @@ Learn](https://learn.microsoft.com/en-us/training/modules/introduction-to-infras
 
 Example bicep
 
-``` bicep
+```bicep
 
 resource storageAccount 'Microsoft.Storage/storageAccounts@2203-05-01' = {
   name: 'mystorageaccount'
@@ -62,7 +62,7 @@ Benefits of Bicep over JSON for template creation:
 
 Example Bicep template for an Azure Storage Account
 
-``` bicep
+```bicep
 
 param location string = resourceGroup().location
 param namePrefix string = 'storage'
@@ -94,7 +94,7 @@ output storageAccountId string = storageAccount.id
 
 Same Azure CLI commands are used for deployment as ARM JSON templates
 
-``` shell
+```shell
 
 az deployment group create --template-file main.bicep --resource-group storage-resource-group
 
@@ -150,7 +150,7 @@ Approach:
 
 `main.bicep`
 
-``` bicep
+```bicep
 
 resource storageAccount 'Microsoft.Storage/storageAccounts@2023-05-01' = {
   name: 'toylaunchstorage'
@@ -217,7 +217,7 @@ The environmentType conditional will use an if/then/else logic, so if
 the environment is prod the first setting will be used, else, the other
 setting
 
-``` bicep
+```bicep
 
 param location string = 'eastus'
 param storageAccountName string = 'toylaunch${uniqueString(resourceGroup().id)}'
@@ -281,7 +281,7 @@ New-AzResourceGroupDeployment -TemplateFile main.bicep -environmentType nonprod
 - Templates can be split into modules like modules for a solution or
   resource specific modules like app, database, network
 
-``` bicep
+```bicep
 
  module myModule 'modules/mymodule.bicep' = {
   name: 'MyModule'
@@ -305,7 +305,7 @@ New-AzResourceGroupDeployment -TemplateFile main.bicep -environmentType nonprod
 
 `main.bicep`
 
-``` bicep
+```bicep
 
 param location string = 'eastus'
 param storageAccountName string = 'toylaunch${uniqueString(resourceGroup().id)}'
@@ -346,7 +346,7 @@ output appServiceAppHostName string = appService.outputs.appServiceAppHostName
 
 `appService.bicep`
 
-``` bicep
+```bicep
 
 param location string
 param appServiceAppName string

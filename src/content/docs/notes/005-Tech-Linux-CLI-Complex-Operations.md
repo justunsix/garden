@@ -29,16 +29,14 @@ The first step in the pipeline is to get the data out of the PGN files.
 Since I had no idea what kind of format this was, I checked it out on
 [Wikipedia](https://en.wikipedia.org/wiki/Portable_Game_Notation).
 
-``` example
-[Event "F/S Return Match"]
-[Site "Belgrade, Serbia Yugoslavia|JUG"]
-[Date "1992.11.04"]
-[Round "29"]
-[White "Fischer, Robert J."]
-[Black "Spassky, Boris V."]
-[Result "1/2-1/2"]
-(moves from the game follow...)
-```
+    [Event "F/S Return Match"]
+    [Site "Belgrade, Serbia Yugoslavia|JUG"]
+    [Date "1992.11.04"]
+    [Round "29"]
+    [White "Fischer, Robert J."]
+    [Black "Spassky, Boris V."]
+    [Result "1/2-1/2"]
+    (moves from the game follow...)
 
 We are only interested in the results of the game, which only have 3
 real outcomes. The 1-0 case means that white won, the 0-1 case means

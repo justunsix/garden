@@ -11,7 +11,7 @@ install extra fonts with `winetricks`, and run the editor executable.
 Requires 64-bit install of `wine` and `winetricks`. Last tested in
 November 2025.
 
-``` shell
+```shell
 
 # Create a new directory to store a Wine prefix just for the editor so it's easier to troubleshoot issues, any empty directory works
 mkdir /path/to/WinApps/GoogleAdsEditor/pfx
@@ -50,5 +50,6 @@ due to missing things in the Wine prefix, but not sure.
 
 When running the `exe` version of the installer from the Google ad
 editor website, it consistently gives an error
-"FAILED<sub>TODEELEVATEMETAINSTALLER</sub>" when running with Wine and
-installation cannot be finished. No fix for this error found yet.
+"FAILED<sub>TO</sub>\_DE<sub>ELEVATE</sub>\_METAINSTALLER" when running
+with Wine and installation cannot be finished. No fix for this error
+found yet.

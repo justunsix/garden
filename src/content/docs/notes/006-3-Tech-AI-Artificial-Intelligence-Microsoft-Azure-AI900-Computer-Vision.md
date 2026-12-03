@@ -46,7 +46,7 @@ Computer vision capabilities categories:
 Image as a data in a computer program. An image is an array of numeric
 pixel values.
 
-``` text
+```text
 
  0   0   0   0   0   0   0
  0   0   0   0   0   0   0
@@ -64,7 +64,7 @@ and columns or x and y. Most digital images have multiple dimensions
 with 3 layers (known as channels) that represent red, green, and blue
 (RGB) colours.
 
-``` text
+```text
 
 Red:
  150  150  150  150  150  150  150
@@ -104,7 +104,7 @@ A common way of processing tasks is to apply filters to change the pixel
 values of the image to change the visual. A filter is 1 or more arrays
 of pixel values, called filter kernels. An example 3x3 kernel is:
 
-``` text
+```text
 -1 -1 -1
 -1  8 -1
 -1 -1 -1

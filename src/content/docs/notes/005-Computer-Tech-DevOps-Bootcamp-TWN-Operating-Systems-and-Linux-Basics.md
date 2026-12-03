@@ -808,7 +808,7 @@ Example ls -al output:
 
 Change ownership: `chown` examples:
 
-``` shell
+```shell
 
 # Change ownership to user tom, group admin of text.txt file
 sudo chown tom:admin test.txt
@@ -823,7 +823,7 @@ sudo chgrp devops test.txt
 
 ### File Permissions
 
-``` shell
+```shell
 
 ls -al
 
@@ -879,7 +879,7 @@ Meaning of characters in ls output
   - set permission with =
   - numeric
 
-``` shell
+```shell
 
 # Remove all execute permissions for user, group and others for file 'api'
 sudo chmod -x api
@@ -932,7 +932,7 @@ Less commands:
 
 Example
 
-``` shell
+```shell
 
 # Print contents of system log to terminal, pipe to less
 # less is a page by page viewer
@@ -952,7 +952,7 @@ history | less
 - Search for a pattern using `grep`
   - Helpful for filtering words, files, folders, commands
 
-``` shell
+```shell
 
 # Check command history for 'sudo' command, case insensitive
 # Pattern will be highlighted in output
@@ -976,7 +976,7 @@ cat config.yaml | grep -i port
   - Redirect to file using `>` overwrites existing file
   - Append to file using `>>`
 
-``` shell
+```shell
 
 # Send history sudo output to a file
 history | grep sudo > sudo-commands.txt
@@ -998,7 +998,7 @@ history | grep rm >> sudo-rm-commands.txt
   - STDERR is displayed for example for unknown commands or command use
 - Execute commands in one line, separate commands using semicolon `;`
 
-``` shell
+```shell
 
 # Clear screen, pause 2 seconds, echo "Hope you are enjoying the lecture"
 clear; sleep 2; echo "Hope you are enjoying the lecture"
@@ -1035,7 +1035,7 @@ clear; sleep 2; echo "Hope you are enjoying the lecture"
 - `#!/bin/sh` - use sh shell
 - `#!/bin/bash` - use bash shell, requires bash to be installed
 
-``` shell
+```shell
 
 touch setup.sh
 
@@ -1052,7 +1052,7 @@ echo "Setup and configure server"
 
 Execute script
 
-``` shell
+```shell
 
 # Give script execute permission
 chmod u+x setup.sh
@@ -1067,7 +1067,7 @@ chmod u+x setup.sh
 - Learn: Variables, if else, elif statements, conditionals, operators,
   parameters, user input, loops
 
-``` shell
+```shell
 
 #!/bin/bash
 
@@ -1119,7 +1119,7 @@ echo "all configuration files: $config_files"
 
 ```
 
-``` shell
+```shell
 
 # Call script with
 ./setup.sh setup_config admin
@@ -1132,7 +1132,7 @@ echo "all configuration files: $config_files"
 - String comparions like `==`
 - Can test less than -lt, greater than -gt, not equal -ne and others
 
-``` shell
+```shell
 
 num_files=xx
 
@@ -1158,7 +1158,7 @@ if [ $num_files -ne 10 ]
   - until loop
   - select loop
 
-``` shell
+```shell
 
 #!/bin/bash
 
@@ -1219,7 +1219,7 @@ done
     code
   - Group set of logic, commands into a reusable component
 
-``` shell
+```shell
 
 function_name () {
     # commands
@@ -1237,7 +1237,7 @@ Define and call a function:
 - Boolean: is a data type that can only have two values of true or false
 - Functions can return values
 
-``` shell
+```shell
 
 function score_sum {
     sum=0
@@ -1313,7 +1313,7 @@ result=$?
 
 ### List Environment Variables
 
-``` shell
+```shell
 
 # List all environment variables
 printenv
@@ -1351,7 +1351,7 @@ These environments set this way will only exist for the session, they
 will not be available after the session is closed or in a separate
 session.
 
-``` shell
+```shell
 
 # Set an environment variable with export command
 export DB_USERNAME=dbuser

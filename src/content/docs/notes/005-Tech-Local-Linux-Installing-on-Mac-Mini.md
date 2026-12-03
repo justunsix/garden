@@ -80,7 +80,7 @@ Linux, you can repeat the steps above:
   - If using the terminal, the follow commands will get the latest
     updates and install them
 
-``` shell
+```shell
 
 sudo apt update
 sudo apt upgrade -y
@@ -93,7 +93,7 @@ sudo reboot
 - Per steps explained in the footnotes, install the Broadcom Wireless
   Drivers from Ubuntu packages [^3] [^4] :
 
-``` shell
+```shell
 
 sudo apt install bcmwl-kernel-source
 
@@ -113,7 +113,7 @@ If further issues or issues with the package, try steps from [How to
 Install Broadcom Wl Driver on Ubuntu 24.04 – Installing –
 tutorialforl…](https://tutorialforlinux.com/2023/11/26/how-to-install-broadcom-wl-driver-for-ubuntu-24-04-step-by-step/2/)
 
-``` shell
+```shell
 
 sudo apt install broadcom-sta-dkms
 # If build error, try

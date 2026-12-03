@@ -211,7 +211,7 @@ See [Minikube documentation](https://minikube.sigs.k8s.io/docs/)
   - If using container, there will layers of containers
 - Install
 
-``` shell
+```shell
 
 # Start using Docker driver
 minikube start --driver docker
@@ -246,7 +246,7 @@ Layers of Abstractions
 
 Examples
 
-``` shell
+```shell
 
 kubectl create deployment nginx-depl --image=nginx
 # Edit nginx deployment
@@ -320,7 +320,7 @@ spec:
 
 Apply deployment
 
-``` shell
+```shell
 
 kubectl apply -f nginx-deployment.yaml
 kubectl apply -f nginx-service.yaml
@@ -572,7 +572,7 @@ spec:
 
 Apply configurations
 
-``` shell
+```shell
 
 kubectl apply -f mongo-secret.yaml
 # Apply deployment
@@ -683,7 +683,7 @@ data:
   –namespace to specify it or change the active namespace. You can also
   use a tool `kubens` k8s namespace, to manage namespaces
 
-``` shell
+```shell
 
 # See namespace and non-namespace resources with
 kubectl api-resources --namespace=false
@@ -903,7 +903,7 @@ spec:
 
 Set up dashboard and ingress:
 
-``` shell
+```shell
 
 # Enable minikube dashboard, for web viewing
 minikube dashboard
@@ -1179,7 +1179,7 @@ properties
 
 #### Running Demo
 
-``` shell
+```shell
 
 # Start mosquitto without volumes to see default file system
 kubectl apply -f mosquitto-without-volumes.yaml
@@ -1442,7 +1442,7 @@ environments
 
 ### Helm Chart Structure
 
-``` text
+```text
 
 - mychart/
   - Chart.yaml - meta info about chart
@@ -1456,7 +1456,7 @@ environments
 
 ### Values injection into template files
 
-``` shell
+```shell
 
 # Can use my-values.yaml to override with custom values
 helm install --values=my-values.yaml <chartname>
@@ -1470,7 +1470,7 @@ helm install --set version=2.0.0
 
 Keeping track of all chart executions
 
-``` shell
+```shell
 
 helm install <chartname>
 
@@ -1502,7 +1502,7 @@ See:
 - You could create all configuration files yourself or use bundle like a
   Helm Chart
 
-``` shell
+```shell
 
 # Be able to connect to cluster using kubectl
 # make sure only you can access it
@@ -1618,7 +1618,7 @@ spec:
 
 Physical storage will be created automatically during helm install
 
-``` shell
+```shell
 
 # Install
 helm install mongodb --values helm-mongodb.yaml bitname/mongodb
@@ -1652,7 +1652,7 @@ an IP that can be used to access the cluster
 
 Visit the host name, note you can make changes and the data is persisted
 
-``` shell
+```shell
 
 # Remove mongodb
 kubectl scale --replicas=0 statefulset/mongodb
@@ -1701,7 +1701,7 @@ Final code:
 
 #### Secret Set up on K8s
 
-``` shell
+```shell
 
 # Login to private repo
 aws ecr get-login-password --profile profile_name1 --region ca-central-1 | docker login --username AWS --password-stdin acr-registry-name-region.amazonaws.com
@@ -1801,7 +1801,7 @@ spec:
 
 ```
 
-``` shell
+```shell
 
 # Deploy app and check it
 kubectl apply -f my-app-deployment.yaml
@@ -1935,7 +1935,7 @@ RoleBinding configuration file:
 
 ### Creating and Viewing RBAC Resources
 
-``` shell
+```shell
 
 # Set role
 kubectl apply -f developer-role.yaml

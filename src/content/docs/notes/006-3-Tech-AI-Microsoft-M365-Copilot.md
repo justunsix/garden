@@ -21,7 +21,7 @@ Functions include:
 
 ## Architecture
 
-``` text
+```text
 
                      +-------------------------------+
 User --> Copilot --> |   Large Language Model (LLM)  |

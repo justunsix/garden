@@ -33,7 +33,7 @@ mod = configured mod key, default is alt, commonly remapped to Super
 
 On Ubuntu using APT and on Fedora using DNF
 
-``` shell
+```shell
 
 # Install:
 # - Window manager: xmonad
@@ -59,7 +59,7 @@ sudo dnf install redhat-rpm-config
   HaskellWiki](https://wiki.haskell.org/Xmonad/Config_archive).
 - On errors in the configuration, Xmonad will display errors for you
 
-``` shell
+```shell
 
 # Set up base config in Haskell
 # Download xmonad.hs from Haskell wiki

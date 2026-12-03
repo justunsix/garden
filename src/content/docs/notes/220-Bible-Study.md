@@ -12,7 +12,7 @@ Presentations made for bible study sessions
 Keywords and discussion points for chapter 12 continuing on Hosea's
 messages.
 
-``` text
+```text
 
 The Lord's Indictment of Israel and Judah
 

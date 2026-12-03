@@ -183,7 +183,7 @@ and controls. Prompts and responses can be screened for controls. It is
 an agent as described in [Develop AI agents on
 Azure](/garden/notes/006-3-tech-ai-artificial-intelligence-microsoft-azure-develop-solutions-ai102-agents)
 
-``` text
+```text
 
 User --> Copilot --> LLM with modifed prompts
            |--> Microsoft Graph for messages

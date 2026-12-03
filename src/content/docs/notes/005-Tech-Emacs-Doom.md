@@ -65,7 +65,7 @@ Source: <https://www.youtube.com/watch?v=37H7bD-G7nE>
 
 ## Installing Doom Emacs
 
-``` shell
+```shell
 
 # Install Doom
 cd ~/.config
@@ -96,7 +96,7 @@ doom doctor
 When receiving an error like the following on Windows operating system,
 the error is likely due to carriage return (CR) characters on Windows.
 
-``` text
+```text
 
 EditorConfig: (editorconfig-error "Error from editorconfig-get-properties-function: (error \"Error while reading config file: ~/.config/emacs/modules/editor/file-templates/templates/.editorconfig:1:
     [*]

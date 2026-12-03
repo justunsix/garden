@@ -15,7 +15,7 @@ volunteer training portal \[cite:@fifa2026volelearn\]
 - [Cultural Competency - FIFA 2026
   Training](/garden/notes/790-sport-volunteer-fifa-2026-toronto-training-cultural-competency)
 - [Data Protection - FIFA 2026
-  Training](/garden/notes/790-sport-volunteer-fifa-2026-toronto-training-data protection)
+  Training](</garden/notes/790-sport-volunteer-fifa-2026-toronto-training-data protection>)
 - [Dealing with Conflict - FIFA 2026
   Training](/garden/notes/790-sport-volunteer-fifa-2026-toronto-training-dealing-with-conflict)
 - [Diversity and Anti-Discrimination - FIFA 2026

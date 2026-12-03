@@ -22,7 +22,7 @@ Recommendations:
 - For dates in file names, use YYYY-MM-DD format or YYYYMMDD format,
   obtain in CLI using
 
-``` shell
+```shell
 
 # Get date format
 date -I

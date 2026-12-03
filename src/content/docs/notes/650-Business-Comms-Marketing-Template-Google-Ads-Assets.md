@@ -10,7 +10,7 @@ title: Google Ads Campaign Plan for Ad Assets Template
 
 ### Character limits for use with Emacs
 
-``` elisp
+```elisp
 
 ;; Use to see column guidelines
 (display-fill-column-indicator-mode)

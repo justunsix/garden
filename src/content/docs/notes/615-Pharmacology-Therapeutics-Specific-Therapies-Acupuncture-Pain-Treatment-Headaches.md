@@ -48,7 +48,7 @@ Expect pain to be asymptomatic 20-30mins after treatment. Maintenance is
 - 4 directional points from centre of head, also known as four
   directions North, South, East, and West
 
-``` text
+```text
 
       N
       x

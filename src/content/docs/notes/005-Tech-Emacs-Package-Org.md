@@ -77,7 +77,7 @@ Principles:
 Add your org files using `org-agenda-files` variable or configuration in
 your personal settings
 
-``` elisp
+```elisp
 ;; Add my pcode org files so org agenda can find them
 (custom-set-variables
  '(org-directory "~/myorgfiles")

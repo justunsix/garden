@@ -25,7 +25,7 @@ monthly hosting.
 Deployment is not tested, but captures deployment information for use
 during a first manual creation.
 
-``` hcl
+```hcl
 
 # ---
 # providers.tf

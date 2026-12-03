@@ -40,7 +40,7 @@ Susan Kuz, BComm, CAPP, Positive Psychology Practitioner,
 
 ## Meditation Manifestation 2024-10-06
 
-Sources: [My Morning Routine for MANIFESTING (Simple &amp; POWERFUL)
+Sources: [My Morning Routine for MANIFESTING (Simple \&amp; POWERFUL)
 Create Your Dream Life -
 YouTube](https://www.youtube.com/watch?v=arhQiXOWfxE), [11 Minute
 Manifestation Meditation (Create Anything You Desire) -

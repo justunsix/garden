@@ -72,7 +72,7 @@ If agent finds a description that is useful, it will load the
 Open standard published at [Agent Skills Overview - Agent
 Skills](https://agentskills.io/home)
 
-```
+```text
 
 my-skill/
 ├── SKILL.md          # Required: metadata + instructions

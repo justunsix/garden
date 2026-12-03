@@ -73,7 +73,7 @@ moving.
 If planting on slope, plant must face upward and perpendicular to level
 ground:
 
-``` text
+```text
 
 Plant facing up
      /\     _________

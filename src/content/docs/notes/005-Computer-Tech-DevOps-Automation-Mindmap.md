@@ -13,7 +13,7 @@ PlantUML](https://www.drawio.com/blog/plantuml-mindmaps-from-text) and
 syntax at [PlantUML mindmap
 syntax](https://plantuml.com/mindmap-diagram)
 
-``` plantuml
+```plantuml
 @startmindmap
 
 header

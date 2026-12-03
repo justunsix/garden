@@ -157,7 +157,7 @@ vectors.
 
 </div>
 
-``` text
+```text
 
                                    <generation> Starry Night and Sunflowers
                                                          ^

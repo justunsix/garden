@@ -23,7 +23,7 @@ Example Anki flash cards in Emacs
 
 ## Learning
 
-### Learning How to Learn <span class="tag" tag-name="learn2learn"><span class="smallcaps">learn2learn</span></span>
+### Learning How to Learn <span class="tag" data-tag-name="learn2learn"><span class="smallcaps">learn2learn</span></span>
 
 #### Learning how to Learn - Diffuse method
 

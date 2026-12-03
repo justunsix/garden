@@ -8,7 +8,7 @@ title: Neovim
 
 ### Set up Configuration
 
-``` shell
+```shell
 
 # Create directory
 mkdir -p ~/.config/nvim

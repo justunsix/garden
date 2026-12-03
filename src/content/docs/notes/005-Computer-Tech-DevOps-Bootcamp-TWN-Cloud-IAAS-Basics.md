@@ -52,7 +52,7 @@ Source: My personal notes from DevOps course by TechWorld with Nana
 
 #### Server Work after SSH
 
-``` shell
+```shell
 
 # As root
 apt update
@@ -67,7 +67,7 @@ Using
 <https://gitlab.com/twn-devops-bootcamp/latest/05-cloud/java-react-example>,
 build a JAR file and run it
 
-``` shell
+```shell
 
 # On local machine
 git clone https://gitlab.com/twn-devops-bootcamp/latest/05-cloud/java-react-example
@@ -106,7 +106,7 @@ Best practice is:
   needs to run the application
 - Create individual user accounts for people using the server
 
-``` shell
+```shell
 
 # Create users, set password, name
 adduser user1

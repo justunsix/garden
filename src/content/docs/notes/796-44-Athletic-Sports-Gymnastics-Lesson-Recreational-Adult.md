@@ -189,8 +189,8 @@ Madness
 
 ### Coaches RB, CS Adult 4
 
-- WUP: Cherry picks, high knees, bum kicks, deer runs \\ tuck handstand
-  holds/handstand holds with partners (1 minute each)
+- WUP: Cherry picks, high knees, bum kicks, deer runs \\\\ tuck
+  handstand holds/handstand holds with partners (1 minute each)
   - Rockers x 30
   - Abdominal work
 - Bars night

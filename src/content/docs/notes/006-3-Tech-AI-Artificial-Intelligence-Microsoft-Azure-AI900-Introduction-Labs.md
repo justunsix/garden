@@ -58,7 +58,7 @@ mslearn-ai-fundamentals](https://microsoftlearning.github.io/mslearn-ai-fundamen
 - Extract information \> Extract named entities
 - Using a text sample below, run to review extracted entities
 
-``` text
+```text
 
 Tired hotel with poor service
 The Royal Hotel, London, United Kingdom

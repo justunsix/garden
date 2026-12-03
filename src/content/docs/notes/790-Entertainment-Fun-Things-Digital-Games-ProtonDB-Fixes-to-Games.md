@@ -57,7 +57,8 @@ and set these settings for the Steam app:
   Games/FIFA 20/FIFA20.exe"
 - Start In: *path/to/EAGames/pfx/drive<sub>c</sub>/Program Files/EA
   Games/FIFA 20*
-- Launch Options: STEAM<sub>COMPATDATAPATH</sub>="/path/to/EAGames"
+- Launch Options:
+  STEAM<sub>COMPAT</sub>\_DATA<sub>PATH</sub>="/path/to/EAGames"
   %command%
 
 ### Tested Games

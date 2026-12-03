@@ -90,7 +90,7 @@ example below uses the maximum for the phi4-mini model, but the length
 may need to be decreased depending on hardware limitations like RAM
 memory.
 
-``` shell
+```shell
 
 OLLAMA_CONTEXT_LENGTH=1131072 ollama serve
 

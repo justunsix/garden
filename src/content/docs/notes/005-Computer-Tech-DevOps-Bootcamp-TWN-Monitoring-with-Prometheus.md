@@ -196,7 +196,7 @@ Pushgateway:
 
 Example Queries
 
-``` promql
+```promql
 
 # Query all HTTP status codes except 4xx ones
 http_requests_total{status!~"4..."}
@@ -265,7 +265,7 @@ found here:
 - Deploy Prometheus Stack
 - Monitor K8s Cluster and Microservices application
 
-``` shell
+```shell
 
 # Create K8s cluster in default region with default AWS credentials
 # with 2 worker nodes, takes 10-15 mins
@@ -370,7 +370,7 @@ How to get this information?
 
 Activate web UI:
 
-``` shell
+```shell
 
 # Check service information for monitoring-kube-prometheus-prometheus access the user interface
 kubectl get svc -n monitoring
@@ -404,7 +404,7 @@ kubectl port-forward service/monitoring-kube-prometheus-prometheus -n monitoring
 
 - Enable Grafana UI
 
-``` shell
+```shell
 
 kubectl get svc -n monitoring
 
@@ -460,7 +460,7 @@ kubectl port-forward service/monitoring-grafana -n monitoring 8080:80 &
   a loop
   - Using curl
 
-``` shell
+```shell
 
 # Create a pod to run script
 kubectl run curl-test --image=radial/busyboxplus:curl -i --tty --rm
@@ -654,7 +654,7 @@ spec:
 
 Apply the CRD for Prometheus Operator to pick up rules
 
-``` shell
+```shell
 
 kubectl apply -f alert-rules.yaml
 
@@ -683,11 +683,11 @@ kubectl logs prometheus
   - use image: `containerstack/cpustress` from Docker Hub
 - Prepare by adding a panel in a dashboard in Grafana with the rule from
   the CPU load: 100 - (avg
-  (rate(node<sub>cpusecondstotal</sub>{mode="idle"}\[2m\])) \* 100) \>
-  50
+  (rate(node<sub>cpu</sub>\_seconds<sub>total</sub>{mode="idle"}\[2m\]))
+  \* 100) \> 50
   - Set a percentage for easier reading
 
-``` shell
+```shell
 
 # Run specified image with parameters
 ## cpu-test : name of pod
@@ -712,7 +712,7 @@ kubectl run cpu-test --image=containerstack/cpustress -- --cpu 4 --timeout 30s -
 - Alertmanager is its own application and has its own configuration
 - It has its own UI
 
-``` shell
+```shell
 
 kubectl port-forward svc/monitoring-kube-prometheus-alertmanager -n monitoring 9093:9093 &
 
@@ -755,7 +755,7 @@ Project used for upcoming modules:
   configuration is stored
 - It is stored in a secret which can be viewed with
 
-``` shell
+```shell
 
 kubectl get secret alertmanager-monitoring-kube-prometheus-alertmanager-generated -n monitoring -o yaml
 
@@ -841,7 +841,7 @@ data:
 
 Apply configurations
 
-``` shell
+```shell
 
 # Apply Secret first
 kubectl apply -f email-secret.yaml
@@ -865,7 +865,7 @@ alertmanager-monitoring-kube-prometheus-alertmanager-0 -n monitoring -c config-r
 
 ## Trigger Alerts for Email Receiver - Test email notification
 
-``` shell
+```shell
 
 # Remove existing cpu loader
 kubectl delete pod cpu-test
@@ -954,7 +954,7 @@ Example, note syntax may not be 100% correct
 
 Install Chart, install redis exporter:
 
-``` shell
+```shell
 
 helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
 helm repo add stable https://charts.helm.sh/stable
@@ -1024,7 +1024,7 @@ spec:
 
 ```
 
-``` shell
+```shell
 
 kubectl apply -f redis-rules.yaml
 
@@ -1035,7 +1035,7 @@ kubectl apply -f redis-rules.yaml
 
 ### Trigger Redis Outage
 
-``` shell
+```shell
 
 kubectl edit deployment redis-cart
 # Change replicas to 0
@@ -1191,7 +1191,7 @@ CMD ["node", "server.js"]
 
 Steps belows can also be automated with CICD
 
-``` shell
+```shell
 
 # Build image
 docker build -t user/demo-app:nodeapp .
@@ -1255,7 +1255,7 @@ spec:
 
 ```
 
-``` shell
+```shell
 
 kubectl create secret docker-registrry my-registry-key --docker-server=https://index.docker.io/v1/ --docker-username-nanatwn --docker-password=password
 
@@ -1357,7 +1357,7 @@ spec:
 
 Apply updated configuration
 
-``` shell
+```shell
 
 kubectl apply -f k8s-config.yaml
 
@@ -1365,8 +1365,9 @@ kubectl apply -f k8s-config.yaml
 
 - Check Prometheus UI localhost:9090 from port forward before and see
   new target of node app is scraping
-  - In metrics explorer, see http<sub>requestoperationstotal</sub>,
-    http<sub>requestduration</sub> metrics are available
+  - In metrics explorer, see
+    http<sub>request</sub>\_operations<sub>total</sub>,
+    http<sub>request</sub>\_duration metrics are available
   - In configuration, see new job name for monitoring-node-app
 
 ### Create Grafana Dashboard
@@ -1383,7 +1384,7 @@ http requests per second:
 - Visit app many times
 - Check dashboard again to see spike in requests per second
 
-http<sub>requestdurationsecondssum</sub>:
+http<sub>request</sub>\_duration<sub>seconds</sub>\_sum:
 
 - Create panel
   - Want to see total requests in an interval

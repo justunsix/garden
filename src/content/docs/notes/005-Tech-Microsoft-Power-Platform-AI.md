@@ -86,7 +86,7 @@ Source: My notes from session at Microsoft with April Dunnam on 2023-02
 Per the demo, the code is stored in the App \> On Start part of the
 Power App and then can be called from the UI component.
 
-``` powerfx
+```powerfx
 
 Set(
   currentUser,

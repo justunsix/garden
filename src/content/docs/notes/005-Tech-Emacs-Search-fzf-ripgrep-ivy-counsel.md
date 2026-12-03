@@ -19,7 +19,7 @@ title: Emacs Search with fzf, ripgrep, ivy, counsel, consult, vertico
 
 Suggested configurations
 
-``` elisp
+```elisp
 
 ;; isearch: Display a counter showing the number of the current and other matches
 ;; Place it before the prompt
@@ -116,7 +116,7 @@ Using `counsel-rg` or `rg` or `projectile-ripgrep`
 
 ## Ivy-posframe
 
-``` elisp
+```elisp
 
 ;; This one draws the line for the current match. The`:inherit' part gives it a background and a foreground value.
 `(ivy-current-match ((,class (:inherit modus-theme-special-mild :weight bold :underline t))))

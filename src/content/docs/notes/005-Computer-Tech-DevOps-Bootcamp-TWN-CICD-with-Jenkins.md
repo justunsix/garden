@@ -74,7 +74,7 @@ Source: My personal notes from DevOps course by TechWorld with Nana
 
 On new server:
 
-``` shell
+```shell
 
 # Install Docker
 sudo apt update
@@ -125,7 +125,7 @@ cat /var/jenkins_home/secrets/initialAdminPassword
     - Set/install versions with installers or other options
 - Install npm and node in Jenkins containers instead of using plugins
 
-``` shell
+```shell
 
 # Enter Jenkins container as root to make changes to Jenkins
 docker exec -u 0 -it container_id bash
@@ -206,7 +206,7 @@ When running job will:
 - Change branch to \*/jenkins-jobs
 - Update shell command to
 
-``` shell
+```shell
 
 chmod +x  ./freestyle-build/sh
 ./freestyle-build/sh
@@ -233,7 +233,7 @@ chmod +x  ./freestyle-build/sh
 - Mount volumes of host's Docker runtime into Jenkins container so
   Docker is available in Jenkins
 
-``` shell
+```shell
 
 # Stop existing container
 docker stop jenkins_id
@@ -279,7 +279,7 @@ chmod 666 /var/run/docker.sock
 
 Execute shell tasks:
 
-``` shell
+```shell
 
 # add to tag the docker hub user
 docker build -t dockerhubuser/java-maven-app:1.0 .
@@ -320,7 +320,7 @@ docker push dockerhubuser/java-maven-app:1.0
 - Configure java-maven-build job, choose nexus repository credentials in
   secrets task
 
-``` shell
+```shell
 
 # Reference Nexus
 docker build -t nexus_ip:port/java-maven-app:1.0 .
@@ -378,7 +378,7 @@ Recommendation:
 
 Example stage
 
-``` Jenkinsfile
+```Jenkinsfile
 
 pipeline {
 
@@ -415,7 +415,7 @@ Advantages of scripted pipeline job vs chained freestyyle jobs:
   environment to deploy to or which version to use
   - Will prompt user within Jenkins to set parameter
 
-``` Jenkinsfile
+```Jenkinsfile
 
 def gv
 
@@ -551,7 +551,7 @@ functions in it:
 - Uses maven tools, so mvn commands are available in each stage
 - In script, use credentials defined in Jenkins
 
-``` Jenkinsfile
+```Jenkinsfile
 
 def gv
 
@@ -672,7 +672,7 @@ Common needs:
 - In Jenkins job detail, can scan repo for new branches for pipeline
   runs on them
 
-``` Jenkinsfile
+```Jenkinsfile
 
 def gv
 
@@ -876,7 +876,7 @@ def call() {
 
 - Call the build and build image functions in the below Jenkinsfile
 
-``` Jenkinsfile
+```Jenkinsfile
 
 #!/usr/bin/env groovy
 
@@ -971,7 +971,7 @@ def call(String imageName) {
 
 ```
 
-``` Jenkinsfile
+```Jenkinsfile
 
 #!/usr/bin/env groovy
 
@@ -1237,7 +1237,7 @@ Use mvn to manage version
     parsedVersion.nextMinorVersion
 - Commit changes to pom.xml
 
-``` shell
+```shell
 
 # Patch increment
 mvn build-helper:parse-version versions:set \
@@ -1265,7 +1265,7 @@ mvn build-helper:parse-version versions:set \
 - Build will update the app's and Dockerfile version
 - Commit version changes to the git repo
 
-``` Jenkinsfile
+```Jenkinsfile
 
 def gv
 

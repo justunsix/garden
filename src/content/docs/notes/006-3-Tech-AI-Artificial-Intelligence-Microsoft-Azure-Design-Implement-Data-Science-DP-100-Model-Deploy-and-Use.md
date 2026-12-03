@@ -401,7 +401,7 @@ score
 "Lab 11 Batch Endpoint - ML Job Failing" involves this error which may
 block progression in the lab:
 
-``` text
+```text
 
 Azure Machine Learning Batch Inference Start
 [2026-03-25 17:32:18.918602] No started flag set. Skip creating started flag.
@@ -590,10 +590,10 @@ code .env
 
 The file is opened in a code editor.
 
-In the code file, replace the your<sub>projectendpoint</sub> placeholder
-with the endpoint for your project that you copied earlier. Observe that
-the first and second model used in the exercise are gpt-4o and
-gpt-4o-mini respectively.
+In the code file, replace the your<sub>project</sub>\_endpoint
+placeholder with the endpoint for your project that you copied earlier.
+Observe that the first and second model used in the exercise are gpt-4o
+and gpt-4o-mini respectively.
 
 After you've replaced the placeholder, in the code editor, use the
 CTRL+S command or Right-click \> Save to save your changes and then use
@@ -665,8 +665,8 @@ Azure Monitor.
 Before running the last script, you need to copy the resource ID for
 your Azure AI Foundry resource from the Azure Portal. Go to the overview
 page of your Azure AI Foundry resource and select JSON View. Copy the
-Resource ID and replace the your<sub>resourceid</sub> placeholder in the
-code file:
+Resource ID and replace the your<sub>resource</sub>\_id placeholder in
+the code file:
 
 ``` powershell
 
@@ -874,7 +874,7 @@ that increase token usage.
 
 Review a sample dataset of user prompts:
 
-``` text
+```text
 
 Summarize the plot of War and Peace.
 What are some fun facts about cats?
@@ -902,7 +902,7 @@ verify your analysis.
 
 Now use the following long-form prompt and review its output:
 
-``` text
+```text
 Write a comprehensive overview of the history of artificial intelligence, including key milestones, major contributors, and the evolution of machine learning techniques from the 1950s to today.
 ```
 

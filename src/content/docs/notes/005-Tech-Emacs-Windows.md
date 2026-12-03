@@ -29,7 +29,7 @@ Emacs can be like panelling in modern IDEs. Current functions:
 - Switching buffers can be manual like with `C-x b` and switch is exempt
   from display action rules you create.
 
-``` elisp
+```elisp
 ;; Requires Emacs 27+
 ;; The following snippet will treat manual buffer switching
 ;; the same as programmatic switching to avoid manual switch overriding your display action rules.
@@ -53,7 +53,7 @@ Emacs can be like panelling in modern IDEs. Current functions:
 
 Example function:
 
-``` elisp
+```elisp
 ;; Display a buffer in the same window (same refers to the selected window.)
 (defun display-buffer-same-window (buffer alist)
   (unless (or (cdr (assq 'inhibit-same-window alist))
@@ -84,7 +84,7 @@ Asking Emacs to put something in the same window is only possible if:
 - Emacs tracks the current window layout in a tree structure = window
   tree
 
-``` elisp
+```elisp
 ;; Evaluate this to see the window tree
 (window-tree)
 ```
@@ -100,7 +100,7 @@ splitting actions on them like `C-x 2`.
 
 To split below or right of all your other windows:
 
-``` elisp
+```elisp
 ;; Split all windows below
 (defun mp-split-below (arg)
   "Split window below from the parent or from root with ARG."
@@ -126,7 +126,7 @@ Dedicated windows:
 - Emacs will not switch buffers in dedicated windows
 - Windows and buffers can still be closed
 
-``` elisp
+```elisp
 ;; Toggles dedication in the selected window
 (defun mp-toggle-window-dedication ()
   (interactive)
@@ -191,7 +191,7 @@ Customizations to consider or use:
 
     - Example:
 
-      ``` elisp
+      ```elisp
 
       ;; Try to reuse existing help window or pop up a new window
       (add-to-list 'display-buffer-alist
@@ -208,7 +208,7 @@ section "Useful ACTION Functions"
 
 ## Putting it Together and Examples
 
-``` elisp
+```elisp
 
 ;; We match against one buffer name, *Compilation*; with one ACTION, display-buffer-reuse-window; and no ALIST settings, so it’s not listed.
 (add-to-list 'display-buffer-alist
@@ -245,7 +245,7 @@ section "Useful ACTION Functions"
 
 Match buffers against their major modes
 
-``` elisp
+```elisp
 
 (defun make-display-buffer-matcher-function (major-modes)
   (lambda (buffer-name action)
@@ -268,7 +268,7 @@ vterm-mode or vterm-copy-mode. Changing `inhibit-same-window` to t
 prevents Emacs from reusing the selected window if it’s a vterm window
 (you’ll instead get a new window.)
 
-``` elisp
+```elisp
 
 (add-to-list 'display-buffer-alist
      '("\\*vterm\\*" display-buffer-reuse-mode-window
@@ -285,7 +285,7 @@ prevents Emacs from reusing the selected window if it’s a vterm window
   a **grep** buffer a **grep** window, etc.
 - One rule to force reuse of an existing windows
 
-``` elisp
+```elisp
 
 (add-to-list 'display-buffer-alist
           `(,(rx (| "*xref*"
@@ -302,7 +302,7 @@ prevents Emacs from reusing the selected window if it’s a vterm window
   possible to match against the buffer name.
 - Consider Magit that has a large range of buffer names and major modes.
 
-``` elisp
+```elisp
 
 ;; Required. But note that this _does_ change Magit's default buffer display behavior.
 (setq magit-display-buffer-function #'display-buffer)
@@ -330,7 +330,7 @@ prevents Emacs from reusing the selected window if it’s a vterm window
 - Useful for buffers that only need to be visited for problems or
   certain situations
 
-``` elisp
+```elisp
 
 (add-to-list 'display-buffer-alist
    '("\\*compilation\\*" display-buffer-no-window
@@ -345,7 +345,7 @@ prevents Emacs from reusing the selected window if it’s a vterm window
 - Force Emacs to place them at the bottom, with a window height of no
   more than 30% of the size of the frame
 
-``` elisp
+```elisp
 
 (add-to-list 'display-buffer-alist
   '("\\*e?shell\\*" display-buffer-in-direction
@@ -367,7 +367,7 @@ prevents Emacs from reusing the selected window if it’s a vterm window
   prevents Emacs from destroying the side window when you type C-x 1. It
   also has a fixed size of 80.
 
-``` elisp
+```elisp
 
 ;; left, top, right, bottom
 (setq window-sides-slots '(0 0 1 0))
@@ -402,7 +402,7 @@ prevents Emacs from reusing the selected window if it’s a vterm window
 
 1.  Tab for just org files
 
-    ``` elisp
+    ```elisp
 
     (add-to-list 'display-buffer-alist
               `(,(make-display-buffer-matcher-function '(org-mode org-agenda-mode))
@@ -435,7 +435,7 @@ prevents Emacs from reusing the selected window if it’s a vterm window
       own tab. Buffers without projects are ignored.
     - Requires changes to work for your workflow
 
-    ``` elisp
+    ```elisp
 
     (defun mp-buffer-has-project-p (buffer action)
       (with-current-buffer buffer (project-current nil)))

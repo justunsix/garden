@@ -20,7 +20,7 @@ Two capabilities are required for those functions:
 - Speech recognition - the ability to detect and interpret spoken input
 - Speech synthesis - the ability to generate spoken output
 
-``` text
+```text
 
      synthesis
 Text --------> Speech 
@@ -33,14 +33,14 @@ Can also do translation during synthesis and transcription
 
 ```
 
-``` plantuml
+```plantuml
 
 Text -> Speech: synthesis
 Speech -> Text: transcription
 
 ```
 
-``` text
+```text
 
 ┌────┐           ┌──────┐
 │Text│           │Speech│

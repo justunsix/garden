@@ -221,7 +221,7 @@ This section will use this project:
 
 ### Connect to EC2 Instance and Set up Docker
 
-``` shell
+```shell
 
 # Move .pem / .pkk to a secure personal folder and permissions
 mv server.pem ~/.ssh
@@ -255,7 +255,7 @@ sudo usermod -aG docker $USER
 
 While logged in as ec2-user on EC2 instance
 
-``` shell
+```shell
 
 # Log into Docker Hub (default for docker login)
 docker login
@@ -314,7 +314,7 @@ docker ps
 - No need for Docker login as in previous step, we already configured
   docker login on machine
 
-``` Jenkinsfile
+```Jenkinsfile
 
 stage("deploy") {
     steps {
@@ -403,7 +403,7 @@ services:
   - `server-cmds.sh` allows executing multiple commands on the server as
     one line in Jenkinsfile
 
-``` Jenkinsfile
+```Jenkinsfile
 
 stage("deploy") {
     steps {
@@ -439,7 +439,7 @@ stage("deploy") {
 - Recommend in future, extract groovy script into groovy functions
   without details in `Jenkinsfile`
 
-``` Jenkinsfile
+```Jenkinsfile
 
 #!/usr/bin/env groovy
 
@@ -552,7 +552,7 @@ CLI Commands
 - Check resources
 - Create an EC2 instance, new security group, create new SSH key pair
 
-``` shell
+```shell
 
 # * AWS Configure - set login information
 
@@ -598,7 +598,7 @@ aws ec2 create-key-pair --key-name "YOUR_KEY_NAME" --query "ENTER_QUERY" --outpu
 
 - Delete resources in the same order
 
-``` shell
+```shell
 
 # * AWS IAM Service
 

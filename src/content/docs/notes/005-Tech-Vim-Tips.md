@@ -277,6 +277,6 @@ a key mapping to running commands, can help with automation
 ### Using Help
 
 - Use :help to look at things like commands, shortcuts like:
-  - :help <sup>n</sup> - help on Ctrl + n key
-    - :help i\_<sup>n</sup> - help on Ctrl + n in insert
+  - :help ^n - help on Ctrl + n key
+    - :help i\_^n - help on Ctrl + n in insert
   - :helpgrep

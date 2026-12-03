@@ -138,7 +138,6 @@ Summary of results below and recommendations based on insights
 
 ### Most Shown Ads
 
-
     <copy paste ad text here>
 
 \>

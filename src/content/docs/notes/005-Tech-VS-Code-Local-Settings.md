@@ -21,7 +21,7 @@ On most Linux distributions system-wide dictionaries can be reused (for
 now only UTF-8 encoded dictionaries are supported, verify SET line in
 \*.aff file) by soft linking the system folder e.g.:
 
-``` shell
+```shell
 
 # Linux specific hunspell configuration
 ln -s /usr/share/hunspell/* ~/.config/Code/Dictionaries

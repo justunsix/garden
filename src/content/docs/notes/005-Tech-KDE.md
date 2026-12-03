@@ -8,7 +8,7 @@ title: KDE
 ## See Also
 
 - [KDE
-  Applications](/garden/notes/005-tech-free-open-source-software-foss::*KDE Applications) - KDE Applications
+  Applications](</garden/notes/005-tech-free-open-source-software-foss::*KDE Applications>) - KDE Applications
   also on Windows
 - [Kdenlive](/garden/notes/005-tech-kdenlive)
 - [KDE Shortcuts](/garden/notes/005-computer-shortcuts-linux-kde)

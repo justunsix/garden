@@ -29,7 +29,7 @@ the resource.
     task for use with Terraform later is learning to export the
     dashboard to JSON.
 3.  Using the [Terraform registry:
-    azurerm<sub>portaldashboard</sub>](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/portal_dashboard)
+    azurerm<sub>portal</sub>\_dashboard](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/portal_dashboard)
     specifications and the Microsoft Azure documentation, start to
     create the Terraform configuration. Export the JSON of the manually
     created Azure dashboard. Place the JSON in the Terraform HCL files.
@@ -90,7 +90,7 @@ terraform state list
 
 ```
 
-``` hcl
+```hcl
 
 # We strongly recommend using the required_providers block to set the
 # Azure Provider source and version being used

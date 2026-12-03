@@ -40,7 +40,7 @@ Reddit](https://www.reddit.com/r/ollama/comments/1k674xf/free_ollama_gpu/)
 
 If using a GPU, change the runtime type to include a GPU/TPU
 
-``` shell
+```shell
 
 # Run in Google Colab
 !curl -fsSL https://molodetz.nl/retoor/uberlama/raw/branch/main/ollama-colab-v2.sh | sh

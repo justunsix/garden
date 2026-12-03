@@ -156,7 +156,7 @@ Compare to observed data labels
 Source:
 ![](https://learn.microsoft.com/en-us/training/wwl-data-ai/fundamentals-machine-learning/media/regression-line.png)
 
-``` text
+```text
 +--------------------------------------------------+
 |                                                  |
 | 35 +                                             |
@@ -251,7 +251,7 @@ differences between predicted and actual labels with the sum of squared
 differences between the actual label values and the mean of actual label
 values, like this:
 
-R2 = 1- ∑(y-ŷ)<sup>2</sup> ÷ ∑(y-ȳ)<sup>2</sup>
+R2 = 1- ∑(y-ŷ)^2 ÷ ∑(y-ȳ)^2
 
 The result is a value between 0 and 1 that describes the proportion of
 variance explained by the model:
@@ -306,7 +306,7 @@ dashed line at P(y=1) = 0.5 indicates the decision
 threshold.</figcaption>
 </figure>
 
-``` text
+```text
 1.0 |                                                                                  *****
     |                                                                              ***
 0.9 |                                                                           **
@@ -372,7 +372,7 @@ top left to bottom right.
 Using the confusion matrix, accuracy checks the proportion of
 predictions that the model got right.
 
-``` text
+```text
 
 = (TN + TP) / (TN + FN + FP + TP)
 = (2+3) / (2+1+0+3)
@@ -392,7 +392,7 @@ identified correctly. So, compared to the number of patient who were
 observed to have diabetes, how many did the model predict to have
 diabetes.
 
-``` text
+```text
 
 = TP / (TP + FN)
 = 3 / (3 + 1)
@@ -410,7 +410,7 @@ where the true label is actually positive. In the example, precision
 looks at portion of patients predicted by the model as true and whether
 they actually have diabetes.
 
-``` text
+```text
 
 = TP / (TP + FP)
 = 3 / (3 + 0)
@@ -425,7 +425,7 @@ have diabetes
 
 Combining recall and precision is a metric called F1-score.
 
-``` text
+```text
 
 = (2 x Precision x Recall) / (Precision + Recall)
 = (2 x 1 x 0.75) / 1 + 0.75)
@@ -639,7 +639,7 @@ multiple layers, but not shown in detail in this diagram
 
 </div>
 
-``` text
+```text
 
             Middle layers:
             Activation Function with weights for each
@@ -790,7 +790,7 @@ Transformer architecture as two components:
 
 With training, many tokens are compiled.
 
-``` text
+```text
 
 +------------------+
 |   1.Input Data   |
@@ -898,7 +898,7 @@ the neural network. One of the types of layers are attention layers.
 - Positional encoding layer adds a value to each embedding to indicate
   its position in sequence:
 
-  ``` text
+  ```text
 
   [1,5,6,2] (I)
   [2,9,3,1] (heard)
@@ -984,7 +984,7 @@ Transformer Model
 
 #### Language Models
 
-``` text
+```text
 
 Data -> Encoder -> Transformer Model (Vector DB) uses embeddings
                         |

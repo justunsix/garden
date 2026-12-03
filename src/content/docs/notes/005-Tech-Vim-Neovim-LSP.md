@@ -71,7 +71,7 @@ with TJ DeVries](https://www.youtube.com/watch?v=Mccy6wuq3JE)
 
 ### New rust project, look at rust files
 
-``` shell
+```shell
 
 # Install rust LSP
 rustup component add rust-analyzer
@@ -142,7 +142,7 @@ mod test {
 
 ### Writing rust tests, cargo-watch
 
-``` shell
+```shell
 
 cargo test
 

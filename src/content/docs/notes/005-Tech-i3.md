@@ -23,14 +23,14 @@ ArchWiki](https://wiki.archlinux.org/title/SSH_keys#SSH_agents).
 
 - Add SSH keys using `keychain` like
 
-  ``` shell
+  ```shell
   eval $(keychain --eval --quiet id_ed25519 id_rsa)
   ```
 
 - Another option is start KeePassXC with SSH Agent integration from the
   terminal where `SSH_AUTH_SOCK` is set like
 
-  ``` shell
+  ```shell
 
   # Start KeePassXC in background
   keepassxc &; disown
@@ -50,7 +50,7 @@ Sources:
 See dotfiles in repository above. Notes below show specific
 configuration changes.
 
-``` shell
+```shell
 
 ######################
 # In ~/.bashrc

@@ -66,7 +66,7 @@ About a life example of a concussion, its effects, and recovery time.
     <http://www.truesportpur.ca/en/home>,
     <http://www.truesportpur.ca/en/page-11-principles-for-sport>
   - NCCP Code of Ethics:
-    <http://www.coach.ca/files/NCCP_Code_of_Ethics_2012_en.pdf>
+    ![](http://www.coach.ca/files/NCCP_Code_of_Ethics_2012_en.pdf)
 
 - **Education**
 

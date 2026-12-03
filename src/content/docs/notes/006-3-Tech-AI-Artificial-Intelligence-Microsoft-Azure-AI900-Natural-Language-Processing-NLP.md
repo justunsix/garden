@@ -167,14 +167,10 @@ analysis.
 
 Example:
 
-``` example
-
-- *The food and service were both great*: 1
-- *A really terrible experience*: 0
-- *Mmm! tasty food and a fun vibe*: 1
-- *Slow service and substandard food*: 0
-
-```
+    - *The food and service were both great*: 1
+    - *A really terrible experience*: 0
+    - *Mmm! tasty food and a fun vibe*: 1
+    - *Slow service and substandard food*: 0
 
 With enough data, a model can be trained with tokenized text as features
 and the sentiment (0 or 1) as a label. The model will store the

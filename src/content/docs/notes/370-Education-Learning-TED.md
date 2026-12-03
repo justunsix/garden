@@ -537,7 +537,7 @@ Be small
 
 High power affects these things
 
-``` plantuml
+```plantuml
 
 graph LR
 

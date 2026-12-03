@@ -103,7 +103,7 @@ Log into the Azure CLI to:
 
 Example commands
 
-``` shell
+```shell
 
 az login
 az extension remove -n azure-cli-ml

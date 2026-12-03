@@ -16,7 +16,7 @@ OCLC Online Computer Library Center, Inc, Dublin, Ohio. For example
 The below lists classes of the Dewey Decimal Classification (DDC). For
 classes adapted for this garden, see the main page.
 
-```
+```text
 
 Class 000 – Computer science, information, and general works
 

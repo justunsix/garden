@@ -10,7 +10,7 @@ updates](https://code.visualstudio.com/updates). See VS Code's
 
 ## Extensions
 
-``` shell
+```shell
 
 # Update all extensions
 code --update-extensions

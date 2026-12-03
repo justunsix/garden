@@ -34,7 +34,7 @@ Instructions and examples from Tony \[fn:1\].
 - See [NixOS from Scratch for partition
   setup](https://github.com/tonybanters/nixos-from-scratch)
 
-``` shell
+```shell
 
 sudo -i
 lsblk

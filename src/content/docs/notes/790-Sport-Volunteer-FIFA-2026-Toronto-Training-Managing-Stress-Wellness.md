@@ -10,7 +10,7 @@ usually short term while anxiety tends to last longer [^1].
 
 ## Signs of stress and anxiety have overlap and differences
 
-<table style="width:99%;">
+<table style="width:98%;">
 <colgroup>
 <col style="width: 34%" />
 <col style="width: 29%" />

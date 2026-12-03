@@ -13,7 +13,7 @@ Create shell.nix
 
 Include required packages like poetry to manage python dependencies
 
-``` shell
+```shell
 
 { pkgs ? import <nixpkgs> {} }:
 
@@ -31,7 +31,7 @@ pkgs.mkShell {
 - Use direnv and direct it to use shell.nix with `echo use_nix > .envrc`
 - Run poetry in direnv, add dependencies using poetry
 
-``` shell
+```shell
 
 poetry init
 # And then we’ll add our dependencies:
@@ -44,7 +44,7 @@ poetry add requests pillow flask
 - Create default.nix that uses poetry2nix to translate poetry lock file
   to nix installed packages
 
-``` shell
+```shell
 
 { pkgs ? import <nixpkgs> {} }:
 pkgs.poetry2nix.mkPoetryApplication {

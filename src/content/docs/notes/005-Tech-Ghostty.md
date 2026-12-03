@@ -92,7 +92,7 @@ terminal as a platform.
 - Install ghostty with pacman
 - Expose ghostty to host
 
-``` shell
+```shell
 
 sudo apt-get update
 sudo apt-get -y install podman
@@ -118,7 +118,7 @@ installed on host like apt programs.
 
 #### Nix-shell
 
-``` shell
+```shell
 
 nix-shell
 # Build binary to $HOME/.local/bin
@@ -139,7 +139,7 @@ rm -rf $HOME/.local/share/terminfo/ghostty.*
 
 #### Nix only
 
-``` shell
+```shell
 
 git clone https://github.com/ghostty-org/ghostty.git
 

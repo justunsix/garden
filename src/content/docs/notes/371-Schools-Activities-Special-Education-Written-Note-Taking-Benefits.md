@@ -33,7 +33,7 @@ Use the digital format to write que cards, for example use with a spaced
 repetition system like Anki. Those cards and course material are useful
 as reference.
 
-``` text
+```text
 
 Writing Notes --▶ Learning / Review / Scan, reflects point
        │

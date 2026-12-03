@@ -15,7 +15,7 @@ YouTube](https://www.youtube.com/watch?v=aWmvVEm5SC8&list=RDaWmvVEm5SC8&start_ra
 
 subtitles `srt` file
 
-``` srt
+```srt
 
 1
 00:00:19,000 --> 00:00:21,000
@@ -131,7 +131,7 @@ YouTube](https://www.youtube.com/watch?v=Iog3XDY1krA&list=RDIog3XDY1krA&start_ra
 
 subtitles `srt` file
 
-``` srt
+```srt
 
 1
 00:00:39,000 --> 00:00:43,000

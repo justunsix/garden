@@ -26,7 +26,7 @@ like:
 
 Not required when using Spacemacs
 
-``` elisp
+```elisp
 (use-package magit
   :ensure
 ```

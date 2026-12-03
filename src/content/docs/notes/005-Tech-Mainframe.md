@@ -163,7 +163,7 @@ See repository for instructions on running and logging in
   Install at cygdrive directory
   (e.g. /cygdrive/c/ccview/Programs/np/Mainframe/mvs38j)
 
-``` shell
+```shell
 
 set up -ast C:\\ccview\\usr\\PortableApps.com\\PortableApps\\Mainframe\\Iter2\\mvs38j
 
@@ -226,7 +226,7 @@ Source: <http://www.bsp-gmbh.com/turnkey/cookbook/opmvs.html>
 
 and see
 
-``` shell
+```shell
 
 IEE102I 16.01.35 12.265 ACTIVITY FRAME LAST F E 1A
 00006 JOBS 00006 INITIATORS
@@ -267,7 +267,7 @@ TSO TSO STEP1 V=V S
 
 ## Other Notes
 
-``` shell
+```shell
 
 Step #4
 +=============================================================================+
@@ -295,7 +295,7 @@ in structions. Or this guide:
 1.  Add Hercules to Windows PATH
 2.  Open Cygwin and run commands
 
-``` shell
+```shell
 
 /cygdrive/f/sfw/Mainframe/Hercules 3.07 (64 Bit)/os360mvt
 

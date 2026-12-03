@@ -90,7 +90,7 @@ crate used by the tree-sitter cli build commands.
 Example workaround assuming nvim, tree-sitter CLI, and msys2 are
 installed
 
-``` shell
+```shell
 # Go into msys2
 ucrt64
 

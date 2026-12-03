@@ -18,7 +18,6 @@ programs on Windows.
 
 ## Set up Ubuntu Linux Operating System
 
-
     sudo apt update -y
     # Install packages required for x11 forwarding
     sudo apt install xauth x11-apps openssh-server
@@ -35,7 +34,7 @@ programs on Windows.
 
 In the `/etc/ssh/sshd_config` , verify these lines at set:
 
-``` text
+```text
 X11Forwarding yes
 X11DisplayOffset 10
 X11UseLocalhost yes

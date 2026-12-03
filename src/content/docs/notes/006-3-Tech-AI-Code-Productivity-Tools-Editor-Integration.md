@@ -48,7 +48,7 @@ Kunz
 | Response, replace text    | C-Enter                                   |
 | Select model              | require('gen').select<sub>model</sub>() : |
 
-``` shell
+```shell
 
 # Run without desktop app
 ollama serve

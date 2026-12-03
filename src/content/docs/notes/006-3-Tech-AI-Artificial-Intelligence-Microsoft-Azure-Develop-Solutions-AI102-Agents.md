@@ -205,7 +205,7 @@ Connected agents:
 Workflow might be combination of these multi-agent (multi-agentic)
 flows:
 
-``` text
+```text
 
 Fanned out parallel tasks from main to multiple connected agents, for example collect opinions
 
@@ -264,7 +264,7 @@ Learn](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/)
 
 ### MCP and Agent Flow
 
-``` text
+```text
 
 Agent (MCP Host, Client) -- MCP Protocol --> MCP Server : Agent gets list of tools
 

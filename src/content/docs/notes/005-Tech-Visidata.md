@@ -17,7 +17,7 @@ title: Visidata
   - Create a virtual environment like in conda if needed like 3.12 or uv
     init
 
-``` shell
+```shell
 
 # Init virtual environment
 uv init

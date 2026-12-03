@@ -2495,8 +2495,8 @@ src="https://lab-getting-started-java-labs.apps.cluster-67bf.67bf.sandbox1583.op
 You will be prompted with parameters to add the Pipeline, showing
 default ones.
 
-Add in **APP<sub>GITURL</sub>** the `nationalparks` repository you have
-in Gogs:
+Add in **APP<sub>GIT</sub>\_URL** the `nationalparks` repository you
+have in Gogs:
 
 `http://gogs-labs.apps.cluster-67bf.67bf.sandbox1583.opentlc.com/user9/nationalparks.git`
 
@@ -2771,8 +2771,8 @@ Run the following command to instantiate the template:
 `oc new-app mlbparks -p APPLICATION_NAME=mlbparks`
 
 Tip The template can also use maven for the build. In case you want to
-try this option provide the **MAVEN<sub>MIRRORURL</sub>** parameter with
-the location of the internal nexus repository:
+try this option provide the **MAVEN<sub>MIRROR</sub>\_URL** parameter
+with the location of the internal nexus repository:
 
 `oc new-app mlbparks --name=mlbparks -p MAVEN_MIRROR_URL=http://nexus.labs.svc.cluster.local:8081/repository/maven-all-public`
 

@@ -26,22 +26,20 @@ and intelligent user experience.
 
 #### Basic
 
-``` shell
+```shell
 
 kubectl get pods
 
 ```
 
-``` example
-NAME                          READY     STATUS    RESTARTS   AGE
-frontend-6f567b7966-6pgzs     1/1       Running   0          3d
-hello-node-7f5b6bd6b8-48kk4   1/1       Running   0          3d
-redis-64896b74dc-zrw7w        1/1       Running   0          3d
-```
+    NAME                          READY     STATUS    RESTARTS   AGE
+    frontend-6f567b7966-6pgzs     1/1       Running   0          3d
+    hello-node-7f5b6bd6b8-48kk4   1/1       Running   0          3d
+    redis-64896b74dc-zrw7w        1/1       Running   0          3d
 
 #### Get Pod Names
 
-``` shell
+```shell
 
 # Results will only be list of pod names
 kubectl get pods --no-headers=true | awk '{print $1}'
@@ -50,7 +48,7 @@ kubectl get pods --no-headers=true | awk '{print $1}'
 
 #### Turn command output to string using Emacs Lisp `shell-command-to-string`
 
-``` elisp
+```elisp
 
 (shell-command-to-string "kubectl get pods --no-headers=true | awk '{print $1}'")
 
@@ -60,11 +58,11 @@ kubectl get pods --no-headers=true | awk '{print $1}'
 
 Just split at every new line (`\n`) with `split-string` function
 
-``` elisp
+```elisp
 (split-string (shell-command-to-string "kubectl get pods --no-headers=true | awk '{print $1}'") "\n")
 ```
 
-``` elisp
+```elisp
 ("frontend-6f567b7966-6pgzs" "hello-node-7f5b6bd6b8-48kk4" "redis-64896b74dc-zrw7w" "")
 ```
 
@@ -83,7 +81,7 @@ a row where:
 - `id` can be left nil or be a unique id for the row
 - `[values...]` is a vector of row values
 
-``` elisp
+```elisp
 
 ;; Begin with column definition - width of 50, then 3 rows
 (let ((columns [("Col1" 50) ("Col2" 50)])
@@ -102,7 +100,7 @@ a row where:
 
 Set up only one column for pod name. Print list to temp buffer.
 
-``` elisp
+```elisp
           (let ((columns [("Pod" 100)])
                 (rows (mapcar (lambda (x) `(nil [,x]))
                               (split-string (shell-command-to-string "kubectl get pods --no-headers=true | awk '{print $1}'") "\n"))))
@@ -139,7 +137,7 @@ Set up only one column for pod name. Print list to temp buffer.
 
 Run with `M-x kubernetes` or
 
-``` elisp
+```elisp
 (kubernetes)
 ```
 
@@ -155,7 +153,7 @@ Run with `M-x kubernetes` or
 
 - Problem is synchronous blocking and large logs will hang Emacs
 
-  ``` elisp
+  ```elisp
   (let ((buffer "*kubectl-logs*"))
     (call-process "kubectl" nil buffer nil "logs" "redis-64896b74dc-zrw7w")
     (switch-to-buffer buffer))
@@ -169,7 +167,7 @@ Run with `M-x kubernetes` or
 - Process is continuing to running logs and has not stopped until you
   stop it
 
-  ``` elisp
+  ```elisp
   (let ((process "*kubectl*")
         (buffer "*kubectl-logs*"))
     (start-process process buffer "kubectl" "logs" "-f""redis-64896b74dc-zrw7w")
@@ -182,7 +180,7 @@ Run with `M-x kubernetes` or
 
 - Issue is hardcoded pod name
 
-  ``` elisp
+  ```elisp
   (defun kubernetes-get-logs (&optional arg)
     (interactive "P")
     (let ((process "*kubectl*")
@@ -201,13 +199,13 @@ Run with `M-x kubernetes` or
   function `tabulated-list-get-entry` which will give us the entry under
   the cursor as a vector:
 
-  ``` elisp
+  ```elisp
   (aref (tabulated-list-get-entry) 0)
   ```
 
 #### Putting it All Together: Get logs for a specific pod where argument is pod name under the cursor
 
-``` elisp
+```elisp
 (defun kubernetes-get-logs (&optional arg)
   (interactive "P")
   (let ((process "*kubectl*")
@@ -232,7 +230,7 @@ pod under cursor with `M-x kubernetes-get-logs`
 
 #### A simple transient
 
-``` elisp
+```elisp
 
 (require 'transient)
 
@@ -254,7 +252,7 @@ pod under cursor with `M-x kubernetes-get-logs`
 
 Define command line switches in our transient interface.
 
-``` elisp
+```elisp
 (defun test-function (&optional args)
   (interactive
    (list (transient-args 'test-transient)))
@@ -277,7 +275,7 @@ Define command line switches in our transient interface.
 
 - Params remember what you inputted as their value
 
-  ``` elisp
+  ```elisp
   (defun test-function (&optional args)
     (interactive
      (list (transient-args 'test-transient)))
@@ -311,7 +309,7 @@ Define command line switches in our transient interface.
 
 - can combine these options
 
-  ``` elisp
+  ```elisp
   (define-infix-argument kubernetes-transient:--tail ()
     :description "Tail"
     :class 'transient-option
@@ -335,7 +333,7 @@ Define command line switches in our transient interface.
 - check if `-f` is in args to do async or not
 - pass the args into the process functions
 
-``` elisp
+```elisp
 (defun kubernetes-get-logs (&optional args)
   (interactive
    (list (transient-args 'kubernetes-transient)))
@@ -352,7 +350,7 @@ Define command line switches in our transient interface.
 
 Define a mode map for `kubernetes-mode`
 
-``` elisp
+```elisp
 (defvar kubernetes-mode-map
   (let ((map (make-sparse-keymap)))
     (define-key map (kbd "l") 'kubernetes-transient)
@@ -361,7 +359,7 @@ Define a mode map for `kubernetes-mode`
 
 #### Trying it out
 
-``` elisp
+```elisp
 (kubernetes)
 ```
 

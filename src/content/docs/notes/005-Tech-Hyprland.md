@@ -7,7 +7,7 @@ title: Hyprland
 
 ## Using Hyprland using Distrobox Experiment
 
-``` shell
+```shell
 
 distrobox create --name arch --image docker.io/archlinux:latest
 distrobox enter arch

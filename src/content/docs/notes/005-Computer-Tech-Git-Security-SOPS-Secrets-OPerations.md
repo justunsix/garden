@@ -217,9 +217,9 @@ $ sops -d -i /path/to/existing/file.yaml
   leaves the keys in cleartext. In some instances, you may want to
   exclude some values from being encrypted. This can be accomplished by
   several ways:
-  - Adding the suffix <sub>unencrypted</sub> to any key of a file. When
-    set, all values underneath the key that set the
-    <sub>unencrypted</sub> suffix will be left in cleartext.
+  - Adding the suffix \_unencrypted to any key of a file. When set, all
+    values underneath the key that set the \_unencrypted suffix will be
+    left in cleartext.
     - Note that, while in cleartext, unencrypted content is still added
       to the checksum of the file, and thus cannot be modified outside
       of sops without breaking the file integrity check.

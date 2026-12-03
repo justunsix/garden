@@ -56,7 +56,7 @@ For detailed steps, see the source articles. High level steps are:
 Assuming Python, Ollama, and Python Environment and package tools like
 pip are installed:
 
-``` shell
+```shell
 
 # Create and activate a Python virtual environment, assume use python 3.11 or higher
 python -m virtualenv ./venv

@@ -73,7 +73,7 @@ yourself the way that you would a friend.
   like doing that, with music, etc.
 
 - Spend 5 minutes everyday being as nice to yourself as you would to a
-  friend who has problems with their self-esteem.  
+  friend who has problems with their self-esteem.\
   For example, if you react badly to a situation, don't say to yourself
   "you worthless worm", say "it's pretty normal to react that way, you
   are being hard on yourself. I think you handled the situation as best

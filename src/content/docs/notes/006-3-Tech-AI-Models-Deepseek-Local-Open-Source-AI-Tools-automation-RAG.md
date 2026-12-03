@@ -89,7 +89,8 @@ Use an LLM wrapper to call model, like a web page
 
 ### Code Tools
 
-- [Roo-Code](https://github.com/RooVetGit/Roo-Code ) - VS Code extension
+- [Roo-Code](<https://github.com/RooVetGit/Roo-Code >) - VS Code
+  extension
   - Select ollama and model like deepseek-coder
 
 ## See Also

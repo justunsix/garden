@@ -92,7 +92,7 @@ Summary: Build a RAG application using Ollama
 
 ## Run Application
 
-``` shell
+```shell
 # Create Python virtual environment and install dependencies in =requirements.txt=
 python -m venv .venv
 source .venv/bin/activate

@@ -40,7 +40,7 @@ Why database?
 
 ### Install
 
-``` elisp
+```elisp
 (use-package org-roam
   :ensure t)
 ```
@@ -110,7 +110,7 @@ To build custom templates, we will set the `org-roam-capture-templates`
 variable which will overwrite the default, so the default one needs to
 be copied over. The default is:
 
-``` elisp
+```elisp
 
 '(("d" "default" plain
  "%?"
@@ -142,7 +142,7 @@ System](https://www.mdroam.com/manual.html#The-Templating-System)
 
 Example, new template on programming languages
 
-``` elisp
+```elisp
 
 ("l" "programming language" plain
  "* Characteristics\n\n- Family: %?\n- Inspired by: \n\n* Reference:\n\n"
@@ -163,7 +163,7 @@ template to use. Fill out note, then `C-c C-c` to save.
 
 Notes for books, articles, etc.
 
-``` elisp
+```elisp
 
 ("b" "book notes" plain
  "\n* Source\n\nAuthor: %^{Author}\nTitle: ${title}\nYear: %^{Year}\n\n* Summary\n\n%?"
@@ -182,7 +182,7 @@ Expansion](https://orgmode.org/manual/Template-expansion.html#Template-expansion
 
 #### Project template
 
-``` elisp
+```elisp
 
 ("p" "project" plain "* Goals\n\n%?\n\n* Tasks\n\n** TODO Add initial tasks\n\n* Dates\n\n"
  :if-new (file+head "%<%Y%m%d%H%M%S>-${slug}.org" "#+title: ${title}\n#+filetags: Project")
@@ -221,7 +221,7 @@ Year: %^{Year}
 - In actual template, remove the , in front of the \*
 - Save the file and replace the init.el entry like following:
 
-``` elisp
+```elisp
 
 (org-roam-capture-templates
  '(("d" "default" plain
@@ -236,7 +236,7 @@ Year: %^{Year}
 
 #### Customizing the Default Template
 
-``` elisp
+```elisp
 
 ("d" "default" plain "%?"
  :if-new (file+head "%<%Y%m%d%H%M%S>-${slug}.org" "#+title: ${title}\n#+date: %U\n")

@@ -25,8 +25,9 @@ Intellij, (n)vim, performance friendly for CPU or GPU use.
   file](https://tabby.tabbyml.com/docs/extensions/configurations/) at
   `~/.tabby-client/agent/config.toml`
 - To disable usage collection, set the
-  TABBY<sub>DISABLEUSAGECOLLECTION</sub> environment variable by export
-  TABBY<sub>DISABLEUSAGECOLLECTION</sub>=1.
+  TABBY<sub>DISABLE</sub>\_USAGE<sub>COLLECTION</sub> environment
+  variable by export
+  TABBY<sub>DISABLE</sub>\_USAGE<sub>COLLECTION</sub>=1.
 - For Context Providers:
   - Can add local git using <file://> like
     [file://C:\Users\user\Code\repo2](file://C:\Users\user\Code\repo2)

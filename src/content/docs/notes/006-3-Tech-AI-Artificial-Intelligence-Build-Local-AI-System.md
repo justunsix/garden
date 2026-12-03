@@ -36,7 +36,7 @@ Steps:
 - During a chat, there will be a post request to the local API to get
   the response
 
-``` shell
+```shell
 
 # Model features: multilingual, RAG, enterprise use case
 ollama run granite3.1-dense

@@ -86,7 +86,7 @@ How does Terraform connect to the platform provider?
   - PaaS
   - Fastly, SaaS
 
-``` plantuml
+```plantuml
 [TF config] --> [2 input sources]
 [State] --> [2 input sources]
 [2 input sources] --> [CORE]
@@ -98,7 +98,7 @@ Hashicorp Configuration Language (HCL)
 
 - Specify provider then its resource and attributes
 
-``` hcl
+```hcl
 
 # Configure the AWS Provider
 provider "aws" {

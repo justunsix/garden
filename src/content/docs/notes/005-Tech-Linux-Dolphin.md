@@ -83,13 +83,13 @@ UI can be customized with `Configure Toolbars...` from context menu.
 
 - Run Qt5 Setings `qt5ct` and set theme to Adwaita-dark and set fonts to
   Cantarell 12, set icon theme to Adwaita
-- Make sure to set export QT<sub>QPAPLATFORMTHEME</sub>="qt5ct"
+- Make sure to set export QT<sub>QPA</sub>\_PLATFORMTHEME="qt5ct"
 
 ### Run Dark theme on Windows
 
 - Use [KDEglobals and
   dolphinrcfile](https://github.com/justunsix/dotfiles) and copy to
-  C:\\USER\>
+  C:\\\<USER\>
 - Download binary from
   [https://cdn.kde.org/ci-builds/system/dolphin/master/windows/](https://cdn.kde.org/ci-builds/system/dolphin/master/windows/)
   or use [Scoop install](https://scoop.sh/#/apps?q=dolphin+file).
@@ -109,7 +109,7 @@ UI can be customized with `Configure Toolbars...` from context menu.
   [https://cdn.kde.org/ci-builds/system/dolphin/master/windows/dolphin-master-3/garden/notes/966-windows-cl-msvc2022-x86_64.7z](https://cdn.kde/ci-builds/system/dolphin/master/windows/dolphin-master-3966-windows-cl-msvc2022-x86_64.7z)
   - Remove all files to replicate:
     - C:
-    - "C:<sub>dolphindolphin</sub>"
+    - "C:\_dolphin<sub>dolphin</sub>"
     - "C:"
 
 ``` powershell

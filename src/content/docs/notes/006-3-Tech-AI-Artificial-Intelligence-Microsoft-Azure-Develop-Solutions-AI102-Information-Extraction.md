@@ -57,7 +57,7 @@ search / RAG, reporting, and classification.
 
 ### Content Understanding Framework
 
-``` text
+```text
 ────────────────────────────────────────────────────────────────────────────
 |                  Content Understanding Framework                         |
 ────────────────────────────────────────────────────────────────────────────
@@ -466,7 +466,7 @@ Pipeline Details from `ingest-pipeline.py`:
   schema (text fields, a vector field, and HNSW vector search
   configuration).
 - Extracts content from each new file by submitting it to the Content
-  Understanding analyzer via begin<sub>analyzebinary</sub>, which
+  Understanding analyzer via begin<sub>analyze</sub>\_binary, which
   returns markdown content and extracted fields (summary, key topics).
 - Chunks the content by splitting at paragraph boundaries with a
   2000-character limit, keeping each chunk self-contained.

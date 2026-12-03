@@ -170,7 +170,7 @@ publishing {
   rootProject.name = 'my-app' which is used in naming the JAR file
 - Build all
 
-``` shell
+```shell
 
 # Have gradle refresh all changes and start build
 gradle build
@@ -237,7 +237,7 @@ For Maven
 
 - Build and publish the JAR
 
-``` shell
+```shell
 
 mvn package
 # target folder will be created with JAR
@@ -260,7 +260,7 @@ mvn deploy
 
   - Include Nexus user credentials
 
-    ``` shell
+    ```shell
 
     # Get List of repositories
     # given what user can see

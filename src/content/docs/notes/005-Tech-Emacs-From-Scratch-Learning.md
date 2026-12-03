@@ -138,7 +138,7 @@ video](https://youtu.be/PNE-mgkZ6HM?list=PLEoMzSkcN8oPH1au7H6B7bBJ4ZO7BXjSZ&t=16
 - Set up a custom agenda - like a kanban board with
   `org-agenda-custom-commands` and configurations. See example:
 
-``` elisp
+```elisp
 ;; Configure custom agenda views
  (setq org-agenda-custom-commands
   '(("d" "Dashboard"
@@ -214,7 +214,7 @@ video](https://youtu.be/PNE-mgkZ6HM?list=PLEoMzSkcN8oPH1au7H6B7bBJ4ZO7BXjSZ&t=16
 
 - Output all tangles from an org in an automated way:
 
-``` elisp
+```elisp
 (org-babel-tangle)
 (org-babel-tangle-file "~/Projects/Code/emacs-from-scratch/Emacs.org")
 ```
@@ -303,7 +303,7 @@ LSP features:
 
   - For Windows, configure powershell as default is an option
 
-    ``` elisp
+    ```elisp
     (when (eq system-type 'windows-nt)
       (setq explicit-shell-file-name "powershell.exe")
       (setq explicit-powershell.exe-args '()))
@@ -404,7 +404,7 @@ Source:
 
 You can track start up times with dashboard package or example:
 
-``` elisp
+```elisp
 
 ;; Track start up time and number of garbage collections
 (defun efs/display-startup-time ()
@@ -468,7 +468,7 @@ Common use cases:
 
 #### Set Variables
 
-``` elisp
+```elisp
 ;; Do not show splash screen
 ;; Flash on warnings
 (setq inhibit-startup-message t
@@ -488,7 +488,7 @@ Common use cases:
 
 #### Change Features
 
-``` elisp
+```elisp
 ;; Disable tool bar
 (tool-bar-mode -1)
 ```
@@ -497,7 +497,7 @@ Common use cases:
 
 1.  Setting Theme
 
-    ``` elisp
+    ```elisp
     ;; Set theme to Modus Vivendi (Emacs 28 and later)
     (load-theme 'modus-vivendi t)
     ```
@@ -533,7 +533,7 @@ Consider](https://www.youtube.com/watch?v=51eSeqcaikM)
 - Save customization variables to a different place instead of your
   `init.el`
 
-``` elisp
+```elisp
 (setq custom-file (locate-user-emacs-file "custom-vars.el")
 (load custom-file 'noerror 'nomessage)
 ```

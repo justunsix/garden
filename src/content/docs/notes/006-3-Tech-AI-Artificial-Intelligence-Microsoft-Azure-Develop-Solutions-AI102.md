@@ -82,7 +82,7 @@ Learn](https://learn.microsoft.com/en-us/azure/ai-services/cognitive-services-co
 for ability to run containers on premise and locally. Not all Azure AI
 services are available, but many are available.
 
-``` text
+```text
 
 User --> Container with Azure AI services hosted on premise
 Container on premise --> Azure via Internet for billing usage
@@ -110,7 +110,7 @@ Environments are deployed like dev/test subscription. Besides dev/test,
 good practice is the environments are managed with Infrastructure as
 Code (IAC)
 
-``` plantuml
+```plantuml
 @startuml
 title DevOps with Azure AI resources
 
@@ -243,7 +243,7 @@ In diagram below, Application Insights can log browser, web app, and API
 traffic in each component. All Application Insights logs go to one place
 for querying.
 
-``` plantuml
+```plantuml
 @startuml
 
 card Browser [

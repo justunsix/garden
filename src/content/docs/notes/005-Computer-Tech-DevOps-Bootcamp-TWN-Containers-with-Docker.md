@@ -181,7 +181,7 @@ Repositories for profile management app
 - Want to connect JS app to MongoDB database for data persistance and
   MongoExpress for UI
 
-``` shell
+```shell
 
 # Get images for database
 docker pull mongo
@@ -285,7 +285,7 @@ volumes:
 
 ```
 
-``` shell
+```shell
 
 # Use docker compose to start containers
 docker-compose -f mongo-docker-compose.yaml up
@@ -380,7 +380,7 @@ CMD ["node", "server.js"]
   login after [Configuring settings for the AWS
   CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-configure.html)
 
-``` shell
+```shell
 
 docker build -t my-app .
 # Tag app in prpearation for repository push
@@ -405,7 +405,7 @@ docker push long-repository-name/my-app:1.0
   AWS ECR and ports for app
 - Server needs to have `docker login` for private repository
 
-``` shell
+```shell
 
 # Pull images, run them
 docker-compose -f mongo.yaml 
@@ -490,7 +490,7 @@ docker-compose -f mongo.yaml
   - Open firewall for Nexus and Docker
 - SSH to server
 
-``` shell
+```shell
 
 # Install Docker
 sudo apt update

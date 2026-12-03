@@ -219,7 +219,7 @@ activity.
     - No need to fight the thoughts, be mindful and let them pass
     - Change your focus of attention: Move on – do or think about
       something else
-3.  <http://get.gg/docs/WiseMindWorksheet.pdf>
+3.  ![](http://get.gg/docs/WiseMindWorksheet.pdf)
 
 ## See Also
 

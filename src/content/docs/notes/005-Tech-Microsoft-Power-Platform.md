@@ -107,7 +107,7 @@ challenges.
 
 Fusion development approach:
 
-``` plantuml
+```plantuml
 
 [End Users] --> [Citizen developers] : Feedback
 [Citizen developers] --> [Professional developers] : Power Apps

@@ -19,7 +19,7 @@ GitHub](https://github.com/openai/whisper)
 Example to create English subtitles from an existing mp4 video (example
 assumes python, ffmpeg, and rust tools are installed):
 
-``` shell
+```shell
 
 mkdir subtitles
 cd subtitles

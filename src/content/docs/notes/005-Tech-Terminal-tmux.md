@@ -11,7 +11,7 @@ YouTube](https://www.youtube.com/watch?v=DzNmUNvnB04) - Dreams of Code
 
 ### Requirements
 
-``` shell
+```shell
 
 # Install tmux with Nix
 nix-env -iA nixpkgs.tmux

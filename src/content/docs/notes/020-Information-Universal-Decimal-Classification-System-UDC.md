@@ -13,7 +13,7 @@ license](http://creativecommons.md/licenses/by-sa/3.0/). This version
 was provided by [Universal Decimal Classification -
 Wikipedia](https://en.wikipedia.org/wiki/Universal_Decimal_Classification).
 
-``` text
+```text
 
 0 Science and knowledge. Organization. Computer science. Information. Documentation. Librarianship. Institution. Publications
 

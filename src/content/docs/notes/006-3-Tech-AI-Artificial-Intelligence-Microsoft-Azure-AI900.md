@@ -237,7 +237,7 @@ group and data centre location like Canada Central.
 Note for individual Azure AI Services, there is usually a free pricing
 tier of the resource.
 
-``` plantuml
+```plantuml
 @startmindmap
 
 + Azure AI Use Cases

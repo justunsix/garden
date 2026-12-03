@@ -58,7 +58,7 @@ whether it is an orange or type of oranges.
 
 ## Introduction to Artificial Intelligence Microsoft Azure AI-900
 
-### Machine Learning <span class="tag" tag-name="machine"><span class="smallcaps">machine</span></span> <span class="tag" tag-name="learning"><span class="smallcaps">learning</span></span>
+### Machine Learning <span class="tag" data-tag-name="machine"><span class="smallcaps">machine</span></span> <span class="tag" data-tag-name="learning"><span class="smallcaps">learning</span></span>
 
 #### Goal of Machine Learning
 
@@ -182,7 +182,7 @@ whether it is an orange or type of oranges.
     of squared differences between the actual label values and the mean
     of actual label values, like this:
 
-    R2 = 1- ∑(y-ŷ)<sup>2</sup> ÷ ∑(y-ȳ)<sup>2</sup>
+    R2 = 1- ∑(y-ŷ)^2 ÷ ∑(y-ȳ)^2
 
     The result is a value between 0 and 1 that describes the proportion
     of variance explained by the model:
@@ -441,7 +441,7 @@ whether it is an orange or type of oranges.
     is followed by adding a dataset, adding training modules, and
     eventually deploying a service.
 
-### Generative AI <span class="tag" tag-name="generative"><span class="smallcaps">generative</span></span> <span class="tag" tag-name="ai"><span class="smallcaps">ai</span></span>
+### Generative AI <span class="tag" data-tag-name="generative"><span class="smallcaps">generative</span></span> <span class="tag" data-tag-name="ai"><span class="smallcaps">ai</span></span>
 
 #### What is Generative AI?
 
@@ -597,7 +597,7 @@ whether it is an orange or type of oranges.
     Bonus: Microsoft Copilot Studio is used for low code development
     approach.
 
-### Natural Language Processing (NLP) <span class="tag" tag-name="nlp"><span class="smallcaps">nlp</span></span>
+### Natural Language Processing (NLP) <span class="tag" data-tag-name="nlp"><span class="smallcaps">nlp</span></span>
 
 #### What is Natural Language Processing (NLP)?
 
@@ -801,7 +801,7 @@ whether it is an orange or type of oranges.
       counting them, so that words with the same root, like "power",
       "powered", and "powerful", are interpreted as the same token.
 
-### Computer Vision <span class="tag" tag-name="computer"><span class="smallcaps">computer</span></span> <span class="tag" tag-name="vision"><span class="smallcaps">vision</span></span>
+### Computer Vision <span class="tag" data-tag-name="computer"><span class="smallcaps">computer</span></span> <span class="tag" data-tag-name="vision"><span class="smallcaps">vision</span></span>
 
 #### What is computer vision (CV)?
 
@@ -837,7 +837,7 @@ whether it is an orange or type of oranges.
     Image as a data in a computer program. An image is an array of
     numeric pixel values.
 
-    ``` text
+    ```text
 
      0   0   0   0   0   0   0
      0   0   0   0   0   0   0
@@ -956,7 +956,7 @@ whether it is an orange or type of oranges.
     to drawing a box around the object's location, it can identify
     pixels that belong to the object.
 
-### AI Speech <span class="tag" tag-name="ai"><span class="smallcaps">ai</span></span> <span class="tag" tag-name="speech"><span class="smallcaps">speech</span></span>
+### AI Speech <span class="tag" data-tag-name="ai"><span class="smallcaps">ai</span></span> <span class="tag" data-tag-name="speech"><span class="smallcaps">speech</span></span>
 
 #### What are the two main capabilities of AI speech?
 
@@ -1062,7 +1062,7 @@ whether it is an orange or type of oranges.
     You need either a dedicated Azure AI Speech resource or a general
     Azure AI services resource to access speech capabilities.
 
-### Information Extraction <span class="tag" tag-name="info"><span class="smallcaps">info</span></span> <span class="tag" tag-name="extraction"><span class="smallcaps">extraction</span></span>
+### Information Extraction <span class="tag" data-tag-name="info"><span class="smallcaps">info</span></span> <span class="tag" data-tag-name="extraction"><span class="smallcaps">extraction</span></span>
 
 #### What is AI-powered information extraction?
 
@@ -1197,7 +1197,7 @@ whether it is an orange or type of oranges.
     structures and use schemas, for example scanning invoices and
     analyze their data.
 
-### Responsible AI <span class="tag" tag-name="responsible"><span class="smallcaps">responsible</span></span> <span class="tag" tag-name="ai"><span class="smallcaps">ai</span></span>
+### Responsible AI <span class="tag" data-tag-name="responsible"><span class="smallcaps">responsible</span></span> <span class="tag" data-tag-name="ai"><span class="smallcaps">ai</span></span>
 
 #### What are Microsoft's principles for responsible AI?
 
@@ -1642,7 +1642,7 @@ whether it is an orange or type of oranges.
     Workflow might be combination of these multi-agent (multi-agentic)
     flows:
 
-    ``` text
+    ```text
 
     Fanned out parallel tasks from main to multiple connected agents, for example collect opinions
 
@@ -1682,7 +1682,7 @@ whether it is an orange or type of oranges.
 
     MCP and Agent Flow:
 
-    ``` text
+    ```text
 
     Agent --> MCP Server : Agent gets list of tools
 
@@ -2226,7 +2226,7 @@ whether it is an orange or type of oranges.
     - Process documents, images, videos, and audio
     - Multi-modal analysis in a single pipeline
 
-    ``` text
+    ```text
 
     ────────────────────────────────────────────────────────────────────────────
     |                  Content Understanding Framework                         |

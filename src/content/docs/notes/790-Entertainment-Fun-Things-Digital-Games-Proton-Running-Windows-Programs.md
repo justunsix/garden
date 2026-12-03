@@ -25,7 +25,7 @@ games.
         the Steam Library in the future
     2.  Remove contents of the "Start In" field
     3.  Set the launch options to
-        \`STEAM<sub>COMPATDATAPATH</sub>="/home/your<sub>username</sub>/Games/myprogram/pfx"
+        \`STEAM<sub>COMPAT</sub>\_DATA<sub>PATH</sub>="/home/your<sub>username</sub>/Games/myprogram/pfx"
         %command%\`. Feel free to add other options like
         \`RADV<sub>PERFTEST</sub>=gpl\`.
     4.  In the program's compatibility and force a version of Proton
