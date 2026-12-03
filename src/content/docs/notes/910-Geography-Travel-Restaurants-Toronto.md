@@ -83,6 +83,7 @@ Yonge-Finch and Yonge-Shepperd areas
 
 | Name | Location | Style | Special | Tag |
 |----|----|----|----|----|
+| [Auric King](https://auricking.com/) | McCowan-Highway 7 | Chinese |  |  |
 | [Bistro Five61 (561)](https://bistrofive61.com/) | Avenue Road-St. Clair West |  | Fine | up |
 | [Café Polonez](https://cafepolonez.ca/) | 195 Roncesvalles Avenue | Polish |  |  |
 | [Carmelina](https://carmelinasrestaurant.com) | Woodbine-John St. | Italian |  |  |
