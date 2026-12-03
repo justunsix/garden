@@ -14,3 +14,9 @@ and [citar](https://github.com/emacs-citar/citar).
 | Open citation              | citar-dwim, embark-act |
 | Open citation source       | citar-open-source      |
 | Open citation source, link | citar-open-links       |
+
+## See Also
+
+- [Emacs Org Mode Snippets -
+  Citations](/garden/notes/005-computer-snippets-emacs-org-mode-citations)
+- [Zotero](/garden/notes/005-tech-zotero)
