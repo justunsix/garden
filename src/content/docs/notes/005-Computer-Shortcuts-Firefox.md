@@ -55,10 +55,11 @@ title: Firefox Shortcuts
 
 ## Commands
 
-| Description       | Shortcut                      |
-|-------------------|-------------------------------|
-| <about:profile>   | see profiles in local storage |
-| <about:processes> | see processes in Firefox      |
+| Description          | Shortcut                      |
+|----------------------|-------------------------------|
+| <about:pdf#features> | help for PDF features         |
+| <about:processes>    | see processes in Firefox      |
+| <about:profile>      | see profiles in local storage |
 
 ## See Also
 

@@ -10,12 +10,13 @@ from Wikipedia and [Online Computer Library Center
 (OCLC)](https://www.oclc.org/) Summaries of Dewey Decimal Classification,
 OCLC Online Computer Library Center, Inc, Dublin, Ohio. For example
 [class 000 from OCLC
-(pdf)](https://www.oclc.org/content/dam/oclc/webdewey/help/000.pdf)
+(pdf)](https://www.oclc.org/content/dam/oclc/webdewey/help/000.pdf) [^1]
+[^2]
 
 The below lists classes of the Dewey Decimal Classification (DDC). For
 classes adapted for this garden, see the main page.
 
-``` text
+```
 
 Class 000 – Computer science, information, and general works
 
@@ -1133,3 +1134,12 @@ Class 900 – History and geography
         999 Extraterrestrial worlds
 
 ```
+
+## References
+
+[^1]: “List of Dewey Decimal classes,” Wikipedia, October 17, 2026,
+    [https://en.wikipedia.org/w/index.php?title=List_of_Dewey_Decimal_classes&oldid=1380680828](https://en.wikipedia.org/w/index.php?title=List_of_Dewey_Decimal_classes&oldid=1380680828).
+
+[^2]: OCLC. “OCLC: Worldwide, Member-Driven Library Organization.” OCLC,
+    September 2, 2025.
+    [https://www.oclc.org/en/home.html](https://www.oclc.org/en/home.html).

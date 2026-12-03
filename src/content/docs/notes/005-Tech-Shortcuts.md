@@ -77,6 +77,7 @@ title: Software Shortcuts
 - [Vim Packages Shortcuts](/garden/notes/005-computer-shortcuts-vim-packages)
 - [Vim Shortcuts](/garden/notes/005-computer-shortcuts-vim)
 - [Visidata Shortcuts](/garden/notes/005-computer-shortcuts-visidata)
+- [VLC Shortcuts](/garden/notes/005-computer-shortcuts-vlc)
 - [VS Code Shortcuts](/garden/notes/005-computer-shortcuts-vs-code)
 - [Wezterm Shortcuts](/garden/notes/005-computer-shortcuts-wezterm)
 - [Windows Shortcuts](/garden/notes/005-computer-shortcuts-windows)

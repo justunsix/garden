@@ -72,6 +72,10 @@ title: Technology
 - [mpv](/garden/notes/005-tech-mpv)
 - [Netbox](/garden/notes/005-tech-netbox)
 - [Podman](/garden/notes/005-tech-podman)
+- [Remotion](/garden/notes/005-tech-remotion) - Programmatic
+  video creation and editing
+- [Floci](/garden/notes/005-tech-floci) - local cloud
+  infrastructure emulation
 - [Safing Portmaster](/garden/notes/005-8-tech-security-portmaster)
 - [Salesforce](/garden/notes/005-tech-salesforce)
 - [Starship prompt](/garden/notes/005-tech-starship-prompt)
@@ -84,6 +88,7 @@ title: Technology
   videos
 - [VS Code Tips](/garden/notes/005-tech-vs-code)
 - [yt-dlp](/garden/notes/005-tech-yt-dlp)
+- [Zotero](/garden/notes/005-tech-zotero)
 
 #### Terminal
 

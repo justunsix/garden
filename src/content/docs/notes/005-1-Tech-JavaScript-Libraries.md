@@ -12,6 +12,9 @@ title: JavaScript Libraries
     example usage with Python
 - [Playwright](https://playwright.dev/) - End to end, browser, web based
   testing
+- [Remotion](https://www.remotion.dev/) - Make videos programmatically.
+  Create videos & motion graphics with React. Use agents, render in bulk
+  and build apps. Enables video automation and video as code.
 
 ## External Links
 

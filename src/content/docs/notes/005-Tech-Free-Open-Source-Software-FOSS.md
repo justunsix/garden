@@ -26,7 +26,7 @@ site](https://alternativeto.net/browse/).
   reduction; compresses everything AI agent reads — tool outputs, logs,
   RAG chunks, files, and conversation history — before it reaches the
   LLM. Same answers, fraction of the tokens. Compression runs locally;
-  no prompt or file content is sent anywhere to be compressed.
+  no prompt or file content sent anywhere
 - [Lemonade Server](https://lemonade-server.ai/) - Local LLMs with GPU
   and NPU acceleration. Lemonade helps users discover and run local AI
   apps by serving optimized LLMs right from their own GPUs and NPUs.
@@ -49,6 +49,9 @@ site](https://alternativeto.net/browse/).
 - [Pi](https://pi.dev/) - Minimal agent harness. Adapt Pi to your
   workflows and customize Pi with extensions, skills, prompt templates,
   and themes. Bundle them as Pi packages and share.
+
+See also links at [Artificial Intelligence (AI)
+Agents](/garden/notes/006-3-tech-ai-agents)
 
 ### Audio & Music
 
@@ -78,7 +81,8 @@ site](https://alternativeto.net/browse/).
   to online radio, create and manage playlists, display lyrics, and more
 - [eSpeak NG Text-to-Speech](https://github.com/espeak-ng/espeak-ng) -
   speech synthesizer, TTS that supports more than hundred languages and
-  accents.- [Kokoro
+  accents.
+- [Kokoro
   TTS](https://github.com/nazdridoy/kokoro-tts?tab=readme-ov-file) - CLI
   text-to-speech tool using the Kokoro model, supporting multiple
   languages, voices (with blending), and various input formats including
@@ -184,6 +188,10 @@ site](https://alternativeto.net/browse/).
   utility for software deployment and package management for Linux.
   Offers a sandbox environment in which users can run application
   software in isolation
+- [Floci](https://floci.io/) - local cloud AWS, Azure, GCP and OCI
+  emulators. Advantages of local development and testing, similar to
+  LocalStack with fast infrastructure start up and no cloud usage and
+  costs
 - [Forgejo](https://.orgejo.org/) - self-hosted lightweight software code
   forge, easy to install and low maintenance
 - [GCC](https://gcc.gnu.org/) - GNU Compiler Collection is an optimizing
@@ -193,12 +201,12 @@ site](https://alternativeto.net/browse/).
   languages
 - [GDBGUI](https://github.com/cs01/gdbgui) - browser front end to GDB
   (GNU debugger)
-- [Git](/garden/notes/005-tech-git) - distributed version
-  control
 - [Gitea](https://about.gitea.com/) - software code forge that is fork
   of Gogs. Private self-hosted DevOps platform that gives teams and
   developers high-efficiency, easy-to-run operations from planning to
   production
+- [Git](/garden/notes/005-tech-git) - distributed version
+  control
 - [GitLab](https://about.gitlab.com/) - software code forge with DevOps,
   security, software development life cycle, deployment and other
   functionality

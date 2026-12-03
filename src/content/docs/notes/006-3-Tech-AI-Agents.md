@@ -42,10 +42,8 @@ compute resources which can be supported with human supervision.
   GitHub](https://github.com/github/awesome-copilot) -
   Community-contributed instructions, prompts, agent information, and
   configurations to help you make the most of GitHub Copilot
-- [caveman - reduce token usage skill -
-  GitHub](https://github.com/JuliusBrussee/caveman)
 - [justunsix/dotfiles: My configuration and dotfiles for cross platform
-  Linux, Windows, MacOS ·
+  Linux, Windows, MacOS, FreeBSD ·
   GitHub](https://github.com/justunsix/dotfiles) - example agents
 - [microsoft/hve-core: A refined collection of Hypervelocity Engineering
   components (instructions, prompts, agents) to start your project off
@@ -54,3 +52,21 @@ compute resources which can be supported with human supervision.
 - [microsoft/skills - GitHub](https://github.com/microsoft/skills) -
   Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground
   Coding Agents
+
+### Skills
+
+- [caveman - why use many token when few token do trick -
+  GitHub](https://github.com/JuliusBrussee/caveman) - reduce token usage
+  skill
+- [ponytail - Makes your AI agent think like the laziest senior dev in
+  the room -
+  GitHub](https://github.com/DietrichGebert/ponytail/tree/main) - system
+  prompt injection to reduce lines of code, time, and token usage /
+  cost. For use with a harness
+
+### Tools
+
+- [Open Code Review - Alibaba -
+  GitHub](https://github.com/alibaba/open-code-review) - AI code review
+  assistant, CLI tool, can apply rules like scan vulnerabilities, code
+  quality and CLI allows use in CICD pipelines
