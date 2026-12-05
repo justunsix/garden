@@ -50,8 +50,6 @@ Light microscope image of skeletle muscle, notice strips
 - Changes in the membrane potential lead to contraction; cell E-C
   coupling (excitation-contraction coupling)
 
- 
-
 ### Skeletal muscle cross section and zoomed in layers
 
 - Skeletal muscle has many - muscle cells/fibers which has many -
@@ -62,11 +60,9 @@ Light microscope image of skeletle muscle, notice strips
 
 - Sarcomere patterns cause the striations.
 
- 
-
 ### Electron micrograph of a single Sarcomere Structure
 
-Part of a myofibril  
+Part of a myofibril
 
 - Sarcomeres have a light and dark pattern.
 
@@ -82,7 +78,7 @@ Part of a myofibril  
 
 - I (eye) band (think light has the letter "I") = light colour (actin)
 
- 
+<!-- -->
 
 - Relaxed -\> Contracted : I band is reduced in width in contraction
   while A band is staying the same.
@@ -93,13 +89,9 @@ Part of a myofibril  
   myosin and actin are together. The amount of actin that is alone is
   minimal in a contracted muscle.
 
- 
-
 ### Regulation by Calcium
 
 How is the contraction occurring through Calcium?
-
- 
 
 - Top of diagram is actin
 
@@ -110,11 +102,7 @@ How is the contraction occurring through Calcium?
 
 - Bottom of diagram shows myosin/actin binding
 
- 
-
 ### Cross Bridge Cycling
-
- 
 
 - Actin and myosin are bound.
 
@@ -141,19 +129,13 @@ How is the contraction occurring through Calcium?
   in different stages, so other heads will be in myosin-actin bound
   states during muscle contraction.
 
- 
-
 What is needed for contraction?
 
 - Calcium
 
 - ATP
 
- 
-
 ### Linking Somatic NS to Muscle contraction - Excitation-Contraction (E-C) Coupling
-
- 
 
 1.  Somatic neuron sends a branch of the axon to synapse on skeletal
     muscle.
@@ -182,8 +164,6 @@ What is needed for contraction?
     back into the S.R. So Ca++ is immediately pumped back in to the S.R.
     to prepare for future relaxation.
 
- 
-
 Myofibrils = grey
 
 T Tubule = yellow, they go into the muscle cells, allowing E-C coupling
@@ -195,8 +175,6 @@ Sarcoplasmic reticulum (S.R.) = blue, wraps around T tubules and
 myofibrils. With E-C coupling, myofibrils are bathed in Ca from S.R.
 S.R. can then retake Ca after contraction.
 
- 
-
 ### Key Concepts
 
 All muscles are composed of two sets of overlapping protein filaments,
@@ -204,19 +182,13 @@ actin and myosin. The relative sliding of which produce shortening and
 generates force. This process involves cross bridge formation between
 actin and myosin and uses ATP.
 
- 
-
 Couple between the membrane action potentials and contraction is
 mediated by calcium ions. Skeletal muscle has an actin-based (thin
 filament) control system. Relaxation occurs with the removal of Ca++.
 
- 
-
 ## Skeletal Muscle - Tension and Metabolism
 
 ### Stimulus Frequency and Tension
-
- 
 
 - AP = action potential
 
@@ -234,14 +206,10 @@ filament) control system. Relaxation occurs with the removal of Ca++.
 
 - Twitch duration = 100 msec
 
- 
-
 More APs in a row will increase tension by resulting in myocin heads are
 walking up actin and increasing tension. Ca levels in cytosol will spike
 removing tropomyocin. This process is different in skeletal muscle and
 cardiac muscle.
-
- 
 
 ### Velocity of Shortening
 
@@ -256,14 +224,8 @@ Lengthening contraction (eccentric contraction): Load \> Tension - you
 are releasing an object due to its weight or slowing down relaxation of
 muscles (e.g. sitting down in a chair with respect to quadriceps)
 
- 
-
 High velocities are possible with high tension and low loads. The
 greater the load, the lower the possible velocity of shortening.
-
- 
-
- 
 
 ### Length - Tension Relationship
 
@@ -280,10 +242,6 @@ Looking at a sarcomere length in resting muscle:
 
 - Usually human skeleton will constrain the sarcomere lengths to these
   idea sarcomere lengths.
-
- 
-
- 
 
 ## Metabolism and Fuels
 
@@ -303,11 +261,7 @@ Looking at a sarcomere length in resting muscle:
   acids, like marathon. Can be unlimited store of energy. Low ATP
   production/min.
 
- 
-
 Fuel sources: Glucose, glycogen, fatty acids
-
- 
 
 |                    | Moles of ATP made/min | time        | Running example |
 |--------------------|-----------------------|-------------|-----------------|
@@ -315,16 +269,10 @@ Fuel sources: Glucose, glycogen, fatty acids
 | Anearobic          | 2.5                   | 1.5 minutes | 400m run        |
 | Aerobic            | 1                     | unlimited   | marathon        |
 
- 
-
 Since the body has a lot of fat, aerobic metabolism can last a long
 time.
 
- 
-
 ### Fatigue State
-
- 
 
 Contributing factors include:
 
@@ -354,11 +302,7 @@ Contributing factors include:
   muscle is trying to be used. Fatigue protects the muscle from this
   state and muscle damage.
 
- 
-
 ### Fiber types and metabolism
-
- 
 
 <table style="width:100%;">
 
@@ -462,8 +406,6 @@ Fast oxidative-glycolytic
 
 <p>
 
- 
-
 </p>
 
 <p>
@@ -542,8 +484,6 @@ Muscles for jumping
 
 Most skeletal muscles include all 3 fiber types
 
- 
-
 - Fiber types synapse with specific motor neuron. e.g. slow-oxidative
   neuron synapses with slow-oxidative fiber
 
@@ -554,10 +494,6 @@ Most skeletal muscles include all 3 fiber types
 - Large motor unit \#2 has more fibers = more tension
 
 - Each fascicle contains more than one motor unit.
-
- 
-
- 
 
 ### Recruitment
 
@@ -570,17 +506,11 @@ You want to do a movement. How is it initiated?
 
 3.  Fast-glycolytic recruited last = high force tasks of short duration
 
- 
-
 Recruitments can increase, depending on neurons recruited:
 
 - number of fibers
 
 - Force of fibers
-
->  
-
- 
 
 ### Muscle Plasticity
 
@@ -588,21 +518,14 @@ Weight training induce hypertrophy to generate more tension (force).
 
 - Size of muscles are increased, more myofibrils are created.
 
- 
-
 Endurance training induces resistance to fatigue without dramatic
 hypertrophy.
 
 - Increases ability to use oxygen
-
 - More capillaries in muscles and mitochondria in oxidative fibres.
-
- 
 
 Training changes relative size of fibers, not number of fibers. You are
 born with a certain type of fibre.
-
- 
 
 ### Key Concepts
 
@@ -612,22 +535,16 @@ velocity of shortening occurs with zero load. Summation of contractions
 (tetanus) can occur in skeletal muscle resulting in maximal force. Speed
 of contraction is set by the myosin ATPase.
 
- 
-
 The immediate fuel for muscle contraction is ATP which is generated
 under aerobic and anaerobic conditions. Those muscles with high
 requirements for ATP and resistance to fatigue have predominately
 aerobic metabolism.
-
- 
 
 ## Smooth Muscle
 
 - Involuntary muscles
 
 - Walls of organs and surrounds blood vessels
-
- 
 
 ### Shared Principles of Muscles
 
@@ -637,11 +554,7 @@ aerobic metabolism.
 
 - Internal Ca++ cell leads to contraction
 
- 
-
 ### Smooth muscle fiber
-
- 
 
 2-20um , thin cell
 
@@ -649,19 +562,13 @@ Called smooth muscle since there isn't much AI banding visible.
 
 When contracted, cell looks like a square
 
- 
-
 ### Ca++ Regulates Myosin
 
 Increase of intracellular \[Ca++\] -\> Ca++ activates myosin light chain
 (MLC) kinase -\> cross bridges formation (contraction coming) \>
 contraction with shortening and tension in muscle.
 
- 
-
 Ca++ stored in sacroplasmic reticulum inside cell
-
- 
 
 To initiate relaxation in the cardiac myocyte, Ca++ is removed from the
 cytoplasm by:
@@ -672,21 +579,15 @@ cytoplasm by:
 
 - Plasma membrane Na-Ca exchanger
 
- 
-
 ### Types of Contraction
 
 Slow myosin ATPase = slow contraction (difference in smooth muscle)
-
- 
 
 Tonic = amount of tension generation is proportional to the stimulus and
 sustained over time (e.g. muscles around blood vessels)
 
 Phasic = single contraction followed by relaxation = twitch. Fused
 tetanus = tension is phasic
-
- 
 
 ### Regulation of Contraction
 
@@ -721,11 +622,7 @@ Timed event = periodicity to potential changes
 K+ channels are open, resulting in repolarization of the cell (as K
 leaves the cell, making the membrane potential negative.
 
- 
-
 ### Single Unit & Multi Unit Fibers (non-pacemaker smooth muscle)
-
- 
 
 In single-unit muscles: Certain cells are innervated. Whole sheet is
 synchronized. Gap junctions spread the membrane potentials between
@@ -733,13 +630,9 @@ neightbouring cells.
 
 (e.g. GI tract, uterus, and small blood vessels like arterioles)
 
- 
-
 In multi-unit muscle: each fiber is innervated. There are few or no gap
 junctions. These cells are not activated by stretch receptors (e.g. hair
 follicles)
-
- 
 
 ### Key Concepts
 
@@ -765,8 +658,6 @@ follicles)
 
 - Some smooth muscle exhibits fused tetanus (tension - phasic) and tonic
   contraction. e.g. Tonic - sphincter.
-
- 
 
 ## Cardiac Muscle
 

@@ -220,8 +220,6 @@ Look at development to understand different parts of the brain.
 
 ## Specific Hypothalamus-Anterior Pituitary Axes
 
-##  
-
 ## Hypothalamus-Pituitary Adrenal Axis
 
 - Axis the governs response to (psychological/physical) stress.

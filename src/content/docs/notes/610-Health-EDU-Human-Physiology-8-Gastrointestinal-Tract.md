@@ -317,8 +317,6 @@ blood?
 
 - Na/K ATPase can change concentrations between cells.
 
-###  
-
 ### Disorders of the Gastrointestinal Tract
 
 ### Electrolytes and Diarrhea

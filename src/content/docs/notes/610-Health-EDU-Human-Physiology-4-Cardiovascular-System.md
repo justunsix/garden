@@ -219,8 +219,6 @@ Diastole = relaxing heart, filling with blood
 > Left Ventricle pressure - 120 mmHg (large pressure to the pumping into
 > aorta
 >
->  
->
 > Blood flow of heart: right atrium \>valve\> right ventricle \>valve\>
 > lung \> left atrium \>AV valve\> left ventricle \>valve\> aorta
 >

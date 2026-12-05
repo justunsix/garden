@@ -73,14 +73,10 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > Neurons and glia are the principal cells of the nervous system.
 > Neurons transmit information by ion conduction. Glia provide
 > structural and metabolic support for neurons.
->
->  
 
 ## Membrane Potentials
 
 > Membrane Potentials = difference in charge between membranes
->
->  
 
 ### Electrochemical Gradients
 
@@ -91,16 +87,12 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > Negative membrane potential = more negative charges inside cell, than
 > outside
 >
->  
->
 > For a cell, there is more K on inside the cell and more Na on outside
 > of cell.
 >
 > Ion channels = specific (they only transport an ion, e.g. K =
 > potassium). They are gated since ATP has done work to create the
 > electrochemical gradient.
->
->  
 
 - No electrical potential = 0 mV
 
@@ -112,16 +104,10 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 - Electrical gradient is in place, opposing chemical gradient. Potential
   = negative number mV
 
->  
->
 > Equilibrium potential will be same as membrane potential when ion
 > channels are open.
 >
 > At rest there is a negative potential (more -ve inside cell)
->
->  
->
->  
 >
 > For Na+, resting membrane potential is -ve and chemical gradient will
 > drive Na inside if channels are open. Equilibrium potential is ~~ve
@@ -129,8 +115,6 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > electrical gradient is +ve.
 >
 > Ena = 60mV
->
->  
 >
 > For K+, resting membrane potential is -ve and chemical gradient will
 > drive K+ outside of cell if channels are open.
@@ -141,15 +125,11 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > EK = -90mV. At -90mV the electrical gradient is opposing the chemical
 > gradient, causing equilibrium when K+ channels are open.
 >
->  
->
 > Notice for K+ and Na+ equilibrium potentials, the chemical gradient
 > dictates whether the equilibrium potential will be more negative or
 > positive than the cell membrane potential. If chemical gradient
 > predicts movement of positive ions inside, equilibrium will be more
 > positive than resting and vice-versa.
->
->  
 >
 > So if both K+ and Na+ channels are open, the equilibrium potential
 > will settle somewhere between 60 to -90 mV.
@@ -159,14 +139,10 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 >
 > e.g. if EK = -50mV and Ena = +50mV, assuming equal concentrations, the
 > equilibrium potential when both channels are open is 0mV
->
->  
 
 ### Polarization
 
 > Polarization can be caused by different channels opening.
->
->  
 
 ### Graded Potential
 
@@ -175,8 +151,6 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 >
 > e.g. ligand gate channel from a neurotransmitter, channel opens longer
 > for larger concentration of neurotransmitter.
->
->  
 
 ### Key Concepts
 
@@ -202,8 +176,6 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 >
 > Action potential vs. graded potentials - Action potentials are due to
 > voltage gated channels. Membrane can become more positive or negative.
->
->  
 
 ### Voltage Gated Na+ & K+ channels
 
@@ -237,14 +209,8 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 >
 > Na+ rushes in areas with action potential.
 >
->  
->
 > Action potential always move in one way along the axon due to
 > refractory period when Na channels cannot be activated.
->
->  
->
->  
 
 ### Integration of Signals
 
@@ -253,8 +219,6 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 >
 > Axons: voltage gated ion channels, resulting in action potential
 > activated when thresholds are reached.
->
->  
 
 - Some Na+ entering - synapse fires a message (presynaptic neurons fire
   messages)
@@ -280,13 +244,9 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > Inactivation of voltage gated Na+ channels means Na+ cannot flow back
 > and can only flow in one direction.
 >
->  
->
 > Think an axon is like a wire. A large diameter (wide) axon / wire has
 > more paths for electric current/ions to travel, so it can have a
 > faster current than a small diameter axon/wire.
->
->  
 
 ### Key Concepts
 
@@ -295,20 +255,14 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > depolarization is due movement of Na+ into the nerve cell.
 > Repolarization is due to the movement of K+ out of the cell.
 >
->  
->
 > Action potentials are electrical signals that propagate without
 > decrement along axons, are "all or none". Have refractory periods, and
 > unidirectional propagation in neurons.
->
->  
 
 ## Nervous System Methods of Communication
 
 > Neurons can be very long cells. Action potentials have to travel far
 > (e.g. from spine to foot).
->
->  
 
 ### The Chemical Synapse
 
@@ -336,33 +290,21 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 ### Neuronal Networks
 
 > 1 to many or many to 1 communication models for neurons
->
->  
->
->  
 
 ### Lateral Inhibition: Applied neuronal networks and postsynaptic potential
 
->  
->
 > Neuron 2 is the most excited. 1 and 3 are somewhat excited.
 >
 > Neuron 2 is firing action potentials frequently. This sense allows us
 > to determine it is a point of a pencil, rather than an eraser.
 >
->  
->
 > Bottom part of the diagram: All the neurons inhibit each other;
 > however, since 2 is firing so frequently, 1 and 3 are more inhibited
 > than 1 or 3 inhibiting 2.
->
->  
 
 ### Cholinergic Synapses
 
 > Acetylchoine (ACh) = neurotransmitter
->
->  
 >
 > Has 2 types for receptors:
 
@@ -383,12 +325,8 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 
 - Epinephrine = adrenaline
 
->  
->
 > There are alpha and beta adrenergic receptors: G protein coupled that
 > act via second messenger system (heart, smooth muscle, glands).
->
->  
 
 ### Key Concepts
 
@@ -425,14 +363,10 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > Sensory systems: vision, hearing, taste, equilibrium, olfaction,
 > somatosensation (inside the body)
 >
->  
->
 > Somatosensation receptors in the skin, muscle, and bone & visceral
 > receptors (in orgrans) detect pain, temperature, touch, pressure, and
 > proprioception (let's you know where in space you are within vision -
 > joint capsule, tendon, and muscle stretch)
->
->  
 
 ### PNS Input and Output
 
@@ -441,8 +375,6 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > Somatic is for skeletal muscle
 >
 > Autonomic - other muscles, organs
->
->  
 >
 > Efferent part from CNS messaging
 
@@ -456,8 +388,6 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
   epinephrine is released in the blood and bind to adrenergic receptors
   or AChR causes norepinephrine to be released for adrenergic receptors
 
->  
->
 > Many organs are enervated by sympathetic and parasympathetic nervous
 > systems.
 
@@ -498,8 +428,6 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
     viscera is the plural form. The adjective visceral, also splanchnic,
     is used for anything pertaining to the internal organs
 
->  
->
 > These are special sense - receptors confined to a specific organ and
 > are associated with cranial nerves. The receptors have a specific
 > organ and are confined to the head.
@@ -518,8 +446,6 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 
 > Also visceral stimuli like pH and O2 content of blood, osmolarity,
 > blood glucose
->
->  
 
 ### Principles
 
@@ -528,26 +454,18 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > stimulated. Neurons are selective to stimuli to isolate the exact
 > stimulus like hot or cold)
 >
->  
->
 > Perception = how we interpret the sensation
->
->  
 >
 > Adaption = decrease in sensitivity - decreased action potential
 > frequency with the same stimulus. Some systems are more sensitive to
 > adaption like vision and hearing. We filter out most sensations to
 > focus on what is important.
->
->  
 
 ### PNS Sensory Input
 
 > Afferent neurons
 >
 > Neurons are in ganglia, outside the CNS
->
->  
 >
 > In the example
 
@@ -581,15 +499,13 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 
 - Hot thermoreceptors respond to capsaicin and ethanol
 
->  
+> 
 
 #### Pain
 
 > Free nerve endings expressing nociceptors that sense mechanical
 > deformation, chemicals released by damaged cells or immune cells
 > responding to damaged cells.
->
->  
 
 ### Visual system
 
@@ -600,13 +516,9 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 - Light particles (photons) have wavelengths and energies associated
   with different colours. Photons are detected.
 
->  
->
 > **The eye** is like a camera that focuses light on the retina using a
 > lens and an aperture (pupil) whose size can be adjusted to change the
 > amount of entering light.
->
->  
 >
 > **Vision:** process by which light reflected from external objects are
 > translated into a mental image. The process has 3 steps:
@@ -617,7 +529,7 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 
 - Processing of the electrical signals through neural pathways
 
->  
+> 
 
 - Light hits Cornea, most light focusing is occurring there since light
   is going from air to through tissue containing water.
@@ -636,25 +548,17 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > Contracted = lens is rounded since ring is smaller - near focus
 >
 > Relaxed = lens is flatter since ring is bigger - distant focus
->
->  
 
 ### Phototransduction
 
 > Photoreceptors receive photon energy and convert it to electrical
 > energy.
 >
->  
->
 > Retinal (a G-coupled protein) changes when hit by photons.
->
->  
 >
 > This slide is counterintuitive since target cells cGMP gated cation
 > channel closed - cell becomes hyperpolarized and reduces
 > neurotransmitter secretion when the stimulus (photon) comes in.
->
->  
 
 ### Transduction of Signal
 
@@ -674,12 +578,8 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 
 > Degrees of vision quality based on amount of light.
 >
->  
->
 > No/low resolution -\> little to no colour \> good vision -\>
 > saturation
->
->  
 
 ### Cones and Colour Vision
 
@@ -687,15 +587,11 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > certain colours (blue, green, red cones). The CNS looks at the
 > relative activation of blue, green, and red cones.
 >
->  
->
 > The diagram shows activation of blue, green, and red cones by their
 > own colour. The black line shows no colour.
 >
 > Example colours with relative activation of each type of cone is shown
 > and circled.
->
->  
 
 ### Key Concepts
 
@@ -713,7 +609,7 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
   cells (rods, cones) in the eye and sent via the optic nerve to the
   visual cortex for processing.
 
->  
+> 
 
 ## Hearing and the Vestibular System
 
@@ -755,10 +651,6 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > hyperpolarizes the cell.
 >
 > Fluid flows around the Organ of Corti (u shaped)
->
->  
->
->  
 
 #### Sound transduction
 
@@ -767,14 +659,10 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 >
 > Cochlear nerve is made of these afferent neurons.
 >
->  
->
 > The region of the basilar membrane that vibrates the most correlates
 > with the frequency of the sound. The louder the sound, the more
 > vibration and the greater the frequency of action potentials produced
 > in the afferent neurons.
->
->  
 
 ### Sense of Balance: Vestibular System
 
@@ -791,12 +679,8 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > Otolith organs: saccule detect vertical movement, utricle detects
 > horizontal movement
 >
->  
->
 > There are 3 semicircular canals at 90 degrees angles to each other,
 > along detection along three perpendicular axes.
->
->  
 
 #### Semicircular Canals
 
@@ -805,41 +689,27 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 ### Demonstration of Semicircular canal
 
 > Canal rocks back and forth, while fluid is stationary
->
->  
 
 #### Otolith Organs
 
 > Involve hair cells
 >
->  
->
 > In this animation, green crystals represent otoliths that pull on hair
 > cells
 >
->  
->
 > Otoliths (green) are heavier and have more inertia.
->
->  
 
 ### Key Concepts
 
->  
->
 > The auditory system detects complex sounds and breaks them into their
 > basic sound frequencies. The fundamental frequency components are
 > transduced into action potentials and transmitted through the auditory
 > pathways to the brain for interpretation.
 >
->  
->
 > The vestibular system aids in maintaining the body's balance by
 > detecting the position and motion of the head in space. The sensory
 > cells are in the ampullae of the semicircular canals and in the
 > utricle and saccule.
->
->  
 
 ## Chemical Senses
 
@@ -866,8 +736,6 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > initiation of action potentials in the postsynaptic neuron (primary
 > neuron).
 >
->  
->
 > GPCRs are G protein–coupled receptors (GPCRs), also known as
 > seven-transmembrane domain receptors, 7TM receptors, heptahelical
 > receptors, serpentine receptor, and G protein–linked receptors (GPLR),
@@ -875,8 +743,6 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > outside the cell and activate inside signal transduction pathways and,
 > ultimately, cellular responses. They are called seven-transmembrane
 > receptors because they pass through the cell membrane seven times.
->
->  
 >
 > **Five sensations of taste:**
 
@@ -890,13 +756,9 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 
 - Umami (glutamate = an amino acid) - GPCRs
 
->  
->
 > GPCRs will sense the external molecules, activate a signal
 > transduction pathway to increase intracellular Ca++ and cause release
 > of neurotransmitters.
->
->  
 
 ### Smell
 
@@ -917,39 +779,21 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > sensation of taste result from combination of taste receptor
 > activation.
 >
->  
->
 > Smell result from the activation of the olfactory receptors in the
 > nose.
->
->  
 
 ## The Somatic Nervous System - Introduction and Structure
 
 > Somatic NS = Efferent pathways
->
->  
 
 ### Pathways review
 
->  
->
->  
->
->  
->
 > Somatic, efferent pathway is a single neuron stretching to skeletal
 > muscle. Skeletal muscle performs voluntary and involuntary actions
 > (e.g. diaphragm that controls our breathing is skeletal muscle).
 >
->  
->
->  
->
 > Somatic motor neurons in contexts of the afferent neurons and CNS.
 > Somatic neurons start in the ventral horn of the spinal cord.
->
->  
 
 ### Muscle Cells and Neurons
 
@@ -960,16 +804,12 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > Motor unit = motor neuron + muscle fibres controlled by neuron
 >
 > Somatic neuron decides whether muscle contracts
->
->  
 
 #### How do muscles get innervated? See below
 
 > Neuron fires \> action potential \> release of Ca++ due to voltage
 > gated ion channels \> action potential in muscle due to voltage gated
 > ion channels in the post-synaptic cell (the muscle).
->
->  
 
 ### Key Concepts
 
@@ -977,26 +817,18 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > posture, and equilibrium by acting on motor neurons in the spinal cord
 > that innervate skeletal muscles.
 >
->  
->
 > A motor neuron and the muscle fibers that it innervates constitute a
 > motor unit.
->
->  
 >
 > More neurons have cell bodies located in grey matter of the ventral
 > horn of the spinal cord. The spinal cord contains interneurons which
 > play a role in coordinating the responses of antagonistic and
 > synergistic muscles to carry out intended movements as well as
 > reflexive movements initiated by sensory receptors.
->
->  
 
 ## Somatic Nervous System - Control of Movement
 
 > Controlled much by spinal cord, rather than brain
->
->  
 
 ### Two Types of lower motor neurons
 
@@ -1009,18 +841,10 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
   monitoring contraction/stretching (length of the muscle) since it is
   like a parallel system to the extrafusal fibers for force production.
 
->  
->
->  
->
 > Alpha and gamma neurons are coactivated
->
->  
 >
 > The muscle spindle senses stretch (muscle length & speed of stretch).
 > Think spindle starts with "S" and so does stretch.
->
->  
 >
 > Gamma neurons are coiled around the spindle. They are sensors. High
 > stretch causes gamma neurons to fire to counteract and cause
@@ -1028,38 +852,26 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > contraction of stretched muscle and relaxation of the antagonistic
 > muscle. E.g. Bicep contracts with relaxation of tricep.
 >
->  
->
 > Gamma motor neurons acts in a negative feedback loop to keep muscle
 > fibers at a desired length.
->
->  
 >
 > Golgi tendon organs afferent neurons sense tension (think tendon and
 > tension) and fire frequently as tension increases when the muscle
 > contraction increases. So at maximum muscle contraction, the golgi
 > tendon organs fire very frequently to indicate tension - a negative
 > feedback resulting in relaxation of the muscle.
->
->  
 
 ### Muscle Stretch and Reflex
 
->  
->
 > High action potential frequency = muscle contraction
 >
 > Low action potential frequency (e.g. by inhibitory interneuron) =
 > muscle relaxation
 >
->  
->
 > In the knee jerk reflex, the afferent neuron around the muscle spindle
 > of the quadricep senses stretch. It act in a reciprocal innervation
 > causing contraction of the quadricep (top of diagram) and relaxation
 > of the antagonistic muscle which is the hamstring (bottom of diagram).
->
->  
 >
 > A voluntary application of reflex is maintaining an active
 > stretch/contraction (isometric) in the presence of a force exertion on
@@ -1067,8 +879,6 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > holding the cup. You maintain the level of the cup by contracting your
 > bicep muscles, preventing any stretch due to the force of the drink
 > entering the cup.
->
->  
 
 ### Golgi tendon Reflex
 
@@ -1077,15 +887,11 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > the tricep (antagonistic muscle) is contracted and the bicep is
 > relaxed. The negative feedback servers to prevent muscle and
 > muscle-tendon junction damage.
->
->  
 
 ### Withdrawal Reflexes
 
 > Other afferent neurons (e.g. pain from skin) can cause somatic motor
 > neurons to fire.
->
->  
 
 - This example is more complex. The leg where the pain is has the
   quadricep relaxed and hamstring contracted in response to the pain;
@@ -1099,15 +905,13 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 - Both legs are innervated, though the reactions are different and
   opposite.
 
->  
+> 
 
 ### Central Pattern Generators (CPG)
 
 > Neural circuits produce timing and coordination of complex patterns of
 > movement independent of sensory input and adjust them in response to
 > sensory feedback.
->
->  
 >
 > e.g. walking moving from swing phase (swinging foot forward and back)
 > to stance phase (ready to push off ground).
@@ -1117,8 +921,6 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 - Next step right leg in stance phase, left leg in swing phase. They are
   opposites.
 
->  
->
 > **CPG characterized by:**
 
 - Oscillartoy
@@ -1127,15 +929,11 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
   reducing stance phase and sequence of limb movements in quadrupeds).
   Reduction of walking stance phase increases speed to running.
 
->  
->
 > **Locomotion**
 >
 > Forward flexion (swing phase) of a limb and then backward extension
 > (stance phase) that is repeated. Reciprocal innervation of limbs
 > (similar to withdrawal reflex)
->
->  
 
 ### Key Concepts
 
@@ -1144,13 +942,9 @@ Coursera](https://www.coursera.org/learn/physiology/home/info)
 > Sensory receptors in muscle detect and regular muscle length and
 > velocity of shortening (spindle) as well as tension (Golgi tendon).
 >
->  
->
 > Reflex actions are initiated when sensory information is sent from
 > muscle, tendon, or skin receptors to the spinal cord, causing movement
 > in the appropriate muscles.
->
->  
 >
 > Walking movements are initiated by central pattern generator in the
 > spinal cord. Interneurons coordinately drive antagonistic muscles in

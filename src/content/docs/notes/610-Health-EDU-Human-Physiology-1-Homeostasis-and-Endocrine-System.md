@@ -303,8 +303,6 @@ delivered by the blood to target tissues.
 
 - Processes associated with reproduction
 
- 
-
 ### Hormone concentration matters
 
 - High concentration \> too much stimulation and down regulation can be
@@ -324,13 +322,9 @@ delivered by the blood to target tissues.
 
   - rate of degradation and/or excretion (liver, kidney excretion)
 
- 
-
 ### Peptide/protein hormones
 
 3 amino acids
-
- 
 
 Creation of hormones from preprohormone cleaved to hormone, when
 complete hormones can be secreted
@@ -339,8 +333,6 @@ They have a short 1/2 life once in blood
 
 e.g. hormone is insulin
 
- 
-
 ### Steroid hormones
 
 Secreted by adrenal, gonads, placenta (pregnant woman)
@@ -348,17 +340,11 @@ Secreted by adrenal, gonads, placenta (pregnant woman)
 Insoluble in blood, transported via carrier proteins, must be
 synthesized and secreted on demand, conversion in target tissues
 
- 
-
- 
-
 ### Amino Acid Derivatives (Hormones)
 
 - Tyrosine - thyroxine
 
 - Epinephrine
-
- 
 
 ### Transport Carriers
 
@@ -369,8 +355,6 @@ synthesized and secreted on demand, conversion in target tissues
 
 - Total concentration in blood of hormone = free + bound, remember only
   free is active!
-
- 
 
 ### About Receptor
 
@@ -385,23 +369,15 @@ There are many receptors on/in cells
 
 Depends on a couple factors:
 
- 
-
 ### Looking at examples of hormones
-
- 
 
 Stimulus = high \[Na\] in blood \> Neuron \> antidiuretic hormone to
 kidney from pituitary gland, neural control whose effect is for kidney
 to move from urine back into blood to dilute \[Na\] concentration
 
- 
-
 Stimulus = low \[glucose\] plasma \> hypothalamus = sensor \> growth
 hormone releasing hormone \> pituitary gland to secrete growth hormone
 \> liver/bone = target cells
-
- 
 
 Stimulus = low \[Ca\] plasma/blood \> parathyroid gland secretes
 parathyroid \> bone = target cell \> release of Ca++
@@ -409,16 +385,12 @@ parathyroid \> bone = target cell \> release of Ca++
 Stimulus = high \[glucose\] plasma \> pancreas beta cells secretes
 insulin\> muscle/fat= target cell \> \[glucose\] absorption++
 
- 
-
 ### Inactivation of Hormone Signaling
 
 Two options: receptor desensitization or negative feedback (remove
 stimulus)
 
 e.g. type 2 diabetes has desensitized insulin receptors
-
- 
 
 ### General Concepts
 
@@ -438,8 +410,6 @@ e.g. type 2 diabetes has desensitized insulin receptors
 - Signaling is regulated by changing plasma hormone concentration and by
   change target cell receptor sensitivity
 
- 
-
 ## Assessment and Pathology
 
 ### Assessment of Function
@@ -452,8 +422,6 @@ Target cell resistance: unresponsive (e.g. desensitized receptors as in
 type 2 diabetes)
 
 Just right: normal or eu-secretion
-
- 
 
 ### Assays
 
@@ -478,8 +446,6 @@ amount or the functional activity of a target entity (the analyte).
 
 - Can tell us the amount of hormones, but not their ability to function
 
- 
-
 #### Bioassay
 
 - Checks whether hormones are functional
@@ -502,12 +468,8 @@ If pituitary is problem = secondary
 
 If hypothalamus is problem = tertiary
 
- 
-
 Classification can be done by measuring hormone levels compared to
 expected given stimulus.
-
- 
 
 ### General Concepts
 
