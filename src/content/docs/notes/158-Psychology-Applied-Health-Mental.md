@@ -14,6 +14,10 @@ title: Mental Health
   Meaning](/garden/notes/158-psychology-applied-health-mental-thrive-creating-life-of-meaning)
 - [Vision Board
   Workshop](/garden/notes/158-psychology-applied-health-mental-vision-board-workshop)
+- [Dance and Brain
+  Health](/garden/notes/158-psychology-applied-health-mental-dance-and-brain-health)
+- [Happiness, Recognition, New
+  Worlds](/garden/notes/158-psychology-applied-health-mental-happiness-recognition-new-worlds)
 
 ### First Aid
 
