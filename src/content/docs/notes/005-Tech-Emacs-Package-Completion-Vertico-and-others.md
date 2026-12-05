@@ -7,7 +7,7 @@ title: "Package: Completion with vertico, marginalia, orderless,
 
 ## Using Vertical and other Completions
 
-Looking at mini-buffer completion ease of use \[fn:1\]
+Looking at mini-buffer completion ease of use [^1]
 
 ``` commonlisp
 
@@ -59,7 +59,6 @@ Looking at mini-buffer completion ease of use \[fn:1\]
 
 ## References
 
-- \[fn:1\] [Linkarzu with Prot-Learning Vanilla Emacs from Scratch with
-  Prot as a Neovim User -
-  YouTube](https://youtu.be/btAOBkcLEkg?t=3231) - section "vertico,
-  marginalia, orderless"
+[^1]: [Linkarzu with Prot-Learning Vanilla Emacs from Scratch with Prot
+    as a Neovim User - YouTube](https://youtu.be/btAOBkcLEkg?t=3231) -
+    section "vertico, marginalia, orderless"

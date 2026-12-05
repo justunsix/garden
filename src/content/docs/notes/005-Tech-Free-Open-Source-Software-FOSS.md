@@ -235,6 +235,8 @@ Agents](/garden/notes/006-3-tech-ai-agents)
   and build artifacts from your projects
 - [Lazarus](https://www.lazarus-ide.org/) - Delphi compatible
   cross-platform IDE for Rapid Application Development, uses Free Pascal
+- [Lazygit](https://github.com/jesseduffield/lazygit) - terminal UI for
+  git commands
 - MariaDB - community-developed, commercially supported fork of the
   MySQL relational database management system (RDBMS), intended to
   remain free and open-source software under the GNU General Public

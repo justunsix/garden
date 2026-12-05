@@ -12,7 +12,7 @@ title: Neovim Shortcuts
 | Lua, run visual selection | :'\<'\>lua |
 | Lua, see vim table | :lua =vim |
 | Nvim, check health of a component | :checkhealth lazy |
-| Nvim, see runtime paths | :echo nvim<sub>list</sub>\_runtime<sub>paths</sub> |
+| Nvim, see runtime paths | :echo `nvim_list_runtime_paths` |
 | Restart Neovim | :restart |
 | Treesitter, Inspect item at point | :Inspect |
 | Treesitter, Inspect language nodes tree at point | :InspectTree |

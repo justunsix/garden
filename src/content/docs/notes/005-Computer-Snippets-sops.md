@@ -232,7 +232,7 @@ backends:
 
 ```
 
-## External Links
+## References
 
 - [GitHub - getsops/sops: Simple and flexible tool for managing
   secrets](https://github.com/getsops/sops?tab=readme-ov-file#2usage)

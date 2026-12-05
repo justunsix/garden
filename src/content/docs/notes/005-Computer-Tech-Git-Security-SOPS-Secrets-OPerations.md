@@ -5,7 +5,7 @@ title: "Securing Git Secrets, SOPS: Secrets OPerations"
 ---
 
 About Secrets OPerationS (SOPS) to support securing secrets stored in
-git \[fn:1\] \[fn:2\].
+git [^1] [^2].
 
 ## Securing DevOps Show & Tell: Mozilla Sops
 
@@ -251,7 +251,8 @@ sops can operate on specific values without an editor
 
 ## References
 
-- \[fn:1\] [getsops/sops: Simple and flexible tool for managing secrets
-  · GitHub](https://github.com/getsops/sops)
-- \[fn:2\] [Securing DevOps Show & Tell: Mozilla
-  Sops](https://www.youtube.com/watch?v=V2PRhxphH2w)
+[^1]: [getsops/sops: Simple and flexible tool for managing secrets ·
+    GitHub](https://github.com/getsops/sops)
+
+[^2]: [Securing DevOps Show & Tell: Mozilla
+    Sops](https://www.youtube.com/watch?v=V2PRhxphH2w)

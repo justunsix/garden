@@ -74,6 +74,7 @@ title: Software Shortcuts
 - [Thunderbird Shortcuts](/garden/notes/005-computer-shortcuts-thunderbird)
 - [Tmux Shortcuts](/garden/notes/005-computer-shortcuts-tmux)
 - [top Shortcuts](/garden/notes/005-computer-shortcuts-top)
+- [tuicr Shortcuts](/garden/notes/005-computer-shortcuts-tuicr)
 - [Vim Packages Shortcuts](/garden/notes/005-computer-shortcuts-vim-packages)
 - [Vim Shortcuts](/garden/notes/005-computer-shortcuts-vim)
 - [Visidata Shortcuts](/garden/notes/005-computer-shortcuts-visidata)

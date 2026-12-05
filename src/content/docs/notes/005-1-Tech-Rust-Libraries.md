@@ -32,8 +32,7 @@ title: Rust Libraries
 - [Polars](https://pola.rs/) - Dataframes
 - [Ratatui](https://lib.rs/crates/ratatui) - terminal user interfaces
 - [Rayon](https://lib.rs/crates/rayon) - convert sequential computation
-  into parallel computation with one call - \`par<sub>iter</sub>\`
-  instead of \`iter\`
+  into parallel computation with one call - `par_iter` instead of `iter`
 - [reqwest](https://crates.io/crates/reqwest) - ergonomic,
   batteries-included HTTP Client for Rust. Includes features like async
   and blocking, bodies, proxies, WASM, cookie store

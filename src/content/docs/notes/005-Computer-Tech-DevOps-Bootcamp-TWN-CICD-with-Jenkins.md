@@ -95,7 +95,7 @@ cat /var/jenkins_home/secrets/initialAdminPassword
 
 ```
 
-- Access Jenkins on server<sub>ip</sub>:8080
+- Access Jenkins on `server_ip`:8080
 - Initialize Jenkins:
   - Use password on container
 - Install suggested plugins
@@ -197,9 +197,9 @@ When running job will:
 ### Storage
 
 - Job information stored on Jenkins in
-  /var/jenkins<sub>home</sub>/jobs/names-of-jobs
+  `/var/jenkins_home/jobs/names-of-jobs`
 - Repository information like git checkouts is stored at
-  /var/jenkins<sub>home</sub>/workspace/names-of-jobs
+  `/var/jenkins_home/workspace/names-of-jobs`
 
 ### Job, using the Repository
 

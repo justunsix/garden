@@ -7,7 +7,7 @@ title: Integrated Development Environment (IDE) and Artificial
 ---
 
 Integrated Development Environments (IDE) bring together tools for
-users. These tools help users interact with and created \[fn:1\]:
+users. These tools help users interact with and created [^1]:
 
 - Editing
 - Version control systems (VCS) like git
@@ -74,5 +74,5 @@ Working with databases and data
 
 ## References
 
-- \[fn:1\] [What Is an AI IDE? How AI Is Changing Developer & Coding
-  Tools - YouTube](https://www.youtube.com/watch?v=fWZylhIHF9w)
+[^1]: [What Is an AI IDE? How AI Is Changing Developer & Coding Tools -
+    YouTube](https://www.youtube.com/watch?v=fWZylhIHF9w)

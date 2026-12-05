@@ -133,6 +133,7 @@ title: Software Snippets
 - [Terraform Snippets](/garden/notes/005-computer-snippets-terraform)
 - [tmux Snippets](/garden/notes/005-computer-snippets-tmux)
 - [Topgrade Snippets](/garden/notes/005-computer-snippets-topgrade)
+- [tuicr Snippets](/garden/notes/005-computer-snippets-tuicr)
 - [Vagrant Snippets](/garden/notes/005-computer-snippets-vagrant)
 - [Veracrypt Snippets](/garden/notes/005-computer-snippets-veracrypt)
 - [Video2X Snippets](/garden/notes/005-computer-snippets-video2x)

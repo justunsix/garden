@@ -24,7 +24,8 @@ title: Shortcuts Lazygit
 
 ## User Interface
 
-| Description        | Shortcut |
-|--------------------|----------|
-| Next section       | Tab      |
-| Next, previous tab | \], \[   |
+| Description                   | Shortcut |
+|-------------------------------|----------|
+| Next section                  | Tab      |
+| Next, previous tab            | \], \[   |
+| Copy to clipboard a selection | y        |

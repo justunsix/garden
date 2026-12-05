@@ -201,3 +201,8 @@ In Linux shell
 - [Emacs org-mode shortcuts](/garden/notes/005-tech-emacs-shortcuts-mode)
 - [Emacs Org-mode Clock](/garden/notes/005-tech-emacs-package-org-clock)
 - [Emacs Org-mode Agenda](/garden/notes/005-tech-emacs-package-org-agenda)
+
+## External Links
+
+- [Tools \| Org mode](https://orgmode.org/tools.html) - for example
+  pandoc, org-ruby, Orgzly Revived, mobile and publishing applications
