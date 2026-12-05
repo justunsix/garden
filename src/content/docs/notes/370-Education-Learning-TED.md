@@ -139,7 +139,7 @@ Work](https://www.ted.com/talks/shawn_achor_the_happy_secret_to_better_work)
 - Science may have bias to studying averages. Results in society
   normalizing to the average and determining your "problems" vs the
   average.
-- 90% of happiness is shaped by how brain processes
+- 90% of happiness shaped by how brain processes
 - Work success is dependent on optimism, social support, some is
   dependent on IQ.
 - Happiness advantage = higher productivity, intelligence based on job

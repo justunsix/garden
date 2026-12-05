@@ -7,7 +7,8 @@ id: 5b72e98e-c259-4375-9f23-eb7bc6deffeb
 title: The Minimalists
 ---
 
-My personal notes on The Minimalist's media
+My personal notes on [The Minimalist's
+media](https://www.theminimalists.com/)
 
 ## Minimalism - Documentary about the important things
 
@@ -16,14 +17,13 @@ Documentary](https://www.youtube.com/watch?v=J8DGjUv-Vjc&pp=ygUXdGhlIG1pbmltYWxp
 
 - Focus on important things to you and what makes you happy, provides
   value
-- Be conscious of addictions, unhealthy images, consumerism that can be
-  promoted by advertising, society. Understand symbolism of consumption
+- Be conscious of addictions, unhealthy images, consumerism that
+  advertising and society promotes. Understand symbolism of consumption
   rather than actual benefit of things.
   - Need to be aware of compulsive consumption - consumption itself is
     not bad.
   - Be cautious of social perceptions about fashion, technology use
-- A certain amount of money is correlated to happiness to provide
-  safety, shelter.
+- Happiness, safety, and shelter has some correlation to money
 
 ### Positive Considerations
 
@@ -104,8 +104,8 @@ discussions
   materialism, beauty makes mental health poor (for example depression)
   - Think about the end in mind, at death, you will value things like
     relationships, experiences
-  - Work through the belief in need for junk values, discover they are
-    created by society and perceptions
+  - Work through the belief in need for junk values, discover society
+    and perceptions created them
 
 ## Fragments
 
