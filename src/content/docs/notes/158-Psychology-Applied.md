@@ -12,6 +12,7 @@ title: Applied Psychology
   Psychology](/garden/notes/158-psychology-applied-imagination)
 - [Mental Health](/garden/notes/158-psychology-applied-health-mental)
 - [Minimalism](/garden/notes/158-psychology-applied-minimalism)
+- [Sports Psychology](/garden/notes/796-01-sports-psychology)
 - [Neuroscience of Meditation Summit
   2025](/garden/notes/158-psychology-applied-neuroscience-of-meditation-2025-conference)
 - [Thrive, Creating a Life of

@@ -81,5 +81,5 @@ into naturally.
 ## See Also
 
 - [NCCP Psychology of
-  Performance](/garden/notes/158-psychology-applied-sport-nccp-psychology-of-performance) - including goal
+  Performance](/garden/notes/796-01-sports-psychology-nccp-psychology-of-performance) - including goal
   and process goals
