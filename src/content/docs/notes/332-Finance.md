@@ -8,6 +8,7 @@ title: Financial economics
 
 ### Investments
 
+- [Investment](/garden/notes/332-6-finance-investment)
 - [Home Savings](/garden/notes/332-finance-home-savings)
 
 ### Training and Planning
