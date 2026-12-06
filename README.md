@@ -1,6 +1,6 @@
 # justunsix.github.io/garden
 
-The source code for my digital garden with notes and learning stuff.
+The source code for my digital garden website at [justunsix.github.io/garden](https://justunsix.github.io/garden/) with notes and learning stuff.
 
 ## Usage
 
