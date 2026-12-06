@@ -13,3 +13,4 @@ title: Special computer methods (e.g. AI, multimedia, VR)
   practices on how to present data
 - [Digital Presentations, Slide
   Shows](/garden/notes/006-7-tech-multimedia-digital-presentations-slide-show)
+- [Video Editing](/garden/notes/700-arts-comms-media-video-editing)

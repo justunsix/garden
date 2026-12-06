@@ -28,8 +28,8 @@ title: Technology
 - [Solution and Application Testing](/garden/notes/005-tech-solution-testing)
 - [Text to Speech
   (TTS)](/garden/notes/004-data-processing-tech-data-science-text-to-speech-tts-speech-to-text-stt)
-- [Ventoy - Bootable USB](/garden/notes/005-4-tech-systems-ventoy)
-- [Virtualization](/garden/notes/005-tech-virtrualization)
+- [Ventoy - Bootable USB](/garden/notes/005-4-tech-systems-virtualization-ventoy)
+- [Virtualization](/garden/notes/005-4-tech-systems-virtualization)
 - [VPN Virtual Private
   Network](/garden/notes/005-tech-vpn-virtual-private-network)
 
@@ -52,6 +52,8 @@ title: Technology
 - [Dotfiles (Configuration Files) for Free and/or Open Source Software
   (FOSS)](/garden/notes/005-tech-free-open-source-software-foss-configuration-dotfiles)
 - [Emacs](/garden/notes/005-tech-emacs)
+- [Floci](/garden/notes/005-tech-floci) - local cloud
+  infrastructure emulation
 - [Free and/or Open Source Software
   (FOSS)](/garden/notes/005-tech-free-open-source-software-foss)
 - [Free and/or Open Source Software
@@ -71,11 +73,10 @@ title: Technology
 - [Makefile](/garden/notes/005-tech-makefile)
 - [mpv](/garden/notes/005-tech-mpv)
 - [Netbox](/garden/notes/005-tech-netbox)
+- [NixOS and Nix functional package manager](/garden/notes/005-tech-nix-nixos)
 - [Podman](/garden/notes/005-tech-podman)
 - [Remotion](/garden/notes/005-tech-remotion) - Programmatic
   video creation and editing
-- [Floci](/garden/notes/005-tech-floci) - local cloud
-  infrastructure emulation
 - [Safing Portmaster](/garden/notes/005-8-tech-security-portmaster)
 - [Salesforce](/garden/notes/005-tech-salesforce)
 - [Starship prompt](/garden/notes/005-tech-starship-prompt)
@@ -84,7 +85,7 @@ title: Technology
 - [Vagrant](/garden/notes/005-tech-vagrant)
 - [Vim](/garden/notes/005-tech-vim)
 - [Visidata](/garden/notes/005-tech-visidata)
-- [VLC](/garden/notes/005-tech-vlc-gif-creation) - create gifs from
+- [VLC Gif Creation](/garden/notes/005-tech-vlc-gif-creation) - create gifs from
   videos
 - [VS Code Tips](/garden/notes/005-tech-vs-code)
 - [yt-dlp](/garden/notes/005-tech-yt-dlp)
@@ -111,21 +112,29 @@ title: Technology
 
 #### Software
 
-— sorting for garden —
+- [ClamAV Anti Virus and Anti Malware](/garden/notes/005-tech-clamav)
+- [i3 Window Manager](/garden/notes/005-tech-i3)
+- [Linux Screenshot and
+  OCR](/garden/notes/005-tech-linux-screenshot-ocr-optical-character-recognition)
+- [Linux Terminal
+  shortcuts](/garden/notes/005-computer-shortcuts-linux-terminal-gnu-readline)
+- [Linux Ubuntu GNOME
+  Shortcuts](/garden/notes/005-computer-shortcuts-linux-gnome-ubuntu)
+- [Termux](/garden/notes/005-tech-termux) - Mobile Android
+  Linux like system
+- [Xmonad](/garden/notes/005-tech-xmonad)
 
-- [ClamAV](/garden/notes/005-tech-clamav)
-- [i3 Window Manager](id:8fc7c224-8e81-40b7-aace-6fa36a7edcf7) ([i3
-  Window Manager](/garden/notes/005-tech-i3))
-- [Linux Screenshot and OCR](id:d1d13ebd-d340-4ecd-99ec-608c08267a47)
-  ([Linux Screenshot and
-  OCR](/garden/notes/005-tech-linux-screenshot-ocr-optical-character-recognition))
-- [Linux Terminal Shortcuts](id:bf3b61d8-23cc-4959-a5c7-17041d7e43f4)
-  ([Linux Terminal
-  shortcuts](/garden/notes/005-computer-shortcuts-linux-terminal-gnu-readline))
-- [Linux Ubuntu Shortcuts](/garden/notes/005-computer-shortcuts-linux-gnome-ubuntu)
-- [Termux](/garden/notes/005-tech-termux) - Mobile Android Linux like system
-- [XMonad](id:28926191-026e-4011-a51e-739713d8a0cb)
-  ([Xmonad](/garden/notes/005-tech-xmonad))
+### Networking and Administration
+
+- [Network connectivity troubleshooting step by step with
+  commands](/garden/notes/600-technology-network-connectivity-troubleshooting-blog)
+- [Install LAMP on Fedora and Run in 15 minutes - Apache, MySQL, PHP,
+  and
+  phpMyAdmin](/garden/notes/600-technology-install-lamp-on-fedora-apache-mysql-php-phpmyadmin)
+- [System administration 1: Useful Commands and Locations on Windows and
+  Unix/Linux](/garden/notes/005-computer-snippets-system-administration-useful-commands-locations-1-blog)
+- [System administration 2: Firewall rules
+  troubleshooting](/garden/notes/005-computer-snippets-system-administration-firewall-rules-troubleshooting-blog)
 
 ### BSD
 

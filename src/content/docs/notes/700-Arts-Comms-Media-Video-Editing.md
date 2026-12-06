@@ -7,6 +7,7 @@ title: Video Editing
 ## Tools
 
 - Linux/Windows/MacOS/BSD - Kdenlive (preferred) or Shotcut
+- Programmatic editing: - [Remotion](/garden/notes/005-tech-remotion)
 - Windows - Adobe Premiere (Elements)
 
 ## Subtitles
@@ -15,6 +16,9 @@ title: Video Editing
   YouTube or look for speech to text (STT) software at - [Free and/or
   Open Source Software
   (FOSS)](/garden/notes/005-tech-free-open-source-software-foss)
+  with [Kokoro
+  TTS](https://github.com/nazdridoy/kokoro-tts?tab=readme-ov-file)
+  preferred for speech to text.
 - For transcriptions, see [Microsoft Word - Audio
   Transcription](/garden/notes/005-tech-microsoft-word-audio-transcription)
 
@@ -36,10 +40,16 @@ For private content or local transcription:
   Whisper](/garden/notes/006-3-tech-ai-audio-subtitles-whisper)
 - [ffmpeg - video converter and tool
   Snippets](/garden/notes/005-computer-snippets-ffmpeg)
+- [Fix Audio Quality Issues in Windows Movie Maker
+  2.6](/garden/notes/700-arts-comms-media-video-editing-solving-audio-issues-in-windows-movie-maker-2-6-blog)
 - [Free and/or Open Source Software
   (FOSS)](/garden/notes/005-tech-free-open-source-software-foss) - look for speech to
   text (STT) and text to speech (TTS) software
+- [Kdenlive](/garden/notes/005-tech-kdenlive)
 - [Microsoft Word - Audio
   Transcription](/garden/notes/005-tech-microsoft-word-audio-transcription)
-- [VLC Gif Creation](/garden/notes/005-tech-vlc-gif-creation)
+- [Remotion](/garden/notes/005-tech-remotion) - Programmatic
+  video creation and editing
+- [VLC Gif Creation](/garden/notes/005-tech-vlc-gif-creation) - create gifs from
+  videos
 - [Yt-dlp Snippets](/garden/notes/005-computer-snippets-youtube-yt-dlp)

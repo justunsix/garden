@@ -161,6 +161,17 @@ title: Software Snippets
   - [Useful Linux Snippets from
     History](/garden/notes/005-computer-snippets-linux-history-me)
 
+### System Administration
+
+- [Find and match open ports and services in
+  Windows](/garden/notes/005-computer-snippets-windows-find-and-match-open-ports-and-services-in-windows-blog)
+- [How to Configure Proxy Settings in
+  Linux](/garden/notes/005-computer-snippets-system-administration-how-to-configure-proxy-settings-in-linux-blog)
+- [System administration 1: Useful Commands and Locations on Windows and
+  Unix/Linux](/garden/notes/005-computer-snippets-system-administration-useful-commands-locations-1-blog)
+- [System administration 2: Firewall rules
+  troubleshooting](/garden/notes/005-computer-snippets-system-administration-firewall-rules-troubleshooting-blog)
+
 ## External Links
 
 - [cheat.sh](https://github.com/chubin/cheat.sh) or use in terminal curl

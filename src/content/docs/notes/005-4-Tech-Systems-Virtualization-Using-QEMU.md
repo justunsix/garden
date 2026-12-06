@@ -1,10 +1,8 @@
 ---
-filetags: ":virtual-machine:virtualization:epubnote:"
-id: d5050211-fbb7-4051-8ebd-e27d0775f90b
-title: Virtualization, Virtual Machines
+filetags: ":virtual-machine:virtualization:qemu:epubnote:"
+id: c5f4d539-66bb-4871-9209-f521c64e08bc
+title: Using Qemu
 ---
-
-## Using QEMU
 
 QEMU running (either, or):
 
@@ -69,13 +67,3 @@ START qemu-system-x86_64.exe -L Bios -m 1024M ^
 -hda porteus.img -cdrom Porteus-XFCE-v3.1-x86_64.iso -boot d
 
 ```
-
-## See Also
-
-- [Technology](/garden/notes/600-technology)
-
-## External Links
-
-- [debezium-tests/localdev.md at main · justunsix/debezium-tests ·
-  GitHub](https://github.com/justunsix/debezium-tests/blob/main/localdev.md) -
-  Virtual environments for developing with Debezium

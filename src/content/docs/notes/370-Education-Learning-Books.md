@@ -32,6 +32,8 @@ title: Books
     Physiology](/garden/notes/610-health-edu-human-physiology) - [Introduction to
     Human Physiology](id:8a8b161a-d9db-4f9c-a96b-8ccbd26aaddd) (Course
     based on Introductory Human Physiology book material)
+11. [Enlightened Eating (Book)
+    Recipes](/garden/notes/641-food-home-cooking-food-recipes-enlightened-eating-book-receipes)
 
 ### Bibliography of Above Books
 
@@ -60,6 +62,8 @@ title: Books
     2015,
     <https://www.lulu.com/shop/emma-jakoi-and-jennifer-carbrey/introductory-human-physiology/ebook/product-22080962.html?page=1&pageSize=4>.
     EPUB.
+11. Dupont, Caroline Marie. *Enlightened Eating*: Nourishment for Body
+    and Soul. Alive, 2008.
 
 ### Electronic Books Supplies
 

@@ -7,3 +7,5 @@ title: Photography, computer art, film, video
 ## See Also
 
 - [Photography](/garden/notes/770-photography-learning-creative-photos)
+- [Helpful GIMP Tips and
+  Tutorials](/garden/notes/770-photography-learning-creative-photos-helpful-gimp-tips-and-tutorials-blog)

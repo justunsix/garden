@@ -37,6 +37,11 @@ Vaccination policy?
 ## See Also
 
 - [Medicine and Health](/garden/notes/610-health)
+- [WHO COVID-19 Briefing 11 March 2020 Enhanced Transcript, Pandemic
+  Announced](/garden/notes/362-1-social-physical-illness-public-health-covid19-briefing-11-march-2020-who-characterizes-covid-19-as-a-pandemic-blog)
+- [WHO COVID-19 briefing 20 March 2020 Enhanced Transcript, WHO Health
+  Alert brings
+  Facts](/garden/notes/362-1-social-physical-illness-public-health-covid19-briefing-20-march-2020-who-health-alert-brings-facts-blog)
 
 ## External Links
 

@@ -8,3 +8,8 @@ title: Athletic and outdoor sports and games
 
 - [2020-2018 World Masters Athletics (WMA) Toronto, Media Operations
   Plan](/garden/notes/796-athletic-outdoor-sports-world-masters-athletics-wma-2020-toronto-media-operations)
+- [Gymnastics](/garden/notes/796-44-athletic-sports-gymnastics)
+- [Dragon Boating, Dragon
+  Boat](/garden/notes/796-athletic-outdoor-sports-dragon-boat)
+- [Hiking](/garden/notes/796-sports-fun-hiking)
+- [Sports Psychology](/garden/notes/796-01-sports-psychology)

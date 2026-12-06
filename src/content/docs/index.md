@@ -24,21 +24,31 @@ Appleton](https://maggieappleton.com/)
 
 ## 000 – Computer science, information, and general works
 
+- [001 Knowledge](/garden/notes/001-knowledge)
+
 - [004 Data processing and computer
   science](/garden/notes/004-data-processing-computer-science)
+
   - [004.67 Wide area networks, Cloud
     computing](/garden/notes/004-67-wide-area-networks-cloud)
   - [004.1 General works on specific types of
     computers](/garden/notes/004-1-computers-specific)
+
 - [005 Computer programming, programs, and
   data](/garden/notes/005-computer-programs)
+
   - [005.1 Programming](/garden/notes/005-1-tech-programming-languages) (Computer
     Programming Languages)
+  - [005.4 Systems programming and
+    programs](/garden/notes/005-4-systems-programs)
   - [005.8 Data Security (Cyber Security)](/garden/notes/005-8-tech-security)
+
 - [006 Special computer methods (e.g. AI, multimedia,
   VR)](/garden/notes/006-special-computer-methods)
+
   - [006.3 Artificial
     intelligence](/garden/notes/006-3-tech-ai-artificial-intelligence-outline)
+
 - [020 Library and information sciences](/garden/notes/020-information)
 
 ## 100 – Philosophy and psychology
@@ -57,6 +67,7 @@ Appleton](https://maggieappleton.com/)
   diversity](/garden/notes/300-social-science-comms-inclusion)
 - [306 Culture and institutions](/garden/notes/306-culture-institutions)
 - [332 Financial economics](/garden/notes/332-finance)
+  - [332.6 Investment](/garden/notes/332-6-finance-investment)
 - [332 Public Finance](/garden/notes/336-public-finance)
 - [340 Law](/garden/notes/340-law)
 - [350 Public administration and military
@@ -102,6 +113,9 @@ Appleton](https://maggieappleton.com/)
     illnesses](/garden/notes/649-8-home-care-people-with-disabilities-illness)
 - [650 Management and public relations (Business, career,
   communications, marketing)](/garden/notes/650-communications)
+- [658 General Management](/garden/notes/658-management)
+  - [658.4 Executive Management](/garden/notes/658-4-executive-management)
+  - [658.5 Production Management](/garden/notes/658-5-production-management)
 - [690 Construction of buildings](/garden/notes/690-construction-buildings)
 
 ## 700 – Arts and recreation
@@ -112,7 +126,8 @@ Appleton](https://maggieappleton.com/)
 - [790 Sports, games and entertainment](/garden/notes/790-sport)
 - [796 Athletic and outdoor sports and
   games](/garden/notes/796-athletic-outdoor-sports)
-- [796.44 Gymnastics](/garden/notes/796-44-athletic-sports-gymnastics)
+  - [796.01 Sports Psychology](/garden/notes/796-01-sports-psychology)
+  - [796.44 Gymnastics](/garden/notes/796-44-athletic-sports-gymnastics)
 
 ## 800 – Literature
 
@@ -121,8 +136,9 @@ Appleton](https://maggieappleton.com/)
 
 ## 900 – History and geography
 
-- [910 Geography and travel](/garden/notes/910-geography-travel)
 - [900 History](/garden/notes/900-history)
+- [910 Geography and travel](/garden/notes/910-geography-travel)
+- [920 Biography and genealogy](/garden/notes/920-biography-genealogy)
 - [959 Southeast Asia History](/garden/notes/959-history-southeast-asia)
 
 ## About this site

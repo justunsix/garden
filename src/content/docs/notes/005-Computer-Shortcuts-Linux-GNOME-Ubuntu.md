@@ -1,5 +1,5 @@
 ---
-filetags: ":ubuntu:gnome:epubnote:"
+filetags: ":ubuntu:gnome:epubnote:shortcuts:"
 id: 4b892508-403a-42ad-b2f1-63eff470fb74
 title: Linux Ubuntu GNOME Shortcuts
 ---

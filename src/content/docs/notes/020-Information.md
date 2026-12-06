@@ -25,3 +25,7 @@ title: Library and Information Sciences
   education](/garden/notes/371-schools-activities-special-education)
 - [Written Note Taking
   Benefits](/garden/notes/371-schools-activities-special-education-written-note-taking-benefits)
+- [Exploration of Semantic Wikis via Goran
+  Zugic](/garden/notes/020-information-exploration-of-semantic-wikis-via-goran-zugic-blog)
+- [Working analysis of Semantic wikis and Introductory
+  articles](/garden/notes/020-information-working-analysis-of-semantic-wikis-blog)

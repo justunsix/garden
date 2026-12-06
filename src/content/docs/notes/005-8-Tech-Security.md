@@ -7,6 +7,10 @@ title: Data Security, IT Cyber Security
 ## See Also
 
 - [GNU Privacy Guard (GPG)](/garden/notes/005-8-tech-security-gpg)
+- [Online Security via Bryan Soliman
+  Blog](/garden/notes/005-8-tech-security-online-security-via-bryan-soliman-blog)
+- [Removing viruses, trojans, and other malware from your Windows
+  computer](/garden/notes/005-8-tech-security-removing-viruses-trojans-and-other-malware-from-your-windows-computer-blog)
 - [Safing Portmaster](/garden/notes/005-8-tech-security-portmaster)
 - [Secure DevOps (SecDevOps)](/garden/notes/005-8-tech-security-secure-devops)
 - [Securing Git Secrets, SOPS: Secrets

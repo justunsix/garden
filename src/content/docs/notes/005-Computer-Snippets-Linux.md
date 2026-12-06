@@ -854,6 +854,10 @@ swap --l
   Readline](/garden/notes/005-computer-shortcuts-linux-terminal-gnu-readline)
 - [Nushell Snippets](/garden/notes/005-computer-snippets-nushell)
 - [Regex Regular Expression Snippets](/garden/notes/005-computer-snippets-regex)
+- [System administration 1: Useful Commands and Locations on Windows and
+  Unix/Linux](/garden/notes/005-computer-snippets-system-administration-useful-commands-locations-1-blog)
+- [System administration 2: Firewall rules
+  troubleshooting](/garden/notes/005-computer-snippets-system-administration-firewall-rules-troubleshooting-blog)
 
 ## External Links
 

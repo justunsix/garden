@@ -1,5 +1,5 @@
 ---
-filetags: ":readline:epubnote:"
+filetags: ":readline:epubnote:linux:terminal:shortcuts:"
 id: bf3b61d8-23cc-4959-a5c7-17041d7e43f4
 title: Linux Terminal Shortcuts - GNU Readline
 ---

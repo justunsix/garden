@@ -101,3 +101,5 @@ active.
 ## See Also
 
 - [Powershell Snippets](/garden/notes/005-computer-snippets-powershell)
+- [Find and match open ports and services in
+  Windows](/garden/notes/005-computer-snippets-windows-find-and-match-open-ports-and-services-in-windows-blog)

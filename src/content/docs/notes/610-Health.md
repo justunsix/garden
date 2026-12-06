@@ -19,6 +19,7 @@ title: Medicine and health
 - [Pharmacology and therapeutics](/garden/notes/615-pharmacology-therapeutics)
 - [Physiotherapy Shoulder, Back Strength,
   Flexibility](/garden/notes/610-health-physiotherapy-shoulder-back-flexibility)
+- [Public Health](/garden/notes/362-1-social-physical-illness-public-health)
 - [Stretching](/garden/notes/790-sport-stretching) - gymnastics
 
 ### Education

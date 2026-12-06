@@ -6,6 +6,8 @@ title: Earth Sciences, Environment and Nature
 
 ## See Also
 
+- [Anatomy of a Jane's Walk in Toronto: Raindrop’s Journey in Rosedale
+  Valley](/garden/notes/550-earth-sciences-environment-anatomy-of-a-janes-walk-in-toronto-raindrops-journey-in-rosedale-valley-blog)
 - [Bike, Bicycle](/garden/notes/380-transportation-environment-bike)
 - [Climate Change](/garden/notes/550-earth-sciences-environment-climate-change)
 - [Climate change pension fund appeal
@@ -17,6 +19,8 @@ title: Earth Sciences, Environment and Nature
   Community stewardship in Toronto
 - [Fridays for Future Marshal
   Training](/garden/notes/550-earth-sciences-environment-fridays-for-future-marshal-training)
+- [Inspirations for Your Jane's
+  Walk](/garden/notes/550-earth-sciences-environment-inspirations-for-your-janes-walk-blog)
 - [Minimalist, Zero Waste
   Lifestyle](/garden/notes/158-psychology-applied-environment-minimalist-lifestyle)
 - [Remote Work](/garden/notes/650-business-environment-remote-work)

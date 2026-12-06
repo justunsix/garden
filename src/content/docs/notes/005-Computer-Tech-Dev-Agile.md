@@ -48,3 +48,8 @@ Co-design with Ontario citizens?
 - Get feedback with consultation regularly with users or representative
   stakeholders and decision makers, Plan Do Check Act. Build trust with
   stakeholders
+
+## See Also
+
+- [Lean Six Sigma White Belt
+  Training](/garden/notes/658-5-production-management-lean-six-sigma-white-belt-training)

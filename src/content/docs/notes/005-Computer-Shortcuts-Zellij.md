@@ -17,6 +17,7 @@ Guide](https://zellij.dev/documentation/)
 | Context Menu | Mouse 2 (right click) |
 | Leader (LDR), Default Lock toggle | Ctrl + g |
 | Pane, Floating pane toggle | Alt + f |
+| Pane, Floating pane enlarge | Alt + \] |
 | Pane, Focus | Alt + Arrow keys or Alt + hjkl |
 | Pane, Make larger | Alt and + |
 | Pane, Make larger or stack | Alt and + + |

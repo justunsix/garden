@@ -18,6 +18,7 @@ title: tuicr Shortcuts
 | Quit                              | :q                 |
 | Toggle, single file view          | :focus or :f or ;f |
 | Toggle, unified/side-by-side diff | :diff              |
+| Search within diff                | /                  |
 
 ## See Also
 
